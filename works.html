@@ -60,6 +60,15 @@
       margin-bottom: 2rem;
       font-style: italic;
     }
+    .sub-group-label {
+      color: #4E2A84;
+      font-weight: 600;
+      font-size: 1.1rem;
+      margin-top: 1.5rem;
+      margin-bottom: 1rem;
+      padding-left: 0.5rem;
+      border-left: 3px solid #6c757d;
+    }
   </style>
 </head>
 
@@ -96,22 +105,50 @@
   <div class="container maincontent">
     <div class="row justify-content-center">
       <div class="col-lg-10">
-        
+
         <div class="text-center mb-5">
           <h1 style="color: #4E2A84; font-weight: bold;">My Works</h1>
-          <p class="lead text-muted">A comprehensive collection of my personal projects, external collaborations, and academic contributions</p>
+          <p class="lead text-muted">A comprehensive collection of my web apps, research, academic contributions, and professional work</p>
         </div>
 
-        <!-- Personal Websites -->
-        <h2 class="category-header">Personal Websites</h2>
-        <p class="section-intro">Web applications and platforms I've developed independently</p>
+        <!-- Research & Data Science -->
+        <h2 class="category-header">Research & Data Science</h2>
+        <p class="section-intro">Statistical analysis, ML models, and research projects</p>
+
+        <h4 class="sub-group-label">CLT Epidemic Modeling Research</h4>
+
+        <div class="work-item">
+          <h3 class="work-title"><a href="https://github.com/paul821/clt-calibration-pipeline" style="color: #4E2A84; text-decoration: none;">CLT Calibration Pipeline</a></h3>
+          <div class="work-date">Created: 2025&ndash;2026</div>
+          <div class="work-description">
+            Python-based epidemic model calibration pipeline using PyTorch optimizers for public health policy evaluation, built atop UT Austin's CLT framework.
+          </div>
+          <div class="tech-stack">
+            <span class="tech-badge">Python</span>
+            <span class="tech-badge">PyTorch</span>
+            <span class="tech-badge">Epidemic Modeling</span>
+          </div>
+        </div>
+
+        <div class="work-item">
+          <h3 class="work-title"><a href="https://github.com/paul821/clt-visualizer" style="color: #4E2A84; text-decoration: none;">CLT Visualizer</a></h3>
+          <div class="work-date">Created: December 2025</div>
+          <div class="work-description">
+            Streamlit dashboard for visualizing metapopulation epidemic model outputs and exploring scenario comparisons.
+          </div>
+          <div class="tech-stack">
+            <span class="tech-badge">Python</span>
+            <span class="tech-badge">Streamlit</span>
+            <span class="tech-badge">Metapopulation Models</span>
+          </div>
+        </div>
 
         <div class="work-item">
           <h3 class="work-title"><a href="https://paul-hospital-admissions.streamlit.app/" style="color: #4E2A84; text-decoration: none;">Hospital Admissions Simulator</a></h3>
           <div class="work-date">Created: Fall 2025</div>
           <div class="work-description">
-            Constructed a Streamlit-based interactive dashboard that visualizes aggregate hospital admissions and 
-            reactively updates as users manipulate parameters via sliders, built atop UT Austin’s CLT framework and powered by PyTorch-driven modeling.
+            Constructed a Streamlit-based interactive dashboard that visualizes aggregate hospital admissions and
+            reactively updates as users manipulate parameters via sliders, built atop UT Austin's CLT framework and powered by PyTorch-driven modeling.
           </div>
           <div class="tech-stack">
             <span class="tech-badge">Python</span>
@@ -121,100 +158,86 @@
           </div>
         </div>
 
+        <h4 class="sub-group-label">DataFest & Streamlit Dashboards</h4>
+
         <div class="work-item">
-          <h3 class="work-title"><a href="https://paul-portfolio-optimizer.streamlit.app/" style="color: #4E2A84; text-decoration: none;">Portfolio Optimizer</a></h3>
-          <div class="work-date">Created: Fall 2025</div>
+          <h3 class="work-title"><a href="https://youtu.be/WEQv2ptgBrs" style="color: #4E2A84; text-decoration: none;">Interactive Streamlit Dashboard / DataFest City Fit Score Predictor</a></h3>
+          <div class="work-date">Created: Spring 2025</div>
           <div class="work-description">
-            Developed and deployed an interactive Python-driven portfolio optimizer that takes user input and produces optimal portfolio allocations per asset.
+            Built interactive Streamlit dashboards for data visualization and analysis, including a K-means clustering model that predicts optimal city-industry fit scores for commercial lease optimization across U.S. cities. Code: <a href="https://github.com/paul821/paul821.github.io/blob/master/workfiles/datafest_app.py" style="color: #4E2A84;">datafest_app.py</a>
           </div>
           <div class="tech-stack">
             <span class="tech-badge">Python</span>
             <span class="tech-badge">Streamlit</span>
-            <span class="tech-badge">Asset Management</span>
-            <span class="tech-badge">Finance</span>
-          </div>
-        </div>
-
-        <div class="work-item">
-          <h3 class="work-title"><a href="http://paul-kim-stock-blog.vercel.app/" style="color: #4E2A84; text-decoration: none;">Financial Stock Blog</a></h3>
-          <div class="work-date">Created: Summer 2025</div>
-          <div class="work-description">
-            Developed and deployed an interactive stock analytics site (Vercel/Next.js) integrating live financial data APIs; showcases qualitative insights, time-series analyses, and ML-driven forecasts.
-          </div>
-          <div class="tech-stack">
-            <span class="tech-badge">Python</span>
-            <span class="tech-badge">Machine Learning</span>
-            <span class="tech-badge">Economic Analysis</span>
-            <span class="tech-badge">React</span>
-            <span class="tech-badge">APIs</span>
-          </div>
-        </div>
-
-        <div class="work-item">
-          <h3 class="work-title"><a href="http://paul-kim-business-card.vercel.app/" style="color: #4E2A84; text-decoration: none;">Digital Business Card</a></h3>
-          <div class="work-date">Created: Spring 2025</div>
-          <div class="work-description">
-            Built and deployed a personal branding site (Vercel/React) with responsive design and integrated GitHub/LinkedIn components, strengthening professional online presence and demonstrating end-to-end deployment skills.
-          </div>
-          <div class="tech-stack">
-            <span class="tech-badge">Deployment</span>
-            <span class="tech-badge">React</span>
-            <span class="tech-badge">APIs</span>
-          </div>
-        </div>
-        
-        <div class="work-item">
-          <h3 class="work-title"><a href="https://my-tdl.vercel.app/" style="color: #4E2A84; text-decoration: none;">My-TDL Website</a></h3>
-          <div class="work-date">Created: Spring 2025</div>
-          <div class="work-description">
-            A personalized task management and productivity platform designed to streamline daily workflow and project organization. Features user authentication, dynamic task categorization, and progress tracking capabilities.
-          </div>
-          <div class="tech-stack">
-            <span class="tech-badge">React</span>
-            <span class="tech-badge">CI/CD</span>
-            <span class="tech-badge">DBMS & CRUD</span>
-            <span class="tech-badge">Cloud Hosting</span>
-          </div>
-        </div>
-
-        <div class="work-item">
-          <h3 class="work-title"><a href="https://paul821.github.io" style="color: #4E2A84; text-decoration: none;">Personal Portfolio Website</a></h3>
-          <div class="work-date">Created: Summer 2020</div>
-          <div class="work-description">
-            This comprehensive personal website showcasing my professional profile, academic work, and creative projects. Built with responsive design principles and optimized for user experience across all devices.
-          </div>
-          <div class="tech-stack">
-            <span class="tech-badge">HTML5</span>
-            <span class="tech-badge">CSS3</span>
-            <span class="tech-badge">Bootstrap</span>
-            <span class="tech-badge">JavaScript</span>
-          </div>
-        </div>
-
-        <!-- External Projects -->
-        <h2 class="category-header">External Projects</h2>
-        <p class="section-intro">Collaborative projects and independent research contributions</p>
-
-        <div class="work-item">
-          <h3 class="work-title"><a href="https://youtu.be/WEQv2ptgBrs" style="color: #4E2A84; text-decoration: none;">Interactive Streamlit Dashboard</a></h3>
-          <div class="work-date">Created: Spring 2025</div>
-          <div class="work-description">
-            An interactive web application for data visualization and analysis, featuring real-time data processing, multiple chart types, and user-friendly filtering capabilities. Designed for business intelligence and data exploration.
-          </div>
-          <div class="tech-stack">
-            <span class="tech-badge">Python</span>
-            <span class="tech-badge">Streamlit</span>
+            <span class="tech-badge">Scikit-learn</span>
+            <span class="tech-badge">K-Means</span>
             <span class="tech-badge">Pandas</span>
             <span class="tech-badge">Plotly</span>
-            <span class="tech-badge">NumPy</span>
+          </div>
+        </div>
+
+        <h4 class="sub-group-label">Other Research</h4>
+
+        <div class="work-item">
+          <h3 class="work-title"><a href="https://github.com/paul821/paul821.github.io/blob/master/workfiles/enet.py" style="color: #4E2A84; text-decoration: none;">Buehler Center &mdash; Health Policy Research Pipeline</a></h3>
+          <div class="work-date">Created: Summer 2025</div>
+          <div class="work-description">
+            Designed Elastic Net feature selection pipeline for 1,600+ census predictors across 76 tract-years to predict public health intervention uptake, raising model AUC by 47% through bootstrap stability analysis and univariate screening.
+          </div>
+          <div class="tech-stack">
+            <span class="tech-badge">Python</span>
+            <span class="tech-badge">Scikit-learn</span>
+            <span class="tech-badge">Elastic Net</span>
+            <span class="tech-badge">Logistic Regression</span>
           </div>
         </div>
 
         <div class="work-item">
-          <h3 class="work-title"><a href="https://github.com/paul821/paul821.github.io/blob/master/workfiles/Evaluation%20of%20the%20Influence%20of%20Alcohol%20and%20Drugs%20on%20Parolees%20copy.pdf" style="color: #4E2A84; text-decoration: none;">Evaluation of Alcohol and Drug Influence on Parolees</a></h3>
+          <h3 class="work-title"><a href="https://github.com/paul821/ra" style="color: #4E2A84; text-decoration: none;">RA Macroeconomic Data Analysis</a></h3>
+          <div class="work-date">Created: January 2025</div>
+          <div class="work-description">
+            Collected FactSet macro-financial data on Federal Reserve policy impacts and redesigned debt classification framework; generated stratified Python plots for research publication.
+          </div>
+          <div class="tech-stack">
+            <span class="tech-badge">Python</span>
+            <span class="tech-badge">Jupyter</span>
+            <span class="tech-badge">FRED API</span>
+          </div>
+        </div>
+
+        <div class="work-item">
+          <h3 class="work-title"><a href="https://github.com/paul821/tesla_volatility_project" style="color: #4E2A84; text-decoration: none;">Tesla Volatility Project</a></h3>
+          <div class="work-date">Created: Summer 2023</div>
+          <div class="work-description">
+            Modeled Tesla stock volatility using GARCH, LSTM, and ARIMA approaches, comparing forecasting accuracy across methods.
+          </div>
+          <div class="tech-stack">
+            <span class="tech-badge">Python</span>
+            <span class="tech-badge">GARCH</span>
+            <span class="tech-badge">LSTM</span>
+            <span class="tech-badge">ARIMA</span>
+          </div>
+        </div>
+
+        <div class="work-item">
+          <h3 class="work-title"><a href="https://ieeexplore.ieee.org/document/8796801" style="color: #4E2A84; text-decoration: none;">Study on the Economic Indicator Forecasts Using Computational Statistics</a></h3>
+          <div class="work-date">Created: Fall 2023</div>
+          <div class="work-description">
+            Co-authored IEEE paper analyzing economic performance using computational statistics, Fourier fits, and exceedance probability distributions applied to stock market indicators.
+          </div>
+          <div class="tech-stack">
+            <span class="tech-badge">Python</span>
+            <span class="tech-badge">Statistical Modeling</span>
+            <span class="tech-badge">Forecasting</span>
+            <span class="tech-badge">MATLAB</span>
+          </div>
+        </div>
+
+        <div class="work-item">
+          <h3 class="work-title"><a href="https://github.com/paul821/nesarc" style="color: #4E2A84; text-decoration: none;">NESARC Alcohol Epidemiology Analysis</a></h3>
           <div class="work-date">Created: Fall 2019</div>
           <div class="work-description">
-            Comprehensive statistical analysis examining the correlation between substance use and recidivism rates among parolees. Utilized advanced statistical methods to identify key risk factors and policy implications.
+            Analyzed NESARC survey data to evaluate the influence of alcohol and drug use on parolee outcomes using regression analysis and statistical testing. Report: <a href="https://github.com/paul821/paul821.github.io/blob/master/workfiles/Evaluation%20of%20the%20Influence%20of%20Alcohol%20and%20Drugs%20on%20Parolees%20copy.pdf" style="color: #4E2A84;">PDF</a>
           </div>
           <div class="tech-stack">
             <span class="tech-badge">R</span>
@@ -225,16 +248,15 @@
         </div>
 
         <div class="work-item">
-          <h3 class="work-title"><a href="https://ieeexplore.ieee.org/document/8796801" style="color: #4E2A84; text-decoration: none;">Study on the Economic Indicator Forecasts Using Computational Statistics</a></h3>
-          <div class="work-date">Created: Fall 2023</div>
+          <h3 class="work-title"><a href="https://github.com/paul821/all-star-predictor" style="color: #4E2A84; text-decoration: none;">MLB All-Star Predictor</a></h3>
+          <div class="work-date">Created: December 2022</div>
           <div class="work-description">
-            Academic research paper published in IEEE, featuring advanced mathematical modeling and data analysis. Includes comprehensive literature review and original research findings. Published in IEEE.
+            Machine learning model to predict MLB All-Star selections based on player performance statistics.
           </div>
           <div class="tech-stack">
             <span class="tech-badge">Python</span>
-            <span class="tech-badge">Statistical Modeling</span>
-            <span class="tech-badge">Forecasting</span>
-            <span class="tech-badge">MATLAB</span>
+            <span class="tech-badge">Machine Learning</span>
+            <span class="tech-badge">Jupyter</span>
           </div>
         </div>
 
@@ -266,9 +288,134 @@
           </div>
         </div>
 
-        <!-- Academic Reports and Presentations -->
-        <h2 class="category-header">Academic Reports and Presentations</h2>
-        <p class="section-intro">Course projects, research papers, and academic presentations from my studies at Northwestern University</p>
+        <!-- Academic Coursework -->
+        <h2 class="category-header">Academic Coursework</h2>
+        <p class="section-intro">Course projects, research papers, and presentations from my studies at Northwestern University</p>
+
+        <div class="work-item">
+          <h3 class="work-title"><a href="https://paul-portfolio-optimizer.streamlit.app/" style="color: #4E2A84; text-decoration: none;">Portfolio Optimizer (KELLG Investments)</a></h3>
+          <div class="work-date">Created: Fall 2025</div>
+          <div class="work-description">
+            Developed and deployed an interactive Python-driven portfolio optimizer as a helper tool for Kellogg's Investments course, producing optimal portfolio allocations per asset based on user input.
+          </div>
+          <div class="tech-stack">
+            <span class="tech-badge">Python</span>
+            <span class="tech-badge">Streamlit</span>
+            <span class="tech-badge">Asset Management</span>
+            <span class="tech-badge">Finance</span>
+          </div>
+        </div>
+
+        <div class="work-item">
+          <h3 class="work-title"><a href="https://www.overleaf.com/read/ctzxmbjytnhb#98c994" style="color: #4E2A84; text-decoration: none;">ECON 349 &mdash; Industrial Economics Report</a></h3>
+          <div class="work-date">Created: Spring 2025</div>
+          <div class="work-description">
+            Econometrics report investigating pricing mechanisms and consumer behavior using regression models. Includes experimental design and statistical analysis of consumer data.
+          </div>
+          <div class="tech-stack">
+            <span class="tech-badge">Stata</span>
+            <span class="tech-badge">Pricing</span>
+            <span class="tech-badge">Statistical Analysis</span>
+            <span class="tech-badge">Econometrics</span>
+          </div>
+        </div>
+
+        <div class="work-item">
+          <h3 class="work-title"><a href="https://www.mccormick.northwestern.edu/industrial/academics/undergraduate/client-project-challenge/projects/gpv-cpc-2025.html" style="color: #4E2A84; text-decoration: none;">IEMS 394 &mdash; Client Project Challenge Report</a></h3>
+          <div class="work-date">Created: Spring 2025</div>
+          <div class="work-description">
+            Advanced industrial engineering project focusing on service operations optimization for homebuilder client. Engineered 14-step mortgage process simulation, optimizing staffing allocation to boost throughput by 30.7%.
+          </div>
+          <div class="tech-stack">
+            <span class="tech-badge">Python</span>
+            <span class="tech-badge">Operations</span>
+            <span class="tech-badge">Simulation</span>
+            <span class="tech-badge">Data Analytics</span>
+          </div>
+        </div>
+
+        <div class="work-item">
+          <h3 class="work-title"><a href="https://docs.google.com/presentation/d/1QjiuJj1RuBIgDIPM8AVvJHHU8NYz3KgBgHj7vCYoqdA/edit?usp=sharing" style="color: #4E2A84; text-decoration: none;">IEMS 373 &mdash; Financial Engineering Presentation</a></h3>
+          <div class="work-date">Created: Spring 2025</div>
+          <div class="work-description">
+            Stock pitch presentation developing a long strangle thesis on FedEx using IV and premium analysis, with LSTM price/volatility forecasts and Black-Scholes for strike selection.
+          </div>
+          <div class="tech-stack">
+            <span class="tech-badge">Python</span>
+            <span class="tech-badge">Financial Analysis</span>
+            <span class="tech-badge">Options</span>
+            <span class="tech-badge">Stocks</span>
+          </div>
+        </div>
+
+        <div class="work-item">
+          <h3 class="work-title"><a href="https://docs.google.com/document/d/1MmiJunq7nwxQP3_y6ZycqSYJm3idYvKEWoJmp0IHZPo/edit?usp=sharing" style="color: #4E2A84; text-decoration: none;">GERMAN 246 &mdash; German Culture Report</a></h3>
+          <div class="work-date">Created: Spring 2025</div>
+          <div class="work-description">
+            Event planning paper examining applications of contemporary German culture in a foreign setting. Conducted research on socio-cultural themes in arts, religion, philosophy, business, and human behavior.
+          </div>
+          <div class="tech-stack">
+            <span class="tech-badge">Cultural Analysis</span>
+            <span class="tech-badge">Literature Review</span>
+            <span class="tech-badge">Qualitative Methods</span>
+            <span class="tech-badge">Creativity</span>
+          </div>
+        </div>
+
+        <div class="work-item">
+          <h3 class="work-title"><a href="https://docs.google.com/document/d/1m6ZMUOgVwrY0j-ls31X_1XTw2DmvAirI1QUZ4APiwxM/edit?usp=sharing" style="color: #4E2A84; text-decoration: none;">ECON 324 &mdash; Western Economic History Paper</a></h3>
+          <div class="work-date">Created: Winter 2025</div>
+          <div class="work-description">
+            Economic analysis paper examining fertility rates in developed countries. Applied economic theories to analyze real-world social trends and policy implications.
+          </div>
+          <div class="tech-stack">
+            <span class="tech-badge">Qualitative Analysis</span>
+            <span class="tech-badge">Economics</span>
+            <span class="tech-badge">Literature Review</span>
+            <span class="tech-badge">Research Design</span>
+          </div>
+        </div>
+
+        <div class="work-item">
+          <h3 class="work-title"><a href="https://docs.google.com/document/d/1JOUbL4xZQFq2igHDJl_qRsAGqTCeHSil_mOyexVO-Vg/edit?usp=sharing" style="color: #4E2A84; text-decoration: none;">IEMS 342 &mdash; Organizational Behavior Paper</a></h3>
+          <div class="work-date">Created: Winter 2025</div>
+          <div class="work-description">
+            Research paper focused on leadership theories and attributes applied in real-life scenarios. Utilized various theoretical frameworks to justify practical decisions.
+          </div>
+          <div class="tech-stack">
+            <span class="tech-badge">Leadership</span>
+            <span class="tech-badge">Synthesis</span>
+            <span class="tech-badge">Literature Review</span>
+            <span class="tech-badge">Organizational Behavior</span>
+          </div>
+        </div>
+
+        <div class="work-item">
+          <h3 class="work-title"><a href="https://docs.google.com/presentation/d/1UuX4BAKrKmIRe3wdhmjthL3gPgzVgPCFKR0wDOIzedQ/edit?usp=sharing" style="color: #4E2A84; text-decoration: none;">KELLG_MA 328 &mdash; Competitive Strategy Presentation</a></h3>
+          <div class="work-date">Created: Fall 2024</div>
+          <div class="work-description">
+            Economic analysis project featuring applications of competitive economics in real-world scenarios. Includes comprehensive presentation with visual proofs and theoretical explanations.
+          </div>
+          <div class="tech-stack">
+            <span class="tech-badge">Presentation</span>
+            <span class="tech-badge">Competitive Economics</span>
+            <span class="tech-badge">Business Insights</span>
+            <span class="tech-badge">Data Analysis</span>
+          </div>
+        </div>
+
+        <div class="work-item">
+          <h3 class="work-title"><a href="https://github.com/paul821/paul821.github.io/blob/master/workfiles/draft%20of%20final%20report.pdf" style="color: #4E2A84; text-decoration: none;">IEMS 340 &mdash; Field Project Methods Report</a></h3>
+          <div class="work-date">Created: Winter 2022</div>
+          <div class="work-description">
+            Qualitative interview study examining the influence of photography on identity construction across generations. Interviewed Northwestern students, professors, and alumni.
+          </div>
+          <div class="tech-stack">
+            <span class="tech-badge">Qualitative Analysis</span>
+            <span class="tech-badge">Interviews</span>
+            <span class="tech-badge">Research Methods</span>
+          </div>
+        </div>
 
         <div class="work-item">
           <h3 class="work-title"><a href="https://github.com/paul821/paul821.github.io/blob/master/workfiles/dtc2%20makeup%20assignment%20v2.pdf" style="color: #4E2A84; text-decoration: none;">DTC Project</a></h3>
@@ -283,101 +430,145 @@
           </div>
         </div>
 
+        <!-- Client & Organization Work -->
+        <h2 class="category-header">Client & Organization Work</h2>
+        <p class="section-intro">Projects with public deliverables from professional and volunteer work</p>
+
         <div class="work-item">
-          <h3 class="work-title"><a href="https://docs.google.com/document/d/1m6ZMUOgVwrY0j-ls31X_1XTw2DmvAirI1QUZ4APiwxM/edit?usp=sharing" style="color: #4E2A84; text-decoration: none;">ECON 324 Paper</a></h3>
-          <div class="work-date">Created: Winter 2025</div>
+          <h3 class="work-title"><a href="https://epilepsychicago.org/educational-epilepsy-events-map/" style="color: #4E2A84; text-decoration: none;">Epilepsy Foundation &mdash; Educational Events Map</a></h3>
+          <div class="work-date">Created: 2021&ndash;2022</div>
           <div class="work-description">
-            Economic analysis paper examining fertility rates in developed countries. Applied economic theories to analyze real-world social trends and policy implications.
+            Led a 5-person team to create an interactive Tableau dashboard with geolocation filters displaying epilepsy training compliance data for 366 Illinois schools.
           </div>
           <div class="tech-stack">
-            <span class="tech-badge">Qualitative Analysis</span>
-            <span class="tech-badge">Economics</span>
-            <span class="tech-badge">Literature Review</span>
-            <span class="tech-badge">Research Design</span>
+            <span class="tech-badge">Tableau</span>
+            <span class="tech-badge">Data Visualization</span>
+            <span class="tech-badge">Geolocation</span>
           </div>
         </div>
 
         <div class="work-item">
-          <h3 class="work-title"><a href="https://docs.google.com/presentation/d/1UuX4BAKrKmIRe3wdhmjthL3gPgzVgPCFKR0wDOIzedQ/edit?usp=sharing" style="color: #4E2A84; text-decoration: none;">KELL MA 328 Presentation and Report</a></h3>
-          <div class="work-date">Created: Fall 2024</div>
+          <h3 class="work-title"><a href="https://panel2tp.wixsite.com/website" style="color: #4E2A84; text-decoration: none;">Panel to the People &mdash; Website</a></h3>
+          <div class="work-date">Created: 2020&ndash;2021</div>
           <div class="work-description">
-            Economic analysis project featuring applications of competitive economics in real-world scenarios. Includes comprehensive presentation with visual proofs and theoretical explanations.
+            Built and designed website for student organization focused on comic and panel discussion events.
           </div>
           <div class="tech-stack">
-            <span class="tech-badge">Presentation</span>
-            <span class="tech-badge">Competitive Economics</span>
-            <span class="tech-badge">Business Insights</span>
-            <span class="tech-badge">Data Analysis</span>
+            <span class="tech-badge">Wix</span>
+            <span class="tech-badge">Web Design</span>
           </div>
         </div>
 
-        <div class="work-item">
-          <h3 class="work-title"><a href="https://docs.google.com/document/d/1JOUbL4xZQFq2igHDJl_qRsAGqTCeHSil_mOyexVO-Vg/edit?usp=sharing" style="color: #4E2A84; text-decoration: none;">IEMS 342 Paper</a></h3>
-          <div class="work-date">Created: Winter 2025</div>
-          <div class="work-description">
-            Research paper focused on leadership theories and attributes applied in real-life scenarios. Utilized various theoretical frameworks to justify practical decisions.
-          </div>
-          <div class="tech-stack">
-            <span class="tech-badge">Leadership</span>
-            <span class="tech-badge">Synthesis</span>
-            <span class="tech-badge">Literature Review</span>
-            <span class="tech-badge">Organizational Behavior</span>
-          </div>
-        </div>
+        <!-- Web Apps — Serious -->
+        <h2 class="category-header">Web Apps &mdash; Serious</h2>
+        <p class="section-intro">Full-stack applications and data-driven tools</p>
 
         <div class="work-item">
-          <h3 class="work-title"><a href="https://www.overleaf.com/read/ctzxmbjytnhb#98c994" style="color: #4E2A84; text-decoration: none;">ECON 349 Report</a></h3>
-          <div class="work-date">Created: Spring 2025</div>
+          <h3 class="work-title"><a href="http://paul-kim-stock-blog.vercel.app/" style="color: #4E2A84; text-decoration: none;">Financial Stock Blog</a></h3>
+          <div class="work-date">Created: Summer 2025</div>
           <div class="work-description">
-            Econometrics report investigating pricing mechanisms and consumer behavior using regression models. Includes experimental design and statistical analysis of consumer data.
-          </div>
-          <div class="tech-stack">
-            <span class="tech-badge">Stata</span>
-            <span class="tech-badge">Pricing</span>
-            <span class="tech-badge">Statistical Analysis</span>
-            <span class="tech-badge">Econometrics</span>
-          </div>
-        </div>
-
-        <div class="work-item">
-          <h3 class="work-title"><a href="https://www.mccormick.northwestern.edu/industrial/academics/undergraduate/client-project-challenge/projects/gpv-cpc-2025.html" style="color: #4E2A84; text-decoration: none;">IEMS 394 Report</a></h3>
-          <div class="work-date">Created: Spring 2025</div>
-          <div class="work-description">
-            Advanced industrial engineering project focusing on service operations optimization for homebuilder client. Applied simulation techniques and data analytics to improve operational efficiency.
+            Developed and deployed an interactive stock analytics site (Vercel/Next.js) integrating live financial data APIs; showcases qualitative insights, time-series analyses, and ML-driven forecasts.
           </div>
           <div class="tech-stack">
             <span class="tech-badge">Python</span>
-            <span class="tech-badge">Operations</span>
-            <span class="tech-badge">Simulation</span>
-            <span class="tech-badge">Data Analytics</span>
+            <span class="tech-badge">Machine Learning</span>
+            <span class="tech-badge">Economic Analysis</span>
+            <span class="tech-badge">React</span>
+            <span class="tech-badge">APIs</span>
           </div>
         </div>
 
         <div class="work-item">
-          <h3 class="work-title"><a href="https://docs.google.com/presentation/d/1QjiuJj1RuBIgDIPM8AVvJHHU8NYz3KgBgHj7vCYoqdA/edit?usp=sharing" style="color: #4E2A84; text-decoration: none;">IEMS 373 Presentation</a></h3>
+          <h3 class="work-title"><a href="https://my-tdl.vercel.app/" style="color: #4E2A84; text-decoration: none;">My-TDL Website</a></h3>
           <div class="work-date">Created: Spring 2025</div>
           <div class="work-description">
-            Stock pitch presentation showcasing qualitative and quantitative analysis. Includes implementation of options strategies and post hoc analysis.
+            A personalized task management and productivity platform designed to streamline daily workflow and project organization. Features user authentication, dynamic task categorization, and progress tracking capabilities.
+          </div>
+          <div class="tech-stack">
+            <span class="tech-badge">React</span>
+            <span class="tech-badge">CI/CD</span>
+            <span class="tech-badge">DBMS & CRUD</span>
+            <span class="tech-badge">Cloud Hosting</span>
+          </div>
+        </div>
+
+        <div class="work-item">
+          <h3 class="work-title"><a href="https://github.com/paul821/time-series-forecaster" style="color: #4E2A84; text-decoration: none;">Time Series Forecaster</a></h3>
+          <div class="work-date">Created: Winter 2026</div>
+          <div class="work-description">
+            Interactive forecasting tool for time series data with multiple model options and dynamic visualization. Users can upload data and explore different forecasting approaches.
           </div>
           <div class="tech-stack">
             <span class="tech-badge">Python</span>
-            <span class="tech-badge">Financial Analysis</span>
-            <span class="tech-badge">Options</span>
-            <span class="tech-badge">Stocks</span>
+            <span class="tech-badge">Streamlit</span>
+            <span class="tech-badge">Plotly</span>
+          </div>
+        </div>
+
+        <!-- Web Apps — For Fun -->
+        <h2 class="category-header">Web Apps &mdash; For Fun</h2>
+        <p class="section-intro">Side projects and personal tools</p>
+
+        <div class="work-item">
+          <h3 class="work-title"><a href="https://gre-vocab-ten.vercel.app" style="color: #4E2A84; text-decoration: none;">GRE Vocab</a></h3>
+          <div class="work-date">Created: March 2026</div>
+          <div class="work-description">
+            A vocabulary study app for GRE preparation with interactive flashcards and progress tracking.
+          </div>
+          <div class="tech-stack">
+            <span class="tech-badge">TypeScript</span>
+            <span class="tech-badge">Next.js</span>
           </div>
         </div>
 
         <div class="work-item">
-          <h3 class="work-title"><a href="https://docs.google.com/document/d/1MmiJunq7nwxQP3_y6ZycqSYJm3idYvKEWoJmp0IHZPo/edit?usp=sharing" style="color: #4E2A84; text-decoration: none;">German 246 Report</a></h3>
-          <div class="work-date">Created: Spring 2025</div>
+          <h3 class="work-title"><a href="https://poker-theory.vercel.app" style="color: #4E2A84; text-decoration: none;">Poker Theory</a></h3>
+          <div class="work-date">Created: March 2026</div>
           <div class="work-description">
-            Event planning paper examining applications of contemporary German culture in a foreign setting. Conducted research on socio-cultural themes in arts, religion, philosophy, business, and human behavior.
+            An interactive poker strategy and theory tool for exploring hand ranges, pot odds, and decision-making frameworks.
           </div>
           <div class="tech-stack">
-            <span class="tech-badge">Cultural Analysis</span>
-            <span class="tech-badge">Literature Review</span>
-            <span class="tech-badge">Qualitative Methods</span>
-            <span class="tech-badge">Creativity</span>
+            <span class="tech-badge">TypeScript</span>
+            <span class="tech-badge">Next.js</span>
+          </div>
+        </div>
+
+        <div class="work-item">
+          <h3 class="work-title"><a href="https://wow-eta-puce.vercel.app" style="color: #4E2A84; text-decoration: none;">WOW (Workout of the Week)</a></h3>
+          <div class="work-date">Created: Fall 2025</div>
+          <div class="work-description">
+            A fitness tracking app for logging and sharing weekly workout routines, with persistent data storage.
+          </div>
+          <div class="tech-stack">
+            <span class="tech-badge">TypeScript</span>
+            <span class="tech-badge">Supabase</span>
+          </div>
+        </div>
+
+        <div class="work-item">
+          <h3 class="work-title"><a href="http://paul-kim-business-card.vercel.app/" style="color: #4E2A84; text-decoration: none;">Digital Business Card</a></h3>
+          <div class="work-date">Created: Spring 2025</div>
+          <div class="work-description">
+            Built and deployed a personal branding site (Vercel/React) with responsive design and integrated GitHub/LinkedIn components, strengthening professional online presence and demonstrating end-to-end deployment skills.
+          </div>
+          <div class="tech-stack">
+            <span class="tech-badge">Deployment</span>
+            <span class="tech-badge">React</span>
+            <span class="tech-badge">APIs</span>
+          </div>
+        </div>
+
+        <div class="work-item">
+          <h3 class="work-title"><a href="https://paul821.github.io" style="color: #4E2A84; text-decoration: none;">Personal Portfolio Website</a></h3>
+          <div class="work-date">Created: Summer 2020</div>
+          <div class="work-description">
+            This comprehensive personal website showcasing my professional profile, academic work, and creative projects. Built with responsive design principles and optimized for user experience across all devices.
+          </div>
+          <div class="tech-stack">
+            <span class="tech-badge">HTML5</span>
+            <span class="tech-badge">CSS3</span>
+            <span class="tech-badge">Bootstrap</span>
+            <span class="tech-badge">JavaScript</span>
           </div>
         </div>
 
