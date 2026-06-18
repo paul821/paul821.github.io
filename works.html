@@ -8,7 +8,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..700&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400..900;1,400..900&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <script>document.documentElement.className+=' js';</script>
 <link rel="stylesheet" href="motion.css">
 <style>
@@ -18,13 +18,13 @@
   a{color:inherit;}
   .wrap{max-width:1180px;margin:0 auto;padding:0 40px;}
   .masthead{display:flex;justify-content:space-between;align-items:baseline;padding:30px 0 26px;border-bottom:1px solid var(--line);}
-  .brand{font-family:'Bodoni Moda',serif;font-size:21px;text-decoration:none;}
+  .brand{font-family:'Archivo',sans-serif;font-weight:700;font-size:21px;text-decoration:none;}
   nav.top a{font-size:13px;letter-spacing:.03em;color:var(--mut);text-decoration:none;margin-left:26px;}
   nav.top a:hover,nav.top a.here{color:var(--ink);}
   @media(max-width:720px){nav.top a{margin-left:15px;font-size:12px;}.masthead{flex-direction:column;gap:14px;}}
 
   .head{padding:64px 0 22px;}
-  .head h1{font-family:'Bodoni Moda',serif;font-weight:500;font-size:clamp(54px,10vw,128px);line-height:.88;letter-spacing:-.02em;}
+  .head h1{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(54px,10vw,128px);line-height:.88;letter-spacing:-.02em;}
   .head .sub{font-size:15px;color:var(--mut);margin-top:16px;max-width:48ch;}
 
   .filters{display:flex;flex-wrap:wrap;gap:6px 22px;padding:16px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);}
@@ -38,7 +38,7 @@
   #index .entry:hover .e-title{color:var(--accent);}
   .num{font-weight:500;font-size:13px;color:var(--mut);}
   .e-body{display:flex;flex-direction:column;align-items:flex-start;}
-  .e-title{display:block;font-family:'Bodoni Moda',serif;font-weight:500;font-size:clamp(21px,2.5vw,31px);line-height:1.03;letter-spacing:-.01em;transition:color .15s;}
+  .e-title{display:block;font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(21px,2.5vw,31px);line-height:1.03;letter-spacing:-.01em;transition:color .15s;}
   .e-desc{font-size:14px;color:#4b463d;margin-top:8px;max-width:66ch;line-height:1.55;}
   .e-desc a{color:var(--accent);}
   .tags{margin-top:11px;display:flex;flex-wrap:wrap;gap:6px;}
@@ -46,7 +46,7 @@
   .e-meta{text-align:right;}
   .yr{font-size:12px;color:var(--ink);}
   .cat-label{display:block;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin-top:5px;}
-  .arr{font-family:'Bodoni Moda',serif;font-style:italic;font-size:16px;color:var(--mut);margin-top:8px;display:inline-block;}
+  .arr{font-family:'Archivo',sans-serif;font-style:italic;font-size:16px;color:var(--mut);margin-top:8px;display:inline-block;}
   @media(max-width:720px){
     #index .entry{grid-template-columns:30px 1fr;gap:14px;}
     .e-meta{grid-column:2;text-align:left;margin-top:4px;}
@@ -99,54 +99,67 @@
 
 <script>
   var CATS=[
-    {k:'research',label:'Research & Data Science'},
+    {k:'research',label:'Research & Working Papers'},
+    {k:'datasci',label:'Data Science'},
+    {k:'markets',label:'Markets & Finance'},
     {k:'coursework',label:'Academic Coursework'},
     {k:'client',label:'Client & Organization'},
     {k:'production',label:'Web Apps - Production'},
-    {k:'experiments',label:'Web Apps - Experiments'}
+    {k:'personal',label:'Web Apps - Personal'}
   ];
   var CATLABEL={};CATS.forEach(function(c){CATLABEL[c.k]=c.label;});
   var WORKS=[
-    {t:'CLT Calibration Pipeline',u:'https://github.com/paul821/clt-calibration-pipeline',y:'2025-26',c:'research',tech:['Python','PyTorch','Epidemic Modeling'],d:`Python epidemic-model calibration pipeline using PyTorch optimizers for public-health policy evaluation, built atop UT Austin's CLT framework.`},
-    {t:'CLT Visualizer',u:'https://github.com/paul821/clt-visualizer',y:'Dec 2025',c:'research',tech:['Python','Streamlit','Metapopulation Models'],d:`Streamlit dashboard for visualizing metapopulation epidemic-model outputs and exploring scenario comparisons.`},
-    {t:'Hospital Admissions Simulator',u:'https://paul-hospital-admissions.streamlit.app/',y:'Fall 2025',c:'research',tech:['Python','Streamlit','PyTorch','Sensitivity Analysis'],d:`An interactive Streamlit dashboard that visualizes aggregate hospital admissions and reactively updates as users move sliders - built atop UT Austin's CLT framework and powered by PyTorch modeling.`},
-    {t:'DataFest City Fit Score Predictor',u:'https://youtu.be/WEQv2ptgBrs',y:'Spring 2025',c:'research',tech:['Python','Streamlit','Scikit-learn','K-Means','Pandas','Plotly'],d:`Interactive Streamlit dashboards including a K-means model that predicts optimal city-industry fit scores for commercial lease optimization across U.S. cities. Code: <a href="https://github.com/paul821/paul821.github.io/blob/master/workfiles/datafest_app.py" target="_blank" rel="noopener">datafest_app.py</a>.`},
-    {t:'Buehler Center - Health Policy Pipeline',u:'https://github.com/paul821/paul821.github.io/blob/master/workfiles/enet.py',y:'Summer 2025',c:'research',tech:['Python','Scikit-learn','Elastic Net','Logistic Regression'],d:`Elastic Net feature-selection pipeline for 1,600+ census predictors across 76 tract-years to predict public-health intervention uptake, raising model AUC by 47% through bootstrap stability analysis and univariate screening.`},
-    {t:'RA Macroeconomic Data Analysis',u:'https://github.com/paul821/ra',y:'Jan 2025',c:'research',tech:['Python','Jupyter','FRED API'],d:`Collected FactSet macro-financial data on Federal Reserve policy impacts and redesigned a debt-classification framework; generated stratified Python plots for research publication.`},
-    {t:'Tesla Volatility Project',u:'https://github.com/paul821/tesla_volatility_project',y:'Summer 2023',c:'research',tech:['Python','GARCH','LSTM','ARIMA'],d:`Modeled Tesla stock volatility using GARCH, LSTM, and ARIMA approaches, comparing forecasting accuracy across methods.`},
-    {t:'Economic Indicator Forecasts (IEEE)',u:'https://ieeexplore.ieee.org/document/8796801',y:'Fall 2023',c:'research',tech:['Python','Statistical Modeling','Forecasting','MATLAB'],d:`Co-authored IEEE paper analyzing economic performance using computational statistics, Fourier fits, and exceedance-probability distributions applied to stock-market indicators.`},
+    {t:'CLT Calibration Pipeline',u:'https://github.com/paul821/clt-calibration-pipeline',y:'2025-26',c:['datasci','research'],tech:['Python','PyTorch','Epidemic Modeling'],d:`Python epidemic-model calibration pipeline using PyTorch optimizers for public-health policy evaluation, built atop UT Austin's CLT framework.`},
+    {t:'CLT Visualizer',u:'https://github.com/paul821/clt-visualizer',y:'Dec 2025',c:['datasci','research'],tech:['Python','Streamlit','Metapopulation Models'],d:`Streamlit dashboard for visualizing metapopulation epidemic-model outputs and exploring scenario comparisons.`},
+    {t:'Hospital Admissions Simulator',u:'https://paul-hospital-admissions.streamlit.app/',y:'Fall 2025',c:['datasci','research'],tech:['Python','Streamlit','PyTorch','Sensitivity Analysis'],d:`An interactive Streamlit dashboard that visualizes aggregate hospital admissions and reactively updates as users move sliders - built atop UT Austin's CLT framework and powered by PyTorch modeling.`},
+    {t:'DataFest City Fit Score Predictor',u:'https://youtu.be/WEQv2ptgBrs',y:'Spring 2025',c:'datasci',tech:['Python','Streamlit','Scikit-learn','K-Means','Pandas','Plotly'],d:`Interactive Streamlit dashboards including a K-means model that predicts optimal city-industry fit scores for commercial lease optimization across U.S. cities. Code: <a href="https://github.com/paul821/paul821.github.io/blob/master/workfiles/datafest_app.py" target="_blank" rel="noopener">datafest_app.py</a>.`},
+    {t:'Buehler Center - Health Policy Pipeline',u:'https://github.com/paul821/paul821.github.io/blob/master/workfiles/enet.py',y:'Summer 2025',c:['datasci','research'],tech:['Python','Scikit-learn','Elastic Net','Logistic Regression'],d:`Elastic Net feature-selection pipeline for 1,600+ census predictors across 76 tract-years to predict public-health intervention uptake, raising model AUC by 47% through bootstrap stability analysis and univariate screening.`},
+    {t:'RA Macroeconomic Data Analysis',u:'https://github.com/paul821/ra',y:'Jan 2025',c:['datasci','markets','research'],tech:['Python','Jupyter','FRED API'],d:`Collected FactSet macro-financial data on Federal Reserve policy impacts and redesigned a debt-classification framework; generated stratified Python plots for research publication.`},
+    {t:'Tesla Volatility Project',u:'https://github.com/paul821/tesla_volatility_project',y:'Summer 2023',c:['datasci','markets'],tech:['Python','GARCH','LSTM','ARIMA'],d:`Modeled Tesla stock volatility using GARCH, LSTM, and ARIMA approaches, comparing forecasting accuracy across methods.`},
+    {t:'Economic Indicator Forecasts (IEEE)',u:'https://ieeexplore.ieee.org/document/8796801',y:'Fall 2023',c:['research','markets'],tech:['Python','Statistical Modeling','Forecasting','MATLAB'],d:`Co-authored IEEE paper analyzing economic performance using computational statistics, Fourier fits, and exceedance-probability distributions applied to stock-market indicators.`},
     {t:'NESARC Alcohol Epidemiology Analysis',u:'https://github.com/paul821/nesarc',y:'Fall 2019',c:'research',tech:['R','Statistical Analysis','Data Cleaning','Regression'],d:`Analyzed NESARC survey data to evaluate the influence of alcohol and drug use on parolee outcomes using regression and statistical testing. Report: <a href="https://github.com/paul821/paul821.github.io/blob/master/workfiles/Evaluation%20of%20the%20Influence%20of%20Alcohol%20and%20Drugs%20on%20Parolees%20copy.pdf" target="_blank" rel="noopener">PDF</a>.`},
-    {t:'MLB All-Star Predictor',u:'https://github.com/paul821/all-star-predictor',y:'Dec 2022',c:'research',tech:['Python','Machine Learning','Jupyter'],d:`Machine-learning model to predict MLB All-Star selections based on player performance statistics.`},
+    {t:'MLB All-Star Predictor',u:'https://github.com/paul821/all-star-predictor',y:'Dec 2022',c:'datasci',tech:['Python','Machine Learning','Jupyter'],d:`Machine-learning model to predict MLB All-Star selections based on player performance statistics.`},
     {t:'Periodicity of Franchise Performances',u:'https://github.com/paul821/paul821.github.io/blob/master/workfiles/Chanyeol%20Kim_Periodicity%20Of%20The%20Franchise%20Performances%20of%20NBA%20NHL%20And%20MLB.pdf',y:'Summer 2019',c:'research',tech:['MATLAB','Time Series','Fourier Transform','Data Viz'],d:`Statistical study of cyclical patterns in NBA, NHL, and MLB franchise performance, using time-series analysis and Fourier transforms to find periodic trends. Published in KSCY.`},
     {t:'Holt-Winters Forecasting Model',u:'https://github.com/paul821/paul821.github.io/blob/master/workfiles/holt.pdf',y:'Winter 2019',c:'research',tech:['Excel','Time Series','Forecasting','Statistical Modeling'],d:`Implementation and analysis of Holt-Winters exponential smoothing for time-series forecasting, with comparison against other techniques and real-world applications.`},
+    {t:'Honors Thesis',u:'https://doi.org/10.21985/n2-5tq4-gv92',y:'2026',c:'research',tech:['Honors Thesis','Northwestern IEMS'],d:``},
+    {t:'Dissertation Sketch',u:'https://cpkim0821.substack.com/p/dissertation-sketch',y:'Jun 2026',c:'research',tech:['Working Paper','Substack'],d:``},
+    {t:'How the Catholic Church Diagnosed Economic Disruption from the Steam Engine to GPT',u:'https://cpkim0821.substack.com/p/papal',y:'Jun 2026',c:'research',tech:['Essay','Economic History','Substack'],d:`Essay arguing that the Catholic Church's response to AI in 2026 repeats the diagnostic structure of its 1891 response to industrialization - naming the disruption, tracing its philosophical roots, rejecting purely technical fixes, and advancing human dignity as the corrective - across five disruption cycles.`},
+    {t:'Earthquakes',u:'https://cpkim0821.substack.com/p/earthquakes',y:'Jun 2026',c:'research',tech:['Essay','Substack'],d:``},
+    {t:'Waves',u:'https://cpkim0821.substack.com/p/waves',y:'Jun 2026',c:'research',tech:['Essay','Substack'],d:``},
+    {t:'Baseball',u:'https://cpkim0821.substack.com/p/baseball',y:'Jun 2026',c:'research',tech:['Essay','Substack'],d:``},
+    {t:'LVMH: Investment Thesis and Outlook',u:'https://cpkim0821.substack.com/p/lvmh-investment-thesis-and-outlook',y:'Mar 2026',c:'markets',tech:['Equity Research','Valuation','Substack'],d:`Equity research note developing an investment thesis and forward outlook for LVMH.`},
+    {t:'CVS Health: 45-Day Outlook',u:'https://cpkim0821.substack.com/p/cvs-health-cvs-45-day-outlook',y:'Mar 2026',c:'markets',tech:['Equity Research','Forecasting','Substack'],d:`A 45-day directional outlook on CVS Health, weighing near-term catalysts.`},
+    {t:'Tesla v Ford: EV Truck Competitive Analysis',u:'https://cpkim0821.substack.com/p/tesla-v-ford-ev-truck-competitive',y:'Mar 2026',c:'markets',tech:['Equity Research','Competitive Analysis','Substack'],d:`Competitive analysis of Tesla and Ford in the electric-truck market.`},
+    {t:'AAPL 12-Month Outlook',u:'https://cpkim0821.substack.com/p/aapl-12-month-outlook',y:'Mar 2026',c:'markets',tech:['Equity Research','Forecasting','Substack'],d:`A twelve-month outlook on Apple stock.`},
 
     {t:'Time Series Forecaster (IEMS 382)',u:'https://github.com/paul821/time-series-forecaster',y:'Winter 2026',c:'coursework',tech:['Python','Streamlit','Plotly'],d:`Interactive coursework helper for IEMS 382 implementing four classical forecasting methods - moving average, single exponential smoothing, Holt's linear trend, and Winter's multiplicative model - with automatic parameter optimization.`},
-    {t:'Portfolio Optimizer (KELLG Investments)',u:'https://paul-portfolio-optimizer.streamlit.app/',y:'Fall 2025',c:'coursework',tech:['Python','Streamlit','Asset Management','Finance'],d:`An interactive Python portfolio optimizer built as a helper for Kellogg's Investments course, producing optimal per-asset allocations from user input.`},
+    {t:'Portfolio Optimizer (KELLG Investments)',u:'https://paul-portfolio-optimizer.streamlit.app/',y:'Fall 2025',c:['coursework','markets'],tech:['Python','Streamlit','Asset Management','Finance'],d:`An interactive Python portfolio optimizer built as a helper for Kellogg's Investments course, producing optimal per-asset allocations from user input.`},
     {t:'ECON 349 - Industrial Economics Report',u:'https://www.overleaf.com/read/ctzxmbjytnhb#98c994',y:'Spring 2025',c:'coursework',tech:['Stata','Pricing','Econometrics'],d:`Econometrics report investigating pricing mechanisms and consumer behavior using regression models, with experimental design and statistical analysis of consumer data.`},
     {t:'IEMS 394 - Client Project Challenge',u:'https://www.mccormick.northwestern.edu/industrial/academics/undergraduate/client-project-challenge/projects/gpv-cpc-2025.html',y:'Spring 2025',c:'coursework',tech:['Python','Operations','Simulation','Data Analytics'],d:`Service-operations optimization for a homebuilder client: engineered a 14-step mortgage-process simulation, optimizing staffing to boost throughput by 30.7%.`},
-    {t:'IEMS 373 - Financial Engineering',u:'https://docs.google.com/presentation/d/1QjiuJj1RuBIgDIPM8AVvJHHU8NYz3KgBgHj7vCYoqdA/edit?usp=sharing',y:'Spring 2025',c:'coursework',tech:['Python','Options','Financial Analysis'],d:`Stock-pitch presentation developing a long-strangle thesis on FedEx using IV and premium analysis, with LSTM price/volatility forecasts and Black-Scholes for strike selection.`},
+    {t:'IEMS 373 - Financial Engineering',u:'https://docs.google.com/presentation/d/1QjiuJj1RuBIgDIPM8AVvJHHU8NYz3KgBgHj7vCYoqdA/edit?usp=sharing',y:'Spring 2025',c:['coursework','markets'],tech:['Python','Options','Financial Analysis'],d:`Stock-pitch presentation developing a long-strangle thesis on FedEx using IV and premium analysis, with LSTM price/volatility forecasts and Black-Scholes for strike selection.`},
     {t:'GERMAN 246 - German Culture Report',u:'https://docs.google.com/document/d/1MmiJunq7nwxQP3_y6ZycqSYJm3idYvKEWoJmp0IHZPo/edit?usp=sharing',y:'Spring 2025',c:'coursework',tech:['Cultural Analysis','Literature Review','Qualitative Methods'],d:`Event-planning paper examining contemporary German culture in a foreign setting, researching socio-cultural themes across arts, religion, philosophy, business, and behavior.`},
     {t:'ECON 324 - Western Economic History',u:'https://docs.google.com/document/d/1m6ZMUOgVwrY0j-ls31X_1XTw2DmvAirI1QUZ4APiwxM/edit?usp=sharing',y:'Winter 2025',c:'coursework',tech:['Economics','Qualitative Analysis','Research Design'],d:`Economic-analysis paper on fertility rates in developed countries, applying economic theory to real-world social trends and policy implications.`},
     {t:'IEMS 342 - Organizational Behavior',u:'https://docs.google.com/document/d/1JOUbL4xZQFq2igHDJl_qRsAGqTCeHSil_mOyexVO-Vg/edit?usp=sharing',y:'Winter 2025',c:'coursework',tech:['Leadership','Synthesis','Literature Review'],d:`Paper on leadership theories and attributes applied to real scenarios, using multiple theoretical frameworks to justify practical decisions.`},
-    {t:'KELLG_MA 328 - Competitive Strategy',u:'https://docs.google.com/presentation/d/1UuX4BAKrKmIRe3wdhmjthL3gPgzVgPCFKR0wDOIzedQ/edit?usp=sharing',y:'Fall 2024',c:'coursework',tech:['Competitive Economics','Presentation','Data Analysis'],d:`Applied competitive-economics analysis to real-world scenarios, with a presentation of visual proofs and theoretical explanations.`},
+    {t:'KELLG_MA 328 - Competitive Strategy',u:'https://docs.google.com/presentation/d/1UuX4BAKrKmIRe3wdhmjthL3gPgzVgPCFKR0wDOIzedQ/edit?usp=sharing',y:'Fall 2024',c:['coursework','markets'],tech:['Competitive Economics','Presentation','Data Analysis'],d:`Applied competitive-economics analysis to real-world scenarios, with a presentation of visual proofs and theoretical explanations.`},
     {t:'IEMS 340 - Field Project Methods',u:'https://github.com/paul821/paul821.github.io/blob/master/workfiles/draft%20of%20final%20report.pdf',y:'Winter 2022',c:'coursework',tech:['Qualitative Analysis','Interviews','Research Methods'],d:`Qualitative interview study on the influence of photography on identity construction across generations - interviewing Northwestern students, professors, and alumni.`},
     {t:'DTC Project',u:'https://github.com/paul821/paul821.github.io/blob/master/workfiles/dtc2%20makeup%20assignment%20v2.pdf',y:'Spring 2022',c:'coursework',tech:['Qualitative Analysis','Prototype','Research Methods'],d:`Design-technology-and-communication project exploring an engineering improvement and its societal and economic impact, with qualitative research and prototype analysis.`},
 
-    {t:'Epilepsy Foundation - Events Map',u:'https://epilepsychicago.org/educational-epilepsy-events-map/',y:'2021-22',c:'client',tech:['Tableau','Data Visualization','Geolocation'],d:`Led a five-person team to build an interactive Tableau dashboard with geolocation filters displaying epilepsy-training compliance data for 366 Illinois schools.`},
+    {t:'Epilepsy Foundation - Events Map',u:'https://epilepsychicago.org/educational-epilepsy-events-map/',y:'2021-22',c:['client','datasci'],tech:['Tableau','Data Visualization','Geolocation'],d:`Led a five-person team to build an interactive Tableau dashboard with geolocation filters displaying epilepsy-training compliance data for 366 Illinois schools.`},
     {t:'Panel to the People - Website',u:'https://panel2tp.wixsite.com/website',y:'2020-21',c:'client',tech:['Wix','Web Design'],d:`Built and designed the website for a student organization focused on panel-discussion events.`},
 
-    {t:'Financial Stock Blog',u:'http://paul-kim-stock-blog.vercel.app/',y:'Summer 2025',c:'production',tech:['Next.js','React','Machine Learning','APIs'],d:`An interactive stock-analytics site (Vercel/Next.js) integrating live financial-data APIs, with qualitative insights, time-series analyses, and ML-driven forecasts.`},
-    {t:'My-TDL',u:'https://my-tdl.vercel.app/',y:'Spring 2025',c:'production',tech:['React','CI/CD','CRUD','Cloud Hosting'],d:`A task-management and productivity platform with user authentication, dynamic task categorization, and progress tracking.`},
+    {t:'Financial Stock Blog',u:'http://paul-kim-stock-blog.vercel.app/',y:'Summer 2025',c:['production','markets'],tech:['Next.js','React','Machine Learning','APIs'],d:`An interactive stock-analytics site (Vercel/Next.js) integrating live financial-data APIs, with qualitative insights, time-series analyses, and ML-driven forecasts.`},
+    {t:'My-TDL',u:'https://my-tdl.vercel.app/',y:'Spring 2025',c:'personal',tech:['React','CI/CD','CRUD','Cloud Hosting'],d:`A task-management and productivity platform with user authentication, dynamic task categorization, and progress tracking.`},
 
-    {t:'GRE Vocab',u:'https://gre-vocab-ten.vercel.app',y:'Mar 2026',c:'experiments',tech:['TypeScript','Next.js'],d:`A vocabulary study app for GRE prep with interactive flashcards and progress tracking.`},
-    {t:'Poker Theory',u:'https://poker-theory.vercel.app',y:'Mar 2026',c:'experiments',tech:['TypeScript','Next.js'],d:`An interactive poker tool for exploring hand ranges, pot odds, and decision-making frameworks.`},
-    {t:'WOW - Workout of the Week',u:'https://wow-eta-puce.vercel.app',y:'Fall 2025',c:'experiments',tech:['TypeScript','Supabase'],d:`A fitness app for logging and sharing weekly workout routines, with persistent storage.`},
-    {t:'Digital Business Card',u:'http://paul-kim-business-card.vercel.app/',y:'Spring 2025',c:'experiments',tech:['React','Deployment','APIs'],d:`A personal-branding site (Vercel/React) with responsive design and integrated GitHub/LinkedIn components.`},
-    {t:'Personal Portfolio Website',u:'https://paul821.github.io',y:'Since 2020',c:'experiments',tech:['HTML','CSS','JavaScript'],d:`This site - a personal portfolio of professional, academic, and creative work, hand-built and always under revision.`}
+    {t:'GRE Vocab',u:'https://gre-vocab-ten.vercel.app',y:'Mar 2026',c:'personal',tech:['TypeScript','Next.js'],d:`A vocabulary study app for GRE prep with interactive flashcards and progress tracking.`},
+    {t:'Poker Theory',u:'https://poker-theory.vercel.app',y:'Mar 2026',c:'personal',tech:['TypeScript','Next.js'],d:`An interactive poker tool for exploring hand ranges, pot odds, and decision-making frameworks.`},
+    {t:'WOW - Workout of the Week',u:'https://wow-eta-puce.vercel.app',y:'Fall 2025',c:'personal',tech:['TypeScript','Supabase'],d:`A fitness app for logging and sharing weekly workout routines, with persistent storage.`},
+    {t:'Digital Business Card',u:'http://paul-kim-business-card.vercel.app/',y:'Spring 2025',c:'personal',tech:['React','Deployment','APIs'],d:`A personal-branding site (Vercel/React) with responsive design and integrated GitHub/LinkedIn components.`},
+    {t:'Personal Portfolio Website',u:'https://paul821.github.io',y:'Since 2020',c:'personal',tech:['HTML','CSS','JavaScript'],d:`This site - a personal portfolio of professional, academic, and creative work, hand-built and always under revision.`}
   ];
 
   var filtersEl=document.getElementById('filters'), indexEl=document.getElementById('index');
-  function count(k){return k==='all'?WORKS.length:WORKS.filter(function(w){return w.c===k;}).length;}
+  function catsOf(w){return Array.isArray(w.c)?w.c:[w.c];}
+  function count(k){return k==='all'?WORKS.length:WORKS.filter(function(w){return catsOf(w).indexOf(k)>=0;}).length;}
   var current='all';
 
   function renderFilters(){
@@ -156,7 +169,7 @@
     Array.prototype.forEach.call(filtersEl.children,function(b){b.addEventListener('click',function(){setFilter(b.getAttribute('data-k'));});});
   }
   function renderIndex(){
-    var list=current==='all'?WORKS:WORKS.filter(function(w){return w.c===current;});
+    var list=current==='all'?WORKS:WORKS.filter(function(w){return catsOf(w).indexOf(current)>=0;});
     var html='';
     list.forEach(function(w,i){
       var n=(i+1<10?'0':'')+(i+1);
@@ -166,7 +179,7 @@
         +'<span class="e-body"><span class="e-title">'+w.t+'</span>'
         +'<span class="e-desc">'+w.d+'</span><span class="tags">'+tags+'</span></span>'
         +'<span class="e-meta"><span class="yr">'+w.y+'</span>'
-        +'<span class="cat-label">'+CATLABEL[w.c]+'</span><span class="arr">↗</span></span>'
+        +'<span class="cat-label">'+catsOf(w).map(function(k){return CATLABEL[k];}).join(' · ')+'</span><span class="arr">↗</span></span>'
         +'</a>';
     });
     indexEl.innerHTML=html;

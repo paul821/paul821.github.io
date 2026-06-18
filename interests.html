@@ -8,7 +8,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..700&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400..900;1,400..900&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <script>document.documentElement.className+=' js';</script>
 <link rel="stylesheet" href="motion.css">
 <style>
@@ -18,14 +18,14 @@
   a{color:inherit;}
   .wrap{max-width:1180px;margin:0 auto;padding:0 40px;}
   .masthead{display:flex;justify-content:space-between;align-items:baseline;padding:30px 0 26px;border-bottom:1px solid var(--line);}
-  .brand{font-family:'Bodoni Moda',serif;font-size:21px;text-decoration:none;}
+  .brand{font-family:'Archivo',sans-serif;font-weight:700;font-size:21px;text-decoration:none;}
   nav.top a{font-size:13px;letter-spacing:.03em;color:var(--mut);text-decoration:none;margin-left:26px;}
   nav.top a:hover,nav.top a.here{color:var(--ink);}
   @media(max-width:720px){nav.top a{margin-left:15px;font-size:12px;}.masthead{flex-direction:column;gap:14px;}}
 
   .head{padding:60px 0 8px;}
   .head .eyebrow{font-size:13px;letter-spacing:.04em;color:var(--mut);}
-  .head h1{font-family:'Bodoni Moda',serif;font-weight:500;font-size:clamp(52px,9.5vw,120px);line-height:.9;letter-spacing:-.02em;margin-top:6px;}
+  .head h1{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(52px,9.5vw,120px);line-height:.9;letter-spacing:-.02em;margin-top:6px;}
   .head .sub{font-size:15px;color:var(--mut);margin-top:14px;max-width:54ch;}
 
   .app-window{margin:30px 0 14px;border:1.5px solid var(--ink);background:var(--paper);overflow:hidden;}
@@ -37,7 +37,7 @@
   .app-bar .open:hover{color:var(--accent);}
   .app-frame{display:block;width:100%;height:clamp(640px,90vh,960px);border:0;background:#181818;}
 
-  .caption{font-family:'Bodoni Moda',serif;font-style:italic;font-size:18px;color:#3a352d;max-width:60ch;margin:2px 0 8px;}
+  .caption{font-family:'Archivo',sans-serif;font-style:italic;font-size:18px;color:#3a352d;max-width:60ch;margin:2px 0 8px;}
   .caption .credit{font-family:'Jost',sans-serif;font-style:normal;font-size:13px;color:var(--mut);display:block;margin-top:8px;}
 
   .colophon{border-top:1px solid var(--line);margin-top:40px;}
@@ -66,14 +66,12 @@
   <div class="app-window m-reveal">
     <div class="app-bar">
       <span class="dots"><i></i><i></i><i></i></span>
-      <span class="label">Interests - a hand-built library</span>
       <a class="open" href="spotify-app.html" target="_blank" rel="noopener">Open full screen ↗</a>
     </div>
     <iframe class="app-frame" src="spotify-app.html" title="Interests - a hand-built music library" loading="lazy"></iframe>
   </div>
 
   <p class="caption m-reveal">
-    Press a tile to read why it matters and to hear the track behind it. The player lives at the bottom of the window.
     <span class="credit">Spotify layout after Sheelah Brennan, rebuilt and filled by hand.</span>
   </p>
 </main>

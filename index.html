@@ -14,7 +14,7 @@
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..700&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400..900;1,400..900&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <script>document.documentElement.className+=' js';</script>
 <link rel="stylesheet" href="motion.css">
 <style>
@@ -24,20 +24,18 @@
   a{color:inherit;}
   .wrap{max-width:1180px;margin:0 auto;padding:0 40px;}
   .masthead{display:flex;justify-content:space-between;align-items:baseline;padding:30px 0 26px;border-bottom:1px solid var(--line);}
-  .brand{font-family:'Bodoni Moda',serif;font-size:21px;text-decoration:none;}
+  .brand{font-family:'Archivo',sans-serif;font-weight:700;font-size:21px;text-decoration:none;}
   nav.top a{font-size:13px;letter-spacing:.03em;color:var(--mut);text-decoration:none;margin-left:26px;}
   nav.top a:hover{color:var(--ink);}
   @media(max-width:720px){nav.top a{margin-left:15px;font-size:12px;}.masthead{flex-direction:column;gap:14px;}}
 
-  .hero{padding:72px 0 30px;}
-  .hero .eyebrow{font-size:13px;letter-spacing:.04em;color:var(--mut);margin-bottom:18px;}
-  .hero h1{font-family:'Bodoni Moda',serif;font-weight:500;font-size:clamp(38px,6.4vw,84px);line-height:1.0;letter-spacing:-.015em;max-width:18ch;}
-  .hero h1 em{font-style:italic;font-weight:400;}
+  .identity .tagline{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(26px,3.2vw,42px);line-height:1.06;letter-spacing:-.015em;margin-bottom:14px;}
+  .identity .tagline em{font-style:italic;font-weight:400;}
 
-  .band{display:grid;grid-template-columns:0.82fr 1.18fr;gap:44px;padding:24px 0 36px;align-items:end;border-top:1px solid var(--line);}
+  .band{display:grid;grid-template-columns:0.82fr 1.18fr;gap:44px;padding:46px 0 36px;align-items:start;border-top:0;}
   .portrait img{width:100%;display:block;border:1px solid var(--ink);background:#dcd8cd;}
-  .identity .who{font-family:'Bodoni Moda',serif;font-weight:500;font-size:clamp(22px,2.5vw,32px);line-height:1.08;letter-spacing:-.01em;}
-  .identity .geo{font-family:'Bodoni Moda',serif;font-style:italic;font-size:clamp(19px,2vw,25px);margin-top:10px;color:#3a352d;}
+  .identity .who{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(22px,2.5vw,32px);line-height:1.08;letter-spacing:-.01em;}
+  .identity .geo{font-family:'Archivo',sans-serif;font-style:italic;font-size:clamp(19px,2vw,25px);margin-top:10px;color:#3a352d;}
   .identity .thesis{font-size:15px;line-height:1.6;max-width:46ch;margin-top:16px;color:#4b463d;}
   .signature{margin-top:22px;}
   .signature svg{height:clamp(60px,8vw,92px);width:auto;display:block;}
@@ -51,19 +49,19 @@
   .mini .row:first-of-type{border-top:0;}
   .mini .row:hover .mt{color:var(--accent);}
   .mn{font-size:13px;color:var(--mut);}
-  .mt{font-family:'Bodoni Moda',serif;font-weight:500;font-size:clamp(19px,2vw,26px);line-height:1.05;}
+  .mt{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(19px,2vw,26px);line-height:1.05;}
   .mmeta{font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin-top:4px;}
   .soon{font-size:9px;border:1px solid var(--accent2);color:var(--accent2);padding:1px 5px;margin-left:8px;letter-spacing:.08em;text-transform:uppercase;vertical-align:2px;}
-  .arr{font-family:'Bodoni Moda',serif;font-style:italic;font-size:16px;color:var(--mut);}
+  .arr{font-family:'Archivo',sans-serif;font-style:italic;font-size:16px;color:var(--mut);}
   .seeall{display:inline-block;margin-top:18px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;border-bottom:2px solid var(--accent);padding-bottom:3px;}
 
   .currently .blk{padding:14px 0;border-top:1px solid var(--line);}
   .currently .blk:first-of-type{border-top:0;}
   .currently .k{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut);}
-  .currently .v{font-family:'Bodoni Moda',serif;font-size:21px;margin-top:4px;}
+  .currently .v{font-family:'Archivo',sans-serif;font-size:21px;margin-top:4px;}
   .currently .v small{font-family:'Jost',sans-serif;font-size:13px;color:var(--mut);}
   .globe{margin-top:12px;display:flex;align-items:center;gap:14px;padding:15px;border:1px solid var(--ink);text-decoration:none;color:inherit;}
-  .globe .big{font-family:'Bodoni Moda',serif;font-weight:500;font-size:34px;line-height:.9;}
+  .globe .big{font-family:'Archivo',sans-serif;font-weight:800;font-size:34px;line-height:.9;}
   .globe .gs{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);}
 
   .colophon{border-top:1px solid var(--line);margin-top:40px;}
@@ -87,15 +85,12 @@
 </header>
 
 <main class="wrap">
-  <section class="hero">
-    <h1 data-typing>Using data as a lens to rationalize the <em>irrational</em> and uncover the <em>unknown</em>.</h1>
-  </section>
-
   <section class="band m-reveal">
     <div class="portrait">
       <img src="face.png" alt="Stylized portrait of Chanyeol Paul Kim" />
     </div>
     <div class="identity">
+      <p class="tagline" data-typing>Using data as a lens to rationalize the <em>irrational</em> and uncover the <em>unknown</em>.</p>
       <p class="who">A creative at heart, whether in what I make or where I aim my methods.</p>
       <p class="geo">From Korea to the Philippines to Chicago.</p>
       <p class="thesis">I build models and tools that find structure in noise: epidemics, markets, sports, sound. Good method is invented, not just followed.</p>
@@ -183,10 +178,10 @@
         <span><span class="mt">CLT Calibration Pipeline</span></span>
         <span class="arr">↗</span>
       </a>
-      <a class="row" href="works.html">
+      <a class="row" href="https://github.com/paul821/paul821.github.io/blob/master/workfiles/enet.py" target="_blank" rel="noopener">
         <span class="mn">03</span>
-        <span><span class="mt">BxB<span class="soon">soon</span></span></span>
-        <span class="arr">→</span>
+        <span><span class="mt">BxB - Buehler Center</span></span>
+        <span class="arr">↗</span>
       </a>
       <a class="seeall" href="works.html">See all work →</a>
     </div>
