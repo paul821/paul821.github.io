@@ -12,7 +12,7 @@
 <script>document.documentElement.className+=' js';</script>
 <link rel="stylesheet" href="motion.css">
 <style>
-  :root{--paper:#F4F3EF;--ink:#14120E;--night:#15131B;--star:#F4F3EF;--mut:#8d887f;--line:rgba(20,18,14,.14);--accent:#1A33E0;--accent-soft:#5B79FF;}
+  :root{--paper:#F4F3EF;--ink:#14120E;--night:#15131B;--star:#F4F3EF;--mut:#8d887f;--line:rgba(20,18,14,.14);--accent:#1A33E0;--accent2:#4E2A84;--accent-soft:#5B79FF;}
   *{box-sizing:border-box;margin:0;padding:0;}
   body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font-weight:400;-webkit-font-smoothing:antialiased;line-height:1.5;}
   a{color:inherit;}
@@ -26,19 +26,19 @@
   @media(max-width:720px){nav.top a{margin-left:16px;font-size:12px;}.masthead{flex-direction:column;gap:14px;}}
 
   .intro{padding:74px 0 40px;}
-  .intro .lead{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(28px,4.4vw,56px);line-height:1.08;letter-spacing:-.01em;max-width:18ch;}
-  .intro .lead em{font-style:italic;}
+  .intro .lead{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(28px,4.4vw,56px);line-height:1.08;letter-spacing:-.01em;}
+  .intro .lead em{font-style:italic;color:var(--accent2);}
   .seclabel{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut);padding-bottom:8px;border-bottom:1px solid var(--line);margin-bottom:6px;}
 
   .paul{padding:30px 0 70px;}
   .acc{border-bottom:1px solid var(--line);}
   .acc>button{width:100%;background:none;border:0;cursor:pointer;display:flex;align-items:baseline;gap:24px;padding:22px 0;text-align:left;color:inherit;}
   .acc .ttl{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(26px,3.6vw,42px);flex:1;}
-  .acc .ttl .init{color:var(--accent);font-size:1.22em;}
+  .acc .ttl .init{color:var(--accent2);font-size:1.22em;}
   .acc .pl{font-size:24px;color:var(--mut);transition:transform .25s;}
   .acc.open .pl{transform:rotate(45deg);}
   .acc .body{max-height:0;overflow:hidden;transition:max-height .5s ease;}
-  .acc .body .inner{padding:0 0 26px clamp(0px,7vw,calc(1.1em + 24px));max-width:62ch;}
+  .acc .body .inner{padding:0 0 26px clamp(0px,7vw,calc(1.1em + 24px));}
   .acc .body p{margin-bottom:14px;color:#2c2820;font-size:16px;line-height:1.62;}
   .acc .body p a{color:var(--accent);}
 
