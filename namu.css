@@ -68,7 +68,9 @@ a:hover {
 }
 
 #article {
-  padding:1.5rem;
+  padding:1.5rem 2rem;
+  max-width:1180px;
+  margin:0 auto;
 }
 
 

@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Chanyeol Paul Kim</title>
-<meta name="description" content="Chanyeol Paul Kim — Northwestern IEMS. Using data as a lens to rationalize the irrational and uncover the unknown. From Korea to the Philippines to Chicago." />
+<meta name="description" content="Chanyeol Paul Kim - Northwestern IEMS. Using data as a lens to rationalize the irrational and uncover the unknown. From Korea to the Philippines to Chicago." />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 <meta property="og:title" content="Chanyeol Paul Kim" />
 <meta property="og:description" content="Using data as a lens to rationalize the irrational and uncover the unknown." />
@@ -88,7 +88,6 @@
 
 <main class="wrap">
   <section class="hero">
-    <p class="eyebrow">Chanyeol Paul Kim — Northwestern IEMS</p>
     <h1 data-typing>Using data as a lens to rationalize the <em>irrational</em> and uncover the <em>unknown</em>.</h1>
   </section>
 
@@ -99,7 +98,7 @@
     <div class="identity">
       <p class="who">A creative at heart, whether in what I make or where I aim my methods.</p>
       <p class="geo">From Korea to the Philippines to Chicago.</p>
-      <p class="thesis">I build models and tools that find structure in noise — epidemics, markets, sports, sound — and I treat method as a creative act, not a procedure.</p>
+      <p class="thesis">I build models and tools that find structure in noise: epidemics, markets, sports, sound. Good method is invented, not just followed.</p>
       <div class="signature" aria-hidden="true">
         <svg class="sig-svg" viewBox="0 0 1844.19 695.32" role="img" aria-label="Chanyeol Paul Kim signature" xmlns="http://www.w3.org/2000/svg">
           <path d="M776.45,236.04c-18.21,10.77-39.48,10.93-59.93,8.71c-21.45-2.33-42.66-7.11-64.33-7.09
@@ -176,17 +175,17 @@
       <div class="sec">Selected work</div>
       <a class="row" href="https://doi.org/10.21985/n2-5tq4-gv92" target="_blank" rel="noopener">
         <span class="mn">01</span>
-        <span><span class="mt">Honors Thesis</span><span class="mmeta">Economics · Northwestern · DOI</span></span>
+        <span><span class="mt">Honors Thesis</span></span>
         <span class="arr">↗</span>
       </a>
       <a class="row" href="https://github.com/paul821/clt-calibration-pipeline" target="_blank" rel="noopener">
         <span class="mn">02</span>
-        <span><span class="mt">CLT Calibration Pipeline</span><span class="mmeta">Research · Epidemic modeling</span></span>
+        <span><span class="mt">CLT Calibration Pipeline</span></span>
         <span class="arr">↗</span>
       </a>
       <a class="row" href="works.html">
         <span class="mn">03</span>
-        <span><span class="mt">BxB<span class="soon">soon</span></span><span class="mmeta">In progress</span></span>
+        <span><span class="mt">BxB<span class="soon">soon</span></span></span>
         <span class="arr">→</span>
       </a>
       <a class="seeall" href="works.html">See all work →</a>
@@ -196,7 +195,7 @@
       <div class="sec">Currently</div>
       <div class="blk">
         <div class="k">Listening</div>
-        <div class="v" id="listening">Korean R&amp;B <small>— via Spotify</small></div>
+        <div class="v" id="listening">Korean R&amp;B <small>- via Spotify</small></div>
       </div>
       <div class="blk">
         <div class="k">Building</div>
@@ -230,8 +229,8 @@
     if(SPOTIFY_ENDPOINT){
       fetch(SPOTIFY_ENDPOINT).then(function(r){return r.json();}).then(function(d){
         var l=document.getElementById('listening');if(!l)return;
-        if(d&&d.nowPlaying&&d.track){l.innerHTML=d.track+(d.artist?' <small>— '+d.artist+'</small>':'');}
-        else if(d&&d.topGenre){l.innerHTML=d.topGenre+' <small>— lately, via Spotify</small>';}
+        if(d&&d.nowPlaying&&d.track){l.innerHTML=d.track+(d.artist?' <small>- '+d.artist+'</small>':'');}
+        else if(d&&d.topGenre){l.innerHTML=d.topGenre+' <small>- lately, via Spotify</small>';}
       }).catch(function(){});
     }
   })();
