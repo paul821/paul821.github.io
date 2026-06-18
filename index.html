@@ -1,70 +1,108 @@
 <!doctype html>
-  <html>
-  <head>
-    <title>Chanyeol Paul Kim</title>
-    <meta charset = "utf-8"/>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
-    <link href='https://fonts.googleapis.com/css?family=Heebo' rel='stylesheet' type='text/css'>
-    <link rel="stylesheet" type="text/css" href="main.css"/>
-    
-  </head>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Chanyeol Paul Kim</title>
+<meta name="description" content="Chanyeol Paul Kim — Northwestern IEMS. Using data as a lens to rationalize the irrational and uncover the unknown. From Korea to the Philippines to Chicago." />
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<meta property="og:title" content="Chanyeol Paul Kim" />
+<meta property="og:description" content="Using data as a lens to rationalize the irrational and uncover the unknown." />
+<meta property="og:image" content="https://paul821.github.io/face.png" />
+<meta property="og:url" content="https://paul821.github.io" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..700&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<script>document.documentElement.className+=' js';</script>
+<link rel="stylesheet" href="motion.css">
+<style>
+  :root{--paper:#F4F3EF;--ink:#14120E;--mut:#8d887f;--line:rgba(20,18,14,.14);--accent:#1A33E0;--accent2:#4E2A84;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font-weight:400;-webkit-font-smoothing:antialiased;line-height:1.5;}
+  a{color:inherit;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 40px;}
+  .masthead{display:flex;justify-content:space-between;align-items:baseline;padding:30px 0 26px;border-bottom:1px solid var(--line);}
+  .brand{font-family:'Bodoni Moda',serif;font-size:21px;text-decoration:none;}
+  nav.top a{font-size:13px;letter-spacing:.03em;color:var(--mut);text-decoration:none;margin-left:26px;}
+  nav.top a:hover{color:var(--ink);}
+  @media(max-width:720px){nav.top a{margin-left:15px;font-size:12px;}.masthead{flex-direction:column;gap:14px;}}
 
-  <body>
-    <header class = "container-fluid" id="navbar">
-      <div class = "row">
-        <nav class="navbar navbar-expand-lg bg-transparent">
-          <div class="container-fluid">
-            <a class="navbar-brand" href="#" style="color:#4E2A84">Chanyeol Paul Kim</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
-              <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
-              <div class="navbar-nav">
-                <a class="nav-link" href="profile.html" style="color:#4E2A84">Profile</a>
-                <a class="nav-link" href="resume.html" style="color:#4E2A84">Resume</a>
-                <a class="nav-link" href="works.html" style="color:#4E2A84">Works</a>
-                <a class="nav-link" href="https://www.instagram.com/publicly.personal/" style="color:#4E2A84">Arts</a>
-                <a class="nav-link" href="interests.html" style="color:#4E2A84">Interests</a>
-              </div>
-            </div>
-          </div>
-        </nav>
+  .hero{padding:72px 0 30px;}
+  .hero .eyebrow{font-size:13px;letter-spacing:.04em;color:var(--mut);margin-bottom:18px;}
+  .hero h1{font-family:'Bodoni Moda',serif;font-weight:500;font-size:clamp(38px,6.4vw,84px);line-height:1.0;letter-spacing:-.015em;max-width:18ch;}
+  .hero h1 em{font-style:italic;font-weight:400;}
 
+  .band{display:grid;grid-template-columns:0.82fr 1.18fr;gap:44px;padding:24px 0 36px;align-items:end;border-top:1px solid var(--line);}
+  .portrait img{width:100%;display:block;border:1px solid var(--ink);background:#dcd8cd;}
+  .identity .who{font-family:'Bodoni Moda',serif;font-weight:500;font-size:clamp(22px,2.5vw,32px);line-height:1.08;letter-spacing:-.01em;}
+  .identity .geo{font-family:'Bodoni Moda',serif;font-style:italic;font-size:clamp(19px,2vw,25px);margin-top:10px;color:#3a352d;}
+  .identity .thesis{font-size:15px;line-height:1.6;max-width:46ch;margin-top:16px;color:#4b463d;}
+  .signature{margin-top:22px;}
+  .signature svg{height:clamp(60px,8vw,92px);width:auto;display:block;}
+  .signature path{fill:var(--ink);}
+  .signature.draw svg{animation:sign 1.8s ease forwards;}
+  @keyframes sign{from{clip-path:inset(0 100% 0 0);}to{clip-path:inset(0 0 0 0);}}
 
-        <div class = "container-fluid maincontent d-flex">
-          <div class = "col-sm-6">
-            <div>
-              <p>
-                Welcome to my website. This would contain my milestone achievements as well as projects, resume, and links to other tracks I've left in the Internet.
-              </p>
-            </div>
-            <div>
-              <p>
-                Some of these are meant to be for professional settings; others are meant to be a reflection of my personal side.
-              </p>
-            </div>
-            <div>
-              <p>
-                Note that I'm building this from scratch using HTML and other relevant languages. The website will look better as I build more knowledge on website development.
-              </p>
-            </div>
-            
-            <div position: "relative">
-              
-              
-          <!-- Generator: Adobe Illustrator 25.2.1, SVG Export Plug-In  -->
-          <svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
-          width="100%" viewBox="0 0 1844.19 695.32" position:"absolute"
-          style="overflow:visible;enable-background:new 0 0 1844.19 695.32;" xml:space="preserve">
-          <style type="text/css">
-          .st0{fill:#FFFFFF;stroke:#000000;stroke-miterlimit:10;}
-        </style>
-        <defs>
-        </defs>
-        <path class="st0" d="M0,36.59"/>
-        <g>
-          <g>
-            <path d="M776.45,236.04c-18.21,10.77-39.48,10.93-59.93,8.71c-21.45-2.33-42.66-7.11-64.33-7.09
+  .lower{display:grid;grid-template-columns:1.5fr 1fr;gap:48px;padding:34px 0 14px;border-top:1px solid var(--line);}
+  .sec{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut);padding-bottom:6px;}
+  .mini .row{display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:baseline;padding:15px 0;border-top:1px solid var(--line);text-decoration:none;color:inherit;}
+  .mini .row:first-of-type{border-top:0;}
+  .mini .row:hover .mt{color:var(--accent);}
+  .mn{font-size:13px;color:var(--mut);}
+  .mt{font-family:'Bodoni Moda',serif;font-weight:500;font-size:clamp(19px,2vw,26px);line-height:1.05;}
+  .mmeta{font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin-top:4px;}
+  .soon{font-size:9px;border:1px solid var(--accent2);color:var(--accent2);padding:1px 5px;margin-left:8px;letter-spacing:.08em;text-transform:uppercase;vertical-align:2px;}
+  .arr{font-family:'Bodoni Moda',serif;font-style:italic;font-size:16px;color:var(--mut);}
+  .seeall{display:inline-block;margin-top:18px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;border-bottom:2px solid var(--accent);padding-bottom:3px;}
+
+  .currently .blk{padding:14px 0;border-top:1px solid var(--line);}
+  .currently .blk:first-of-type{border-top:0;}
+  .currently .k{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut);}
+  .currently .v{font-family:'Bodoni Moda',serif;font-size:21px;margin-top:4px;}
+  .currently .v small{font-family:'Jost',sans-serif;font-size:13px;color:var(--mut);}
+  .globe{margin-top:12px;display:flex;align-items:center;gap:14px;padding:15px;border:1px solid var(--ink);text-decoration:none;color:inherit;}
+  .globe .big{font-family:'Bodoni Moda',serif;font-weight:500;font-size:34px;line-height:.9;}
+  .globe .gs{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);}
+
+  .colophon{border-top:1px solid var(--line);margin-top:40px;}
+  .colophon .inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;padding:24px 0 48px;font-size:13px;color:var(--mut);}
+  .colophon a{color:var(--mut);text-decoration:none;}
+  .colophon a:hover{color:var(--ink);}
+
+  @media(max-width:760px){.band{grid-template-columns:1fr;gap:24px;}.lower{grid-template-columns:1fr;gap:30px;}}
+</style>
+</head>
+<body>
+
+<header class="wrap masthead">
+  <a class="brand" href="index.html">Chanyeol Paul Kim</a>
+  <nav class="top">
+    <a href="profile.html">Profile</a>
+    <a href="resume.html">Resume</a>
+    <a href="works.html">Works</a>
+    <a href="interests.html">Interests</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <p class="eyebrow">Chanyeol Paul Kim — Northwestern IEMS</p>
+    <h1 data-typing>Using data as a lens to rationalize the <em>irrational</em> and uncover the <em>unknown</em>.</h1>
+  </section>
+
+  <section class="band m-reveal">
+    <div class="portrait">
+      <img src="face.png" alt="Stylized portrait of Chanyeol Paul Kim" />
+    </div>
+    <div class="identity">
+      <p class="who">A creative at heart, whether in what I make or where I aim my methods.</p>
+      <p class="geo">From Korea to the Philippines to Chicago.</p>
+      <p class="thesis">I build models and tools that find structure in noise — epidemics, markets, sports, sound — and I treat method as a creative act, not a procedure.</p>
+      <div class="signature" aria-hidden="true">
+        <svg class="sig-svg" viewBox="0 0 1844.19 695.32" role="img" aria-label="Chanyeol Paul Kim signature" xmlns="http://www.w3.org/2000/svg">
+          <path d="M776.45,236.04c-18.21,10.77-39.48,10.93-59.93,8.71c-21.45-2.33-42.66-7.11-64.33-7.09
             c-24.52,0.01-48.89,4.28-73.35,5.62c-24.89,1.36-49.82,1.31-74.74,1.22c-22.12-0.09-47.33,0.15-65.29-14.84
             c-0.79-0.66-2.09-1.07-3.03-0.39c-25.83,18.65-51.66,37.3-77.49,55.95c1.22,0.94,2.45,1.88,3.67,2.82
             c15.68-68.18,38.66-134.65,68.6-197.88c8.38-17.7,17.3-35.13,26.73-52.3c1.55-2.82-2.68-5.3-4.32-2.52
@@ -81,8 +119,8 @@
             c15.71,13.11,36.41,15.66,56.18,16.17c24.9,0.64,49.95,0.42,74.84-0.51c12.75-0.47,25.48-1.27,38.18-2.52
             c12.67-1.25,25.32-2.83,38.04-3.43c22.96-1.08,45.21,3.22,67.86,6.12c23.26,2.97,47.73,3.68,68.6-8.66
             C781.74,238.72,779.23,234.39,776.45,236.04L776.45,236.04z"/>
-            <path d="M454.55,170.84c3.22,0,3.22-5,0-5C451.33,165.84,451.32,170.84,454.55,170.84L454.55,170.84z"/>
-            <path d="M1018.39,15.12c0.03,14.28,0.06,28.55,0.08,42.83c0,1.94,2.11,3.05,3.76,2.16c16.27-8.79,25.83-27.12,23.49-45.5
+          <path d="M454.55,170.84c3.22,0,3.22-5,0-5C451.33,165.84,451.32,170.84,454.55,170.84L454.55,170.84z"/>
+          <path d="M1018.39,15.12c0.03,14.28,0.06,28.55,0.08,42.83c0,1.94,2.11,3.05,3.76,2.16c16.27-8.79,25.83-27.12,23.49-45.5
             c-0.18-1.45-1-2.36-2.5-2.5c-21.52-2.08-39.04,15.76-54.22,28.47c-18.04,15.09-35.7,30.65-52.89,46.7
             c-33.85,31.61-65.91,65.18-95.38,100.92c-58.79,71.31-107.15,151.52-137.8,238.93c-17.29,49.32-28.7,100.62-33.14,152.72
             c-0.14,1.69,1.71,2.75,3.16,2.41c39.85-9.34,69.23-42.12,97.49-69.5c33.27-32.25,66-65.04,98.18-98.38
@@ -128,46 +166,76 @@
             c43.69-79.34,101.42-150.24,166.25-213.24c17.85-17.35,36.26-34.11,55.11-50.36c9.52-8.2,19.11-16.37,28.93-24.22
             c10.54-8.44,22.42-16.72,36.57-15.35c-0.83-0.83-1.67-1.67-2.5-2.5c2.13,16.75-6.12,33.14-21.01,41.19
             c1.25,0.72,2.51,1.44,3.76,2.16c-0.03-14.28-0.06-28.55-0.08-42.83C1023.39,11.9,1018.39,11.89,1018.39,15.12L1018.39,15.12z"/>
-          </g>
-        </g>
-      </svg>
-    </svg>
+        </svg>
+      </div>
+    </div>
+  </section>
 
+  <section class="lower">
+    <div class="mini m-reveal">
+      <div class="sec">Selected work</div>
+      <a class="row" href="https://doi.org/10.21985/n2-5tq4-gv92" target="_blank" rel="noopener">
+        <span class="mn">01</span>
+        <span><span class="mt">Honors Thesis</span><span class="mmeta">Economics · Northwestern · DOI</span></span>
+        <span class="arr">↗</span>
+      </a>
+      <a class="row" href="https://github.com/paul821/clt-calibration-pipeline" target="_blank" rel="noopener">
+        <span class="mn">02</span>
+        <span><span class="mt">CLT Calibration Pipeline</span><span class="mmeta">Research · Epidemic modeling</span></span>
+        <span class="arr">↗</span>
+      </a>
+      <a class="row" href="works.html">
+        <span class="mn">03</span>
+        <span><span class="mt">BxB<span class="soon">soon</span></span><span class="mmeta">In progress</span></span>
+        <span class="arr">→</span>
+      </a>
+      <a class="seeall" href="works.html">See all work →</a>
+    </div>
 
-              
-              
-              
-              
-              
-              
-            </div>
-          </div>
-          <div class = "col-sm-6">
-            <img src="face.png" width="90%">
-          </div>
-        </div>
-        <div class = "container-fluid maincontent">
+    <aside class="currently m-reveal">
+      <div class="sec">Currently</div>
+      <div class="blk">
+        <div class="k">Listening</div>
+        <div class="v" id="listening">Korean R&amp;B <small>— via Spotify</small></div>
+      </div>
+      <div class="blk">
+        <div class="k">Building</div>
+        <div class="v">A pile of papers</div>
+      </div>
+      <a class="globe" href="profile.html">
+        <span class="big">3</span>
+        <span><span class="gs">Homes, one map</span><span class="gs" style="opacity:.55">See the globe →</span></span>
+      </a>
+    </aside>
+  </section>
+</main>
 
-
-
-  </div>
-
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
-
-
-
-  <script src="//cdnjs.cloudflare.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
-  <script src="signature.js"></script>
-
-</body>
-
-<footer class = "container-fluid">
-  <div class = "row">
-    <p class = "col-sm-4" width=100%> Since 2020, Paul Kim</p>
-    <p class = "col-sm-4" width=100%> 
-      <a href="https://www.linkedin.com/in/paul821/">LinkedIn</a>
-    </p>
-    <p class="col-sm-4" width=100%><a href="mailto:paulkim2024@u.northwestern.edu"> paulkim2024@u.northwestern.edu</a></p>
+<footer class="colophon">
+  <div class="wrap inner">
+    <span>© 2026 Chanyeol Paul Kim</span>
+    <a href="mailto:cpkim0821@gmail.com">cpkim0821@gmail.com</a>
+    <span>
+      <a href="https://github.com/paul821" target="_blank" rel="noopener">GitHub</a> ·
+      <a href="https://www.linkedin.com/in/paul821/" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://www.instagram.com/paulkcpaul/" target="_blank" rel="noopener">Instagram</a> ·
+      <a href="https://cpkim0821.substack.com" target="_blank" rel="noopener">Substack</a> ·
+      <a href="https://soundcloud.com/flower_from_mud" target="_blank" rel="noopener">SoundCloud</a>
+    </span>
   </div>
 </footer>
-</html> 
+
+<script>
+  (function(){
+    var SPOTIFY_ENDPOINT="";
+    if(SPOTIFY_ENDPOINT){
+      fetch(SPOTIFY_ENDPOINT).then(function(r){return r.json();}).then(function(d){
+        var l=document.getElementById('listening');if(!l)return;
+        if(d&&d.nowPlaying&&d.track){l.innerHTML=d.track+(d.artist?' <small>— '+d.artist+'</small>':'');}
+        else if(d&&d.topGenre){l.innerHTML=d.topGenre+' <small>— lately, via Spotify</small>';}
+      }).catch(function(){});
+    }
+  })();
+</script>
+<script src="motion.js"></script>
+</body>
+</html>

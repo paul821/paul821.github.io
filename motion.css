@@ -1,0 +1,27 @@
+/* Shared motion layer — scroll reveals + typing hero.
+   Progressive-enhanced: effects only apply when <html> has the "js" class,
+   so no-JS visitors see all content normally. Fully reduced-motion aware. */
+
+html.js .m-reveal{
+  opacity:0;
+  transform:translateY(18px);
+  transition:opacity .7s cubic-bezier(.2,.6,.2,1), transform .7s cubic-bezier(.2,.6,.2,1);
+  will-change:opacity, transform;
+}
+html.js .m-reveal.in{opacity:1;transform:none;}
+
+/* hero typing target stays hidden until the script reveals/types it */
+html.js [data-typing]{visibility:hidden;}
+
+.m-caret{
+  display:inline-block;width:2px;height:.82em;background:currentColor;
+  margin-left:3px;vertical-align:-.04em;animation:m-blink 1.05s step-end infinite;
+}
+.m-caret.done{animation:none;opacity:0;transition:opacity .5s ease;}
+@keyframes m-blink{50%{opacity:0;}}
+
+@media (prefers-reduced-motion: reduce){
+  html.js .m-reveal{opacity:1;transform:none;transition:none;}
+  html.js [data-typing]{visibility:visible;}
+  .m-caret{display:none;}
+}

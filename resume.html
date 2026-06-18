@@ -26,7 +26,6 @@
               <a class="nav-link" href="profile.html">Profile</a>
               <a class="nav-link" href="#">Resume</a>
               <a class="nav-link" href="works.html">Works</a>
-              <a class="nav-link" href="https://www.instagram.com/publicly.personal/">Arts</a>
               <a class="nav-link" href="interests.html">Interests</a>
             </div>
           </div>
@@ -191,6 +190,7 @@
         <div id="toc-indent">
           <span><a href="#1.">1</a>. Education</span>
           <span id="toc-indent"><a href="#1.1.">1.1</a>. Northwestern University</span>
+          <span id="toc-indent"><a href="#1.1.1.">1.1.1</a>. Coursework</span>
           <span id="toc-indent"><a href="#1.2.">1.2</a>. Seoul International School</span>
           <span><a href="#2.">2</a>. Senior Experiences</span>
           <span id="toc-indent"><a href="#2.1.">2.1</a>. Honors Thesis Candidate, Northwestern University Dept. of Economics</span>
@@ -261,8 +261,12 @@
         <li>Intramurals Softball, Ultimate Frisbee (2nd place Open division)</li>
       </ul> 
       <br>
-      COURSEWORK
-      <ul>
+    </div>
+    <h4 class="heading2 collapsible">
+      <a id="1.1.1." href="#toc">1.1.1.</a> Coursework
+    </h4>
+    <div class="con">
+      <ul id="cwlist">
         <li>
           Freshman fall <u>(Dean's List)</u>:
           <ul>
@@ -420,7 +424,7 @@
             <li> Designing Your Life <a href="https://www.mccormick.northwestern.edu/personal-development-studiolab/academics/descriptions/300-prdv-dsgn.html"> 
               (DSGN 300)</a></li>
             <li> Honors Economics Senior Seminar <a href="https://economics.northwestern.edu/undergraduate/major/honors.html">
-              (ECON 398-1)</a> <a href="https:google.com" style="color: purple;">THESIS</a></li> </li> 
+              (ECON 398-1)</a> <a href="https://doi.org/10.21985/n2-5tq4-gv92" style="color: purple;" target="_blank" rel="noopener">THESIS</a></li> </li> 
             <li> Stochastic Processes I (Graduate level) <a href="https://www.mccormick.northwestern.edu/industrial/academics/courses/descriptions/460-1.html">
               (IEMS 460-1)</a> </li> 
 
@@ -431,9 +435,9 @@
             <li> Honors Economics Senior Seminar <a href="https://economics.northwestern.edu/undergraduate/major/honors.html">
               (ECON 398-2)</a> </li> 
             <li> Behavioral Economics <a href="https://class-descriptions.northwestern.edu/5010/WCAS/ECON/27082">
-              (ECON 330)</a> </li> 
+              (ECON 330)</a> </li>
             <li> Stochastic Processses II (Graduate level; audit) <a href="https://www.mccormick.northwestern.edu/industrial/academics/courses/descriptions/keep/460-21.html">
-              (IEMS 460-2)</a> </li> 
+              (IEMS 460-2)</a> </li>
 
           </ul>
         </li>
@@ -1186,6 +1190,15 @@ Conducted market research
   <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
   <script type="text/javascript" src="collapse.js"></script>
+  <script>
+  jQuery(function($){
+    function tuck(a){var h=$(a).closest('.collapsible');h.next('.con').hide();h.css('opacity','0.5');}
+    /* Tuck coursework (1.1.1) by default */
+    var cw=document.querySelector('[id="1.1.1."]');if(cw)tuck(cw);
+    /* Tuck all Freshman experiences (6.x) by default */
+    $('a[id]').each(function(){if(/^6\.\d+\.$/.test(this.id))tuck(this);});
+  });
+  </script>
 </body>
 
 <footer class="container-fill">

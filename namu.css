@@ -339,7 +339,7 @@ iframe{
 .profiletablewrap{
   display: block;
     max-width: 100%;
-    overflow-x: auto;
+    overflow-x: hidden;
     margin: 10px 0;
   width: 400px;
   margin-left: 20px;

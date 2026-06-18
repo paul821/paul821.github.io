@@ -1,317 +1,302 @@
 <!doctype html>
-  <html>
-  <head>
-    <title>Basic Profile | Paul Kim</title>
-    <meta charset = "utf-8"/>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
-    <link href='https://fonts.googleapis.com/css?family=Heebo' rel='stylesheet' type='text/css'>
-    <link rel="stylesheet" type="text/css" href="main.css"/>
-    <link rel="stylesheet" type="text/css" href="olympic.css"/>
-  </head>
-    
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Profile — Chanyeol Paul Kim</title>
+<meta name="description" content="Paul Kim — from Korea to the Philippines to Chicago. The constellation of who he is: Philippines, Artist, Umpire, Laugh." />
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..700&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<script>document.documentElement.className+=' js';</script>
+<link rel="stylesheet" href="motion.css">
+<style>
+  :root{--paper:#F4F3EF;--ink:#14120E;--night:#15131B;--star:#F4F3EF;--mut:#8d887f;--line:rgba(20,18,14,.14);--accent:#1A33E0;--accent-soft:#5B79FF;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font-weight:400;-webkit-font-smoothing:antialiased;line-height:1.5;}
+  a{color:inherit;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 40px;}
+  .eyebrow{font-size:13px;letter-spacing:.04em;color:var(--mut);}
 
-  <body>
+  .masthead{display:flex;justify-content:space-between;align-items:baseline;padding:30px 0 26px;border-bottom:1px solid var(--line);}
+  .brand{font-family:'Bodoni Moda',serif;font-size:21px;letter-spacing:.01em;text-decoration:none;}
+  nav.top a{font-size:13px;letter-spacing:.03em;color:var(--mut);text-decoration:none;margin-left:26px;}
+  nav.top a:hover,nav.top a.here{color:var(--ink);}
+  @media(max-width:720px){nav.top a{margin-left:16px;font-size:12px;}.masthead{flex-direction:column;gap:14px;}}
 
-    <header class = "container-fluid" id="navbar">
-      <div class = "row">
-        <nav class="navbar navbar-expand-lg bg-transparent">
-          <div class="container-fluid">
-            <a class="navbar-brand" href="index.html" style="color:#4E2A84">Chanyeol Paul Kim</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
-              <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
-              <div class="navbar-nav">
-                <a class="nav-link" href="#" style="color:#4E2A84">Profile</a>
-                <a class="nav-link" href="resume.html" style="color:#4E2A84">Resume</a>
-                <a class="nav-link" href="works.html" style="color:#4E2A84">Works</a>
-                <a class="nav-link" href="https://www.instagram.com/publicly.personal/" style="color:#4E2A84">Arts</a>
-                <a class="nav-link" href="interests.html" style="color:#4E2A84">Interests</a>
-              </div>
-            </div>
-            <div style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
-              <ol class="breadcrumb">
-                <li class="breadcrumb-item"><a href="index.html">Home</a></li>
-                <li class="breadcrumb-item active" aria-current="page">Profile</li>
-              </ol>
-            </div>
-          </div>
-        </nav>
-      </div>
-    </header>
+  .intro{padding:74px 0 40px;}
+  .intro .lead{font-family:'Bodoni Moda',serif;font-weight:400;font-size:clamp(28px,4.4vw,56px);line-height:1.08;letter-spacing:-.01em;max-width:18ch;}
+  .intro .lead em{font-style:italic;}
+  .seclabel{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut);padding-bottom:8px;border-bottom:1px solid var(--line);margin-bottom:6px;}
 
-    <div class="maincontent profilecontent whitelayer" width=100% height=100vh>
+  .paul{padding:30px 0 70px;}
+  .acc{border-bottom:1px solid var(--line);}
+  .acc>button{width:100%;background:none;border:0;cursor:pointer;display:flex;align-items:baseline;gap:24px;padding:22px 0;text-align:left;color:inherit;}
+  .acc .init{font-family:'Bodoni Moda',serif;font-weight:500;font-size:clamp(40px,6vw,76px);line-height:.8;width:1.1em;flex:none;}
+  .acc .ttl{font-family:'Bodoni Moda',serif;font-size:clamp(22px,3vw,34px);flex:1;}
+  .acc .pl{font-size:24px;color:var(--mut);transition:transform .25s;}
+  .acc.open .pl{transform:rotate(45deg);}
+  .acc .body{max-height:0;overflow:hidden;transition:max-height .5s ease;}
+  .acc .body .inner{padding:0 0 26px clamp(0px,7vw,calc(1.1em + 24px));max-width:62ch;}
+  .acc .body p{margin-bottom:14px;color:#2c2820;font-size:16px;line-height:1.62;}
+  .acc .body p a{color:var(--accent);}
 
+  .sky-sec{background:var(--night);color:var(--paper);margin-top:10px;}
+  .sky-sec .wrap{padding-top:48px;padding-bottom:44px;}
+  .sky-sec .eyebrow{color:var(--mut);}
+  #sky{width:100%;height:auto;display:block;margin-top:6px;cursor:crosshair;}
+  .chartname{font-family:'Bodoni Moda',serif;font-style:italic;font-size:15px;fill:var(--mut);}
+  .readout{min-height:150px;margin-top:12px;}
+  .readout .rl{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut);}
+  .readout .rw{font-family:'Bodoni Moda',serif;font-weight:500;font-size:clamp(40px,6vw,80px);line-height:.98;letter-spacing:-.01em;margin:4px 0 10px;color:var(--paper);min-height:.9em;}
+  .readout .ra{font-family:'Bodoni Moda',serif;font-style:italic;font-size:clamp(19px,2.3vw,27px);line-height:1.35;color:#d8d4cb;}
+  .cline{stroke:var(--star);stroke-opacity:.24;stroke-width:1;}
+  .faint{fill:var(--star);}
+  .tw{animation:tw 4s ease-in-out infinite;}
+  @keyframes tw{0%,100%{opacity:.25}50%{opacity:.85}}
+  .shoot{stroke:var(--star);stroke-width:1.4;stroke-linecap:round;}
+  .star{cursor:pointer;}
+  .star .halo{fill:var(--accent-soft);opacity:0;transition:.2s;}
+  .star .core{fill:var(--star);}
+  .star .core.twinkle{animation:coretw 5s ease-in-out infinite;}
+  @keyframes coretw{0%,100%{opacity:.72}50%{opacity:1}}
+  .star .lbl{font-weight:400;font-size:12px;fill:#cdc8bf;pointer-events:none;}
+  .star:hover .core{fill:#fff;}
+  .star:hover .lbl{fill:var(--paper);}
+  .star.on .halo{opacity:.55;}
+  .star.on .core{fill:#fff;animation:none;opacity:1;}
+  .star.on .lbl{fill:var(--paper);}
 
+  .places{padding:62px 0 30px;}
+  .places .grid{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;}
+  #globe{width:100%;max-width:540px;height:auto;display:block;margin:0 auto;}
+  .gland{fill:rgba(20,18,14,.07);}
+  .gland.visited{fill:rgba(20,18,14,.26);}
+  .gland.home{fill:var(--accent);fill-opacity:.85;}
+  .gsphere{fill:none;stroke:var(--ink);stroke-opacity:.5;}
+  .ggrat{fill:none;stroke:var(--ink);stroke-opacity:.07;}
+  .garc{fill:none;stroke:var(--accent);stroke-width:1.4;stroke-dasharray:2 4;}
+  .gcity{fill:var(--accent);}
+  .gcitylbl{font-size:12px;font-weight:500;fill:var(--ink);}
+  .legend .seclabel{margin-bottom:18px;}
+  .legend .row{display:flex;align-items:center;gap:12px;margin-bottom:14px;font-size:15px;}
+  .legend .sw{width:14px;height:14px;flex:none;border-radius:50%;}
+  .legend .home-sw{background:var(--accent);}
+  .legend .visited-sw{background:rgba(20,18,14,.26);}
+  .legend .list{margin-top:6px;font-size:14px;color:#4b463d;line-height:1.7;}
+  @media(max-width:760px){.places .grid{grid-template-columns:1fr;}}
 
-      <div class = "container-fluid">
-        <p>
-          <b> I'm Paul. </b>
-          Just like my namesake, I strive to explore and spread my curiosity and positivity to the people around me.
-        </p>
-      </div>
-      <div class="container-fluid d-flex">
-        <button class="btn btn-outline-primary flex-fill" type="button" data-bs-toggle="modal" data-bs-target="#p">P</button>
-        <button class="btn btn-outline-warning flex-fill" type="button" data-bs-toggle="modal" data-bs-target="#a">A</button>
-        <button class="btn btn-outline-danger flex-fill" type="button" data-bs-toggle="modal" data-bs-target="#u">U</button>
-        <button class="btn btn-outline-success flex-fill" type="button" data-bs-toggle="modal" data-bs-target="#l">L</button>
-      </div>
-      <div class="container-fluid">
-        <div class="row">
-          <div class="col-sm-3">
-            <div class="modal fade" id="p" aria-hidden="true" aria-labelledby="p">
-              <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
-                <div class="modal-content">
-                  <div class="modal-header">
-                    <h5 class="modal-title" id="p"> Philippines </h5>
-                  </div>
-                  <div class="modal-body">
-                    <p>
-                      I spent six years in the Philippines, mainly in the areas of Mindanao and Cebu. This transition to a new country, a new setting, a new environment really made me who I am. 
-                      It allowed me to appreciate the beauty of diverse cultures. the Philippines contains a mix of Spanish, Chinese, and American influences, all of which I have come to embrace and love. 
-                      But it also reinforced the Korean identity of myself. I was always proud to be a Korean and always reminded myself of my home, my origins, my roots.
-                    </p>
-                    <p>
-                      If there is one thing that I learned from my time in the Philippines, it is to try to learn something frorm everyone you meet, every place you go to, every opportunity you get.
-                      Living in the Philippines I could meet a wide variety of people I never thought I could meet had I stayed in Korea. I've witnessed everything from the bottom of the bottom
-                      to the top of the top. Despite having its own diversities, Korea is a largely homogeneous country (at least from the outside), while the Philippines is a very heterogeneous
-                      country. Naturally there's just so much to absorb, so much to observe, so much to learn. Whether it be something as tiny as how to tie a knot in a different way to something more profound as how to view the world, I always learned something from every moment
-                      and tried to incorporate that into my life. I like to think of myself as a flexible individual who can adapt and work with any circumstances - and I can attribute this to the attitude 
-                      of trying to constantly learn.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-3">
+  .colophon{border-top:1px solid var(--line);margin-top:30px;}
+  .colophon .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;padding:24px 40px 48px;font-size:13px;color:var(--mut);}
+  .colophon a{color:var(--mut);text-decoration:none;}
+  .colophon a:hover{color:var(--ink);}
+</style>
+</head>
+<body>
 
-            <div class="modal fade" id="a" aria-hidden="true" aria-labelledby="a">
-              <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
-                <div class="modal-content">
-                  <div class="modal-header">
-                    <h5 class="modal-title" id="a"> Artist </h5>
-                  </div>
-                  <div class="modal-body">
-                    <p>
-                      My secret passion is in the arts, specifically in the areas of music. I’ve always dreamt of being an artist - being able to express yourself and what you feel in whatever form you like. 
-                      I’ve been involved in my high school choir for many years, and in my spare time I have been learning how to write music and produce beats. My hope is that one day my Soundcloud profile will go viral 
-                      and I will end up being a popular hiphop producer.
-                    </p>
-                    <p>
-                      I view art as a way to record my life. In written form, it is easy to hold information and emotion. In a visual and audio form, it contains the raw, uncontained emotions I have.
-                      It is also interesting to see how I have adapted and evolved over time to express the art form of my choice. What used to mostly appear in the form of a pencil drawn painting
-                      turned into digital art drawn with Adobe Illustrator and photographs taken with an iPhone. What used to be scribbles in the corner of the paper turned into typed out 16 bar lyrics
-                      on a Notes app. What used to be my small fingers holding the recorder turned into (a little longer) fingers typing notes in the virtual keyboard of Logic Pro. It is safe to say that
-                      art really tells an implicit story of who I am and how I have changed and evolved over time.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-3">
+<header class="wrap masthead">
+  <a class="brand" href="index.html">Chanyeol Paul Kim</a>
+  <nav class="top">
+    <a class="here" href="profile.html">Profile</a>
+    <a href="resume.html">Resume</a>
+    <a href="works.html">Works</a>
+    <a href="interests.html">Interests</a>
+  </nav>
+</header>
 
-            <div class="modal fade" id="u" aria-hidden="true" aria-labelledby="u">
-              <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
-                <div class="modal-content">
-                  <div class="modal-header">
-                    <h5 class="modal-title" id="u"> Umpire </h5>
-                  </div>
-                  <div class="modal-body">
-                    <p>
-                      My most favorite sport is baseball, and the reason why I got into baseball initially is because of the cool strikeout calls by the home plate umpires; 
-                      they all use different arm gestures and movements, and it was really interesting to see how they each had their own unique signature poses. 
-                      But there’s so much more to baseball than the umpires. There’s the primitive thrill of seeing lightning speed pitches and home run sluggers; 
-                      there’s the thrill from seeing defensive shifts and all sorts of strategies working out as planned; there’s the thrill of the crowd going crazy when, 
-                      for instance, the team comes back from 3 runs and wins it in the 9th inning.
-                    </p>
-                    <p>
-                      But another reason why I am interested in umpires so much is the power they hold. They are the ultimate shotcallers in terms of whether the pitch is a strike or not,
-                      whether the runner is safe or out, or whether the batter swung the bat or not. In a more technical sense, they are able to collect the simple pieces of information they receive
-                      and analyze them to produce an influential result. And this is something that I hope to do in the future - to be able to take in various phenomena happening around the world
-                      and analyze them to produce an influential result. 
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-3">
+<section class="wrap intro m-reveal">
+  <p class="lead">I'm Paul. Just like my namesake, I strive to explore and spread my <em>curiosity</em> and positivity to the people around me.</p>
+</section>
 
-            <div class="modal fade" id="l" aria-hidden="true" aria-labelledby="l">
-              <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
-                <div class="modal-content">
-                  <div class="modal-header">
-                    <h5 class="modal-title" id="l"> Laugh </h5>
-                  </div>
-                  <div class="modal-body">
-                    <p>
-                     I like to make people laugh. It’s very satisfying to see people have fun and enjoy their lives because of things I say, things I do, or moments I share with them. 
-                     You only live once, so why not enjoy it while it lasts? is my motto of sorts. If my worth is measured by my contribution to the world and to the people around me,
-                     then making people happy is a great way to add to my worth and show that I have been a meaningful component of the society.
-                   </p>
-                   <p>
-                    There is a famous <a href="https://www.youtube.com/watch?v=ib-o3OZfqy4"> song</a> in Korea that portrays a person's struggles in their daily lives to a clown putting on a happy face while being empty in the inside. I think this shows another effect of laughter - to hide the true side of myself and cover these emotional crevices with a shallow blanket. Laughter can heal others' holes, but it can deepen your own holes too.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <hr>
-    <div id="wiyb" class="container-fluid">
-      <div class="row">
-        <div id="wiyb" class="container-fluid">
-          <div class="row">
-            In five words, What Is Your Biggest...
-
-            <div class="accordion accordion-flush" id="accordionFlushExample">
-              <div class="accordion-item">
-                <h2 class="accordion-header" id="flush-headingOne">
-                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
-                    Fear
-                  </button>
-                </h2>
-                <div id="flush-collapseOne" class="accordion-collapse collapse" aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample">
-                  <div class="accordion-body">Death. Being abandoned. Being forgotten.</div>
-                </div>
-              </div>
-              <div class="accordion-item">
-                <h2 class="accordion-header" id="flush-headingTwo">
-                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
-                    Weakness
-                  </button>
-                </h2>
-                <div id="flush-collapseTwo" class="accordion-collapse collapse" aria-labelledby="flush-headingTwo" data-bs-parent="#accordionFlushExample">
-                  <div class="accordion-body">May overthink simplicities at times.</div>
-                </div>
-              </div>
-              <div class="accordion-item">
-                <h2 class="accordion-header" id="flush-headingThree">
-                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
-                    Strength
-                  </button>
-                </h2>
-                <div id="flush-collapseThree" class="accordion-collapse collapse" aria-labelledby="flush-headingThree" data-bs-parent="#accordionFlushExample">
-                  <div class="accordion-body">Flexibility, adaptability, versatility, good listener</div>
-                </div>
-              </div>
-              <div class="accordion-item">
-                <h2 class="accordion-header" id="flush-headingFour">
-                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseFour" aria-expanded="false" aria-controls="flush-collapseFour">
-                    Challenge
-                  </button>
-                </h2>
-                <div id="flush-collapseFour" class="accordion-collapse collapse" aria-labelledby="flush-headingFour" data-bs-parent="#accordionFlushExample">
-                  <div class="accordion-body">Currently, adjusting to US life</div>
-                </div>
-              </div>
-              <div class="accordion-item">
-                <h2 class="accordion-header" id="flush-headingFive">
-                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseFive" aria-expanded="false" aria-controls="flush-collapseFive">
-                    Accomplishment
-                  </button>
-                </h2>
-                <div id="flush-collapseFive" class="accordion-collapse collapse" aria-labelledby="flush-headingFive" data-bs-parent="#accordionFlushExample">
-                  <div class="accordion-body">Maintaining a happy healthy family.</div>
-                </div>
-              </div>
-              <div class="accordion-item">
-                <h2 class="accordion-header" id="flush-headingSix">
-                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseSix" aria-expanded="false" aria-controls="flush-collapseSix">
-                    Failure
-                  </button>
-                </h2>
-                <div id="flush-collapseSix" class="accordion-collapse collapse" aria-labelledby="flush-headingSix" data-bs-parent="#accordionFlushExample">
-                  <div class="accordion-body">Rejection from AKPsi, business fraternity</div>
-                </div>
-              </div>
-              <div class="accordion-item">
-                <h2 class="accordion-header" id="flush-headingSeven">
-                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseSeven" aria-expanded="false" aria-controls="flush-collapseSeven">
-                    Dream
-                  </button>
-                </h2>
-                <div id="flush-collapseSeven" class="accordion-collapse collapse" aria-labelledby="flush-headingSeven" data-bs-parent="#accordionFlushExample">
-                  <div class="accordion-body">Having my four story house.</div>
-                </div>
-              </div>
-              <div class="accordion-item">
-                <h2 class="accordion-header" id="flush-headingEight">
-                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseEight" aria-expanded="false" aria-controls="flush-collapseEight">
-                    Source of happiness
-                  </button>
-                </h2>
-                <div id="flush-collapseEight" class="accordion-collapse collapse" aria-labelledby="flush-headingEight" data-bs-parent="#accordionFlushExample">
-                  <div class="accordion-body">Family, nice people, beautiful sights</div>
-                </div>
-              </div>
-              <div class="accordion-item">
-                <h2 class="accordion-header" id="flush-headingNine">
-                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseNine" aria-expanded="false" aria-controls="flush-collapseNine">
-                    Regret
-                  </button>
-                </h2>
-                <div id="flush-collapseNine" class="accordion-collapse collapse" aria-labelledby="flush-headingNine" data-bs-parent="#accordionFlushExample">
-                  <div class="accordion-body">Turning down KPMG RA offer</div>
-                </div>
-              </div>
-              <div class="accordion-item">
-                <h2 class="accordion-header" id="flush-headingTen">
-                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTen" aria-expanded="false" aria-controls="flush-collapseTen">
-                    Inspiration
-                  </button>
-                </h2>
-                <div id="flush-collapseTen" class="accordion-collapse collapse" aria-labelledby="flush-headingTen" data-bs-parent="#accordionFlushExample">
-                  <div class="accordion-body">Music. Art. Sights. Words. Moments.</div>
-                </div>
-              </div>
-              <div class="accordion-item">
-                <h2 class="accordion-header" id="flush-headingEleven">
-                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseEleven" aria-expanded="false" aria-controls="flush-collapseEleven">
-                    Motto
-                  </button>
-                </h2>
-                <div id="flush-collapseEleven" class="accordion-collapse collapse" aria-labelledby="flush-headingEleven" data-bs-parent="#accordionFlushExample">
-                  <div class="accordion-body">Complex problems have simple solutions.</div>
-                </div>
-              </div>
-               <div class="accordion-item">
-                <h2 class="accordion-header" id="flush-headingTwelve">
-                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwelve" aria-expanded="false" aria-controls="flush-collapseTwelve">
-                    Bible quote
-                  </button>
-                </h2>
-                <div id="flush-collapseTwelve" class="accordion-collapse collapse" aria-labelledby="flush-headingTwelve" data-bs-parent="#accordionFlushExample">
-                  <div class="accordion-body">1 Corinthians 13:13</div>
-                </div>
-              </div>
-            </div>  
-          </div>
-        </div>
-      </div>
-    </div>
-
+<section class="wrap paul m-reveal">
+  <div class="seclabel">An acronym, expanded</div>
+  <div class="acc"><button aria-expanded="false"><span class="init">P</span><span class="ttl">Philippines</span><span class="pl">+</span></button>
+    <div class="body"><div class="inner">
+      <p>I spent six years in the Philippines, mainly in the areas of Mindanao and Cebu. This transition to a new country, a new setting, a new environment really made me who I am. It allowed me to appreciate the beauty of diverse cultures. The Philippines contains a mix of Spanish, Chinese, and American influences, all of which I have come to embrace and love. But it also reinforced the Korean identity of myself. I was always proud to be a Korean and always reminded myself of my home, my origins, my roots.</p>
+      <p>If there is one thing that I learned from my time in the Philippines, it is to try to learn something from everyone you meet, every place you go to, every opportunity you get. Living in the Philippines I could meet a wide variety of people I never thought I could meet had I stayed in Korea. I've witnessed everything from the bottom of the bottom to the top of the top. Despite having its own diversities, Korea is a largely homogeneous country (at least from the outside), while the Philippines is a very heterogeneous country. Naturally there's just so much to absorb, so much to observe, so much to learn. Whether it be something as tiny as how to tie a knot in a different way to something more profound as how to view the world, I always learned something from every moment and tried to incorporate that into my life. I like to think of myself as a flexible individual who can adapt and work with any circumstances — and I can attribute this to the attitude of trying to constantly learn.</p>
+    </div></div>
   </div>
-  
-  
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+  <div class="acc"><button aria-expanded="false"><span class="init">A</span><span class="ttl">Artist</span><span class="pl">+</span></button>
+    <div class="body"><div class="inner">
+      <p>My secret passion is in the arts, specifically in the areas of music. I've always dreamt of being an artist — being able to express yourself and what you feel in whatever form you like. I've been involved in my high school choir for many years, and in my spare time I have been learning how to write music and produce beats. My hope is that one day my SoundCloud profile will go viral and I will end up being a popular hip-hop producer.</p>
+      <p>I view art as a way to record my life. In written form, it is easy to hold information and emotion. In a visual and audio form, it contains the raw, uncontained emotions I have. It is also interesting to see how I have adapted and evolved over time to express the art form of my choice. What used to mostly appear in the form of a pencil drawn painting turned into digital art drawn with Adobe Illustrator and photographs taken with an iPhone. What used to be scribbles in the corner of the paper turned into typed out 16-bar lyrics on a Notes app. What used to be my small fingers holding the recorder turned into (a little longer) fingers typing notes in the virtual keyboard of Logic Pro. It is safe to say that art really tells an implicit story of who I am and how I have changed and evolved over time.</p>
+    </div></div>
+  </div>
+  <div class="acc"><button aria-expanded="false"><span class="init">U</span><span class="ttl">Umpire</span><span class="pl">+</span></button>
+    <div class="body"><div class="inner">
+      <p>My most favorite sport is baseball, and the reason why I got into baseball initially is because of the cool strikeout calls by the home plate umpires; they all use different arm gestures and movements, and it was really interesting to see how they each had their own unique signature poses. But there's so much more to baseball than the umpires. There's the primitive thrill of seeing lightning speed pitches and home run sluggers; there's the thrill from seeing defensive shifts and all sorts of strategies working out as planned; there's the thrill of the crowd going crazy when, for instance, the team comes back from 3 runs and wins it in the 9th inning.</p>
+      <p>But another reason why I am interested in umpires so much is the power they hold. They are the ultimate shotcallers in terms of whether the pitch is a strike or not, whether the runner is safe or out, or whether the batter swung the bat or not. In a more technical sense, they are able to collect the simple pieces of information they receive and analyze them to produce an influential result. And this is something that I hope to do in the future — to be able to take in various phenomena happening around the world and analyze them to produce an influential result.</p>
+    </div></div>
+  </div>
+  <div class="acc"><button aria-expanded="false"><span class="init">L</span><span class="ttl">Laugh</span><span class="pl">+</span></button>
+    <div class="body"><div class="inner">
+      <p>I like to make people laugh. It's very satisfying to see people have fun and enjoy their lives because of things I say, things I do, or moments I share with them. You only live once, so why not enjoy it while it lasts? is my motto of sorts. If my worth is measured by my contribution to the world and to the people around me, then making people happy is a great way to add to my worth and show that I have been a meaningful component of the society.</p>
+      <p>There is a famous <a href="https://www.youtube.com/watch?v=ib-o3OZfqy4" target="_blank" rel="noopener">song</a> in Korea that portrays a person's struggles in their daily lives as a clown putting on a happy face while being empty on the inside. I think this shows another effect of laughter — to hide the true side of myself and cover these emotional crevices with a shallow blanket. Laughter can heal others' holes, but it can deepen your own holes too.</p>
+    </div></div>
+  </div>
+</section>
 
+<section class="sky-sec m-reveal">
+  <div class="wrap">
+    <p class="eyebrow">In five words, what is your biggest —</p>
+    <svg id="sky" viewBox="0 0 1180 560" role="img" aria-label="The constellation Leo, charting twelve personal questions"></svg>
+    <div class="readout">
+      <div class="rl" id="rl">Tap a star</div>
+      <div class="rw" id="rw">Leo</div>
+      <div class="ra" id="ra"></div>
+    </div>
+  </div>
+</section>
 
-</body>
-    
+<section class="wrap places m-reveal">
+  <div class="grid">
+    <svg id="globe" viewBox="0 0 560 560" role="img" aria-label="A globe marking Seoul, Cebu and Chicago and the countries Paul has visited"></svg>
+    <div class="legend">
+      <div class="seclabel">From Korea to the Philippines to Chicago</div>
+      <div class="row"><span class="sw home-sw"></span><span><strong style="font-weight:500">Homes</strong> — Seoul · Cebu · Chicago</span></div>
+      <div class="row"><span class="sw visited-sw"></span><span><strong style="font-weight:500">Visited</strong></span></div>
+      <div class="list">China · Japan · Indonesia · Cambodia · Croatia · Hungary · Czechia · Germany · Austria</div>
+    </div>
+  </div>
+</section>
 
-<footer class = "container-fluid">
-  <div class = "row">
-    <p class = "col-sm-4" width=100%> Since 2020, Paul Kim</p>
-    <p class = "col-sm-4" width=100%> 
-      <a href="https://www.linkedin.com/in/paul821/">LinkedIn</a>
-    </p>
-    <p class="col-sm-4" width=100%><a href="mailto:paulkim2024@u.northwestern.edu"> paulkim2024@u.northwestern.edu</a></p>
+<footer class="colophon">
+  <div class="wrap">
+    <span>© 2026 Chanyeol Paul Kim</span>
+    <a href="mailto:cpkim0821@gmail.com">cpkim0821@gmail.com</a>
+    <span>
+      <a href="https://github.com/paul821" target="_blank" rel="noopener">GitHub</a> ·
+      <a href="https://www.linkedin.com/in/paul821/" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://www.instagram.com/paulkcpaul/" target="_blank" rel="noopener">Instagram</a> ·
+      <a href="https://cpkim0821.substack.com" target="_blank" rel="noopener">Substack</a> ·
+      <a href="https://soundcloud.com/flower_from_mud" target="_blank" rel="noopener">SoundCloud</a>
+    </span>
   </div>
 </footer>
 
-</html> 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
+<script>
+/* P·A·U·L accordion */
+document.querySelectorAll('.acc>button').forEach(function(b){
+  b.addEventListener('click',function(){
+    var acc=b.parentElement,body=acc.querySelector('.body'),open=acc.classList.toggle('open');
+    b.setAttribute('aria-expanded',open);
+    body.style.maxHeight=open?body.querySelector('.inner').scrollHeight+'px':'0px';
+  });
+});
+
+/* Constellation — Leo */
+(function(){
+  var NS='http://www.w3.org/2000/svg', sky=document.getElementById('sky');
+  var stars=[
+    {k:"reg",label:"Happiness",a:"Family, nice people, beautiful sights.",x:830,y:405,m:5.4},
+    {k:"eta",label:"Challenge",a:"Paving a path none else took.",x:852,y:345,m:3.2},
+    {k:"alg",label:"Strength",a:"Flexibility, adaptability, versatility, good listener.",x:878,y:296,m:4.3},
+    {k:"adh",label:"Weakness",a:"May overthink simplicities at times.",x:858,y:236,m:3.3},
+    {k:"ras",label:"Motto",a:"Complex problems have simple solutions.",x:822,y:203,m:3.0},
+    {k:"eps",label:"Inspiration",a:"Music. Art. Sights. Words. Moments.",x:790,y:248,m:3.6},
+    {k:"zos",label:"Accomplishment",a:"Maintaining a happy healthy family.",x:560,y:266,m:4.0},
+    {k:"che",label:"Fear",a:"Death. Being abandoned. Being forgotten.",x:575,y:370,m:3.4},
+    {k:"den",label:"Dream",a:"Having my four story house.",x:380,y:316,m:4.4},
+    {k:"rho",label:"Bible quote",a:"1 Corinthians 13:13.",x:884,y:455,m:3.0},
+    {k:"iot",label:"Regret",a:"Missing out on real analysis courses.",x:642,y:450,m:2.9},
+    {k:"sig",label:"Failure",a:"Not living with the best habits.",x:505,y:398,m:2.9}
+  ];
+  var byK={};stars.forEach(function(s){byK[s.k]=s;});
+  var lines=[["reg","eta"],["eta","alg"],["alg","adh"],["adh","ras"],["ras","eps"],
+    ["alg","zos"],["zos","den"],["zos","che"],["che","reg"],
+    ["den","sig"],["sig","iot"],["iot","che"],["reg","rho"]];
+
+  var gF=document.createElementNS(NS,'g');sky.appendChild(gF);
+  for(var i=0;i<90;i++){
+    var c=document.createElementNS(NS,'circle');c.setAttribute('class','faint'+(i%3?' tw':''));
+    c.setAttribute('cx',(Math.random()*1180).toFixed(1));c.setAttribute('cy',(Math.random()*560).toFixed(1));
+    c.setAttribute('r',(0.4+Math.random()*1.3).toFixed(2));c.setAttribute('opacity',(0.2+Math.random()*0.45).toFixed(2));
+    c.style.animationDelay=(Math.random()*4).toFixed(2)+'s';gF.appendChild(c);
+  }
+  var gL=document.createElementNS(NS,'g');sky.appendChild(gL);
+  lines.forEach(function(p,idx){
+    var a=byK[p[0]],b=byK[p[1]],l=document.createElementNS(NS,'line');l.setAttribute('class','cline');
+    l.setAttribute('x1',a.x);l.setAttribute('y1',a.y);l.setAttribute('x2',b.x);l.setAttribute('y2',b.y);
+    var len=Math.hypot(b.x-a.x,b.y-a.y);
+    l.style.strokeDasharray=len;l.style.strokeDashoffset=len;
+    l.style.transition='stroke-dashoffset 1s ease '+(idx*0.08).toFixed(2)+'s';
+    gL.appendChild(l);requestAnimationFrame(function(){l.style.strokeDashoffset='0';});
+  });
+  var name=document.createElementNS(NS,'text');name.setAttribute('class','chartname');name.setAttribute('x','1150');name.setAttribute('y','535');name.setAttribute('text-anchor','end');name.textContent='Leo';sky.appendChild(name);
+  var gS=document.createElementNS(NS,'g');sky.appendChild(gS);
+  function select(s){
+    Array.prototype.forEach.call(gS.children,function(g){g.classList.toggle('on',g.__k===s.k);});
+    document.getElementById('rl').textContent='In five words, my biggest';
+    document.getElementById('rw').textContent=s.label;
+    document.getElementById('ra').textContent=s.a;
+  }
+  stars.forEach(function(s){
+    var g=document.createElementNS(NS,'g');g.setAttribute('class','star');g.__k=s.k;
+    var halo=document.createElementNS(NS,'circle');halo.setAttribute('class','halo');halo.setAttribute('cx',s.x);halo.setAttribute('cy',s.y);halo.setAttribute('r',(s.m+8).toFixed(1));
+    var core=document.createElementNS(NS,'circle');core.setAttribute('class','core twinkle');core.setAttribute('cx',s.x);core.setAttribute('cy',s.y);core.setAttribute('r',s.m.toFixed(1));
+    core.style.animationDelay=(Math.random()*5).toFixed(2)+'s';
+    var below=s.y>300,t=document.createElementNS(NS,'text');t.setAttribute('class','lbl');t.setAttribute('x',s.x);t.setAttribute('y',(s.y+(below?22:-15)).toFixed(1));t.setAttribute('text-anchor','middle');t.textContent=s.label;
+    g.appendChild(halo);g.appendChild(core);g.appendChild(t);g.addEventListener('click',function(){select(s);});gS.appendChild(g);
+  });
+  /* shooting stars */
+  var gSh=document.createElementNS(NS,'g');sky.appendChild(gSh);
+  function shoot(){
+    var x=200+Math.random()*700,y=40+Math.random()*120,len=90+Math.random()*70;
+    var l=document.createElementNS(NS,'line');l.setAttribute('class','shoot');
+    l.setAttribute('x1',x);l.setAttribute('y1',y);l.setAttribute('x2',x);l.setAttribute('y2',y);
+    l.style.opacity='0';gSh.appendChild(l);
+    var t0=null;
+    function step(ts){if(!t0)t0=ts;var p=(ts-t0)/900;if(p>=1){gSh.removeChild(l);return;}
+      var ease=p<.2?p/.2:1;var fade=p<.2?1:1-(p-.2)/.8;
+      l.setAttribute('x2',(x+len*ease).toFixed(1));l.setAttribute('y2',(y+len*0.5*ease).toFixed(1));
+      l.style.opacity=(fade*0.8).toFixed(2);requestAnimationFrame(step);}
+    requestAnimationFrame(step);
+  }
+  setInterval(function(){if(Math.random()<0.6)shoot();},5200);
+  setTimeout(shoot,1800);
+})();
+
+/* Places — rotating globe */
+(function(){
+  var svg=d3.select('#globe'), R=250, cx=280, cy=280;
+  var projection=d3.geoOrthographic().scale(R).translate([cx,cy]).clipAngle(90);
+  var path=d3.geoPath(projection);
+  var visited={156:1,392:1,360:1,116:1,191:1,348:1,203:1,276:1,'040':1};
+  var home={410:1,608:1,840:1};
+  var cities=[{n:'Seoul',c:[126.978,37.5665]},{n:'Cebu',c:[123.8854,10.3157]},{n:'Chicago',c:[-87.6298,41.8781]}];
+  function geodesic(a,b){var i=d3.geoInterpolate(a,b),p=[];for(var t=0;t<=40;t++)p.push(i(t/40));return {type:'LineString',coordinates:p};}
+  var arcs=[geodesic(cities[0].c,cities[1].c),geodesic(cities[1].c,cities[2].c)];
+
+  svg.append('circle').attr('class','gsphere').attr('cx',cx).attr('cy',cy).attr('r',R);
+  var grat=svg.append('path').attr('class','ggrat').datum(d3.geoGraticule10());
+  var gLand=svg.append('g'), gArc=svg.append('g'), gCity=svg.append('g');
+
+  d3.json('https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json').then(function(world){
+    var countries=topojson.feature(world,world.objects.countries).features;
+    var lands=gLand.selectAll('path').data(countries).join('path')
+      .attr('class',function(d){return 'gland'+(home[d.id]?' home':visited[d.id]?' visited':'');});
+    var arcSel=gArc.selectAll('path').data(arcs).join('path').attr('class','garc');
+    var cityG=gCity.selectAll('g').data(cities).join('g');
+    cityG.append('circle').attr('class','gcity').attr('r',4);
+    cityG.append('text').attr('class','gcitylbl').attr('x',8).attr('y',4).text(function(d){return d.n;});
+
+    function redraw(){
+      grat.attr('d',path);
+      lands.attr('d',path);
+      arcSel.attr('d',path);
+      var rot=projection.rotate(),center=[-rot[0],-rot[1]];
+      cityG.attr('transform',function(d){var p=projection(d.c);return 'translate('+p[0]+','+p[1]+')';})
+        .style('display',function(d){return d3.geoDistance(d.c,center)>1.5708?'none':null;});
+    }
+    redraw();
+    var lon0=-120;
+    d3.timer(function(elapsed){projection.rotate([lon0+elapsed*0.013,-14]);redraw();});
+  }).catch(function(e){console.log('globe load failed',e);});
+})();
+</script>
+<script src="motion.js"></script>
+</body>
+</html>

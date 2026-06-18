@@ -1,520 +1,99 @@
 <!doctype html>
-  <html>
-    <!--https://codepen.io/sheelah/pen/qYPwBK-->
-  <head>
-    <title>Interests | Paul Kim</title>
-    <meta charset = "utf-8"/>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
-    <link href='https://fonts.googleapis.com/css?family=Lato&subset=latin,latin-ext' rel='stylesheet' type='text/css'>
-    <!--<link rel="stylesheet" type="text/css" href="main.css"/>-->
-    <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
-    />
-    <link rel="stylesheet" type="text/css" href="spotify.css"/>
-  </head>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Interests — Chanyeol Paul Kim</title>
+<meta name="description" content="Paul Kim's interests — photos, music, writing, baseball, wrestling, languages, film — laid out as a hand-built music library." />
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..700&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<script>document.documentElement.className+=' js';</script>
+<link rel="stylesheet" href="motion.css">
+<style>
+  :root{--paper:#F4F3EF;--ink:#14120E;--mut:#8d887f;--line:rgba(20,18,14,.14);--accent:#1A33E0;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font-weight:400;-webkit-font-smoothing:antialiased;line-height:1.5;}
+  a{color:inherit;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 40px;}
+  .masthead{display:flex;justify-content:space-between;align-items:baseline;padding:30px 0 26px;border-bottom:1px solid var(--line);}
+  .brand{font-family:'Bodoni Moda',serif;font-size:21px;text-decoration:none;}
+  nav.top a{font-size:13px;letter-spacing:.03em;color:var(--mut);text-decoration:none;margin-left:26px;}
+  nav.top a:hover,nav.top a.here{color:var(--ink);}
+  @media(max-width:720px){nav.top a{margin-left:15px;font-size:12px;}.masthead{flex-direction:column;gap:14px;}}
 
-  <body>
-        
+  .head{padding:60px 0 8px;}
+  .head .eyebrow{font-size:13px;letter-spacing:.04em;color:var(--mut);}
+  .head h1{font-family:'Bodoni Moda',serif;font-weight:500;font-size:clamp(52px,9.5vw,120px);line-height:.9;letter-spacing:-.02em;margin-top:6px;}
+  .head .sub{font-size:15px;color:var(--mut);margin-top:14px;max-width:54ch;}
 
+  .app-window{margin:30px 0 14px;border:1.5px solid var(--ink);background:var(--paper);overflow:hidden;}
+  .app-bar{display:flex;align-items:center;gap:14px;padding:11px 16px;border-bottom:1.5px solid var(--ink);}
+  .dots{display:flex;gap:7px;}
+  .dots i{width:11px;height:11px;border-radius:50%;border:1px solid var(--ink);display:inline-block;}
+  .app-bar .label{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);}
+  .app-bar .open{margin-left:auto;font-size:12px;letter-spacing:.03em;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .app-bar .open:hover{color:var(--accent);}
+  .app-frame{display:block;width:100%;height:clamp(560px,74vh,760px);border:0;background:#181818;}
 
+  .caption{font-family:'Bodoni Moda',serif;font-style:italic;font-size:18px;color:#3a352d;max-width:60ch;margin:2px 0 8px;}
+  .caption .credit{font-family:'Jost',sans-serif;font-style:normal;font-size:13px;color:var(--mut);display:block;margin-top:8px;}
 
-    <div class="maincontent">
-      
-      <div class="wrapper">
-    <div class="sidebar">
-        <ul class="sidebar__main-links">
-            <li>Home</li>
-            <li>Search</li>
-            <li>Your Library</li>
-        </ul>
-        <ul class="sidebar__music">
-          <h2 class="sidebar__header"><a href="index.html" class="link">Chanyeol Paul Kim</a></h2>
-          <li><a href="profile.html" class="link">Profile</a></li>
-          <li><a href="resume.html" class="link">Resume</a></li>
-          <li><a href="works.html" class="link">Works</a></li>
-          <li><a href="https://www.instagram.com/publicly.personal/" class="link">Arts</a></li>
-          <li><a href="#" class="link"><strong>Interests</strong></a></li>
-        </ul>
-        <ul class="sidebar__playlists">
-            <h2 class="sidebar__header">Created Playlists</h2>
-            <li><a href="https://open.spotify.com/playlist/6tkVAg5pKEeOhtfvHZD5jg?si=b3e253068b4a43e0" class="link">bike ride, riverside, 7 at night</a></li>
-            <li><a href="https://open.spotify.com/playlist/5IYPCZJD4ptTtmakR4uaPS?si=b91be5b18dad4627" class="link">sad korean ballad</a></li>
-            <li><a href="https://open.spotify.com/playlist/4U7j6PrBnwnv0aBLahFERe?si=e99ff86f9e344d30" class="link">in front of chicago theater</a></li>
-            <li><a href="https://open.spotify.com/playlist/3SJKjnSzetNTc4Ct9rVMmg?si=4f31fe6b872e4a8b" class="link">alt rock</a></li>
-            <li><a href="https://open.spotify.com/playlist/47qnh6UHYzzUS7UXoc8Qz8?si=0bfba9724065437a" class="link">airplane mode</a></li>
-            <li><a href="https://open.spotify.com/playlist/5ebZpvTivPynOdwhEkeXKC?si=e94c2df90f324cb0" class="link">rain</a></li>
-        </ul>
-    </div>
-    <main>
-        <header class="main__header">
-          <h1><strong>Interests</strong></h1>
-        </header>
-        <nav class="main__nav">
-          <a class="link is-active" href="#">Overview</a>
-          <a class="link" href="https://www.youtube.com/results?search_query=melon+chart" class="link">Charts</a>
-          <a class="link" href="https://www.youtube.com/channel/UCSZXwdBppzhYpcqf69WNOIg" class="link">Genres and Moods</a>
-          <a class="link" href="https://www.youtube.com/watch?v=v9ZZYKUvQfM" class="link">New Releases</a>
-          <a class="link" href="https://www.youtube.com/playlist?list=PL3BC17E78DEA9CB1E" class="link">Discover</a>
-          <a class="link" href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" class="link">Easter egg</a></nav>
-        <section class="main__playlists">
-          <h2><strong>Featured Lists</strong></h2>
-            <ul class="music__list">
-                <li class="music__list-item" type="button" data-bs-toggle="modal" data-bs-target="#photo" onClick="Play('photo')"
-                    style="background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url(spotifyphotos/photo.JPG); opacity: 0.8";
-                    >
-                  <span class="song__title">Beautiful things</span>
-                  <span class="song__title">don't ask for attention</span>
-                  <span class="song__creator">Sean Penn</span>
-                  <span class="song__creator">The Secret Life of Walter Mitty</span>
-                </li>
-                <li class="music__list-item" type="button" data-bs-toggle="modal" data-bs-target="#music" onClick="Play('music')"
-                     style="background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url(spotifyphotos/music.JPG); opacity: 0.8">
-                  <span class="song__title">When the truth is, I miss you</span>
-                  <span class="song__creator">Coldplay</span>
-                  <span class="song__creator">Warning Sign</span>
-                </li>
-                <li class="music__list-item" type="button" data-bs-toggle="modal" data-bs-target="#writing" onClick="Play('writing')"
-                     style="background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url(spotifyphotos/writing.JPG); opacity: 0.8">
-                  <span class="song__title">It's the possibility of having a dream come true that makes life interesting</span>
-                  <span class="song__creator">Paulo Coelho</span>
-                  <span class="song__creator">The Alchemist</span>
-                </li>
-                <li class="music__list-item" type="button" data-bs-toggle="modal" data-bs-target="#baseball" onClick="Play('baseball')"
-                     style="background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url(spotifyphotos/baseball.JPG); opacity: 0.8">
-                  <span class="song__title">You can't measure heart with a radar gun</span>
-                  <span class="song__creator">Tom Glavine</span>
-                  <span class="song__creator">Atlanta Braves</span>
-                </li>
-                <li class="music__list-item" type="button" data-bs-toggle="modal" data-bs-target="#wrestling" onClick="Play('wrestling')"
-                     style="background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url(spotifyphotos/wrestling.JPG); opacity: 0.8">
-                  <span class="song__title">It’s about the 14 years it took me to go from undesirable to undeniable</span>
-                  <span class="song__creator">Cody Rhodes</span>
-                  <span class="song__creator">The modern "Hard times" promo</span>
-                </li>
-                <li class="music__list-item" type="button" data-bs-toggle="modal" data-bs-target="#lang" onClick="Play('lang')"
-                     style="background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url(spotifyphotos/lang.JPG); opacity: 0.8">
-                  <span class="song__title">The limits of my language mean the limits of my world</span>
-                  <span class="song__creator">Ludwig Wittgenstein</span>
-                  <span class="song__creator">Tractatus Logico-Philosophicus</span>
-                </li>
-                <li class="music__list-item" type="button" data-bs-toggle="modal" data-bs-target="#movie" onClick="Play('movie')"
-                     style="background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url(spotifyphotos/movie.JPG); opacity: 0.8">
-                  <span class="song__title">We will find a way</span>
-                  <span class="song__title">We always have</span>
-                  <span class="song__creator">Cooper</span>
-                  <span class="song__creator">Interstellar</span>
-                </li>
-                <!--
-                  <li class="music__list-item" type="button" data-bs-toggle="modal" data-bs-target="#movie" onClick="Play('movie')"
-                     style="background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url(spotifyphotos/movie.JPG); opacity: 0.8">
-                  <span class="song__title">We will find a way</span>
-                  <span class="song__title">We always have</span>
-                  <span class="song__creator">Cooper</span>
-                  <span class="song__creator">Interstellar</span>
-                </li>
+  .colophon{border-top:1px solid var(--line);margin-top:40px;}
+  .colophon .inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;padding:24px 0 48px;font-size:13px;color:var(--mut);}
+  .colophon a{color:var(--mut);text-decoration:none;}
+  .colophon a:hover{color:var(--ink);}
+</style>
+</head>
+<body>
 
-                this is for art
-                -->
-            </ul>
-        </section>
-      <div class="modals">
-        
-        
-            <div class="modal fade" id="photo" aria-hidden="true" aria-labelledby="photo">
-              <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
-                <div class="modal-content">
-                  <div class="modal-header">
-                    <h5 class="modal-title" id="photo"> Photos: A click at a time </h5>
-                  </div>
-                  <div class="modal-body">
-                    
-                <p>
-                  I like to take photos. I liked to do so since I got my first iPhone in sixth grade. 
-                  Capturing the transient moments of changing shades and hues of light and dark, 
-                  as well as the natural colors of sunset stroking its brushes across the rigid skylines of 
-                  concrete and the smooth lines of green, was extremely fascinating.
-                    </p>
-                <p>
-                  Whether it be sunset, bodies of water, trees, forests, streets, cars passing by, 
-                  flashy neon signs of the night, fast paced movement of workers at lunchtime, 
-                  or even the smallest of flowers, these stills of my surroundings not only serve as a
-                  way to take a snapshot of the memories I made, but also provide a way for me to paint my own beauty in my own way.
-                </p>
-                <p>
-                  These days photos are a way for me to remind myself of where I’ve been, what I’ve seen, and what I’ve done. 
-                  It’s more than just a way to capture and paint my definition of beauty - it’s a way of life.
-                  The moments I live are ones all unique to one another, and I will never live through them again. 
-                  As I walk the path of life, I make sure that I capture them in one form or another.</p>
-                <p>A few months ago I opened an Instagram account for uploading my photos. 
-                  I make sure to not edit or retouch my photos at all - I make sure that I keep the raw, unfiltered, 
-                  original nature of the image intact. I have been fortunate to gather about a hundred followers; 
-                  hopefully the account can continue to grow and prosper as time progresses.</p>
-                
-                  </div>
-                  <div class="modal-footer">
-                    <p><a href="https://www.instagram.com/seouloiter/">Here</a> is my Instagram account for photos. A follow, a like, a comment is greatly appreciated :)</p>
-                <p><a href="chanyeolkim20.weebly.com">Here</a> is a collection of the photos I like the most out of the myriad of blurred snapshots along the way.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-        
-        
-        
-            <div class="modal fade" id="music" aria-hidden="true" aria-labelledby="music">
-              <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
-                <div class="modal-content">
-                  <div class="modal-header">
-                    <h5 class="modal-title" id="music"> Music: A note at a time </h5>
-                  </div>
-                  <div class="modal-body">
-                    
-                    
-                    <p>I liked listening to music since I was very young. 
-                      Listening to different types of music redefines what my life at that moment is like. 
-                      Similar to how a BGM can set a tone of the film at that scene, 
-                      listening to certain types of music can shift the mood of the moment. 
-                      Listening to a mellow ballad while on the streets is going to make me feel 
-                      completely different from listening to a trap song while walking.
-                    </p>
-                  <p>I listen to a lot of different types of music.
-                </p>
-                    </li>
-                
-                  <ul>
-                    <li>Alternative Rock, such as Coldplay, The Killers, Arcade Fire, Amber Run, The Script</li>
-                    <li>Hiphop, such as Lil Baby, Bad Bunny, EST Gee, Lil Durk, Post Malone</li>
-                    <li>Pop and R&B, such as Khalid, Lauv, Isaac Dunbar, HONNE, Lorde</li>
-                    <li>Korean singers, including Lee Juck, Lee So Ra, Vinxen, Homies, STAYC
-                    </ul>
-                  </li>
-                
-                  <p>My music taste is all over the place in that I listen to almost every genre except heavy metal - 
-                    I even listen to French hiphop and country music. But to summarize my tastes in one sentence 
-                    it would be that of describing a certain scene that I enjoy - walking along the Han River while 
-                    watching the purple sky and reddish sun slowly give its way to the bright lights and neon signs of the city nights.</p>
-                  
-                  <p>After listening to music for a while and getting to learn more about music in school, 
-                    I started to become interested in how music was made. Listening to impressive beats with 
-                    distinct and unique sounds made me think about how they were generated. Over time, through 
-                    self-studying some music theory and tinkering with a few plugins, I was able to create some 
-                    pieces that I was able to call my creation. I mostly create dark hiphop beats in either a trap 
-                    style or a more ambient, slow vibe. Sometimes I create rock tracks.</p>
-                  
-                  </div>
-                  <div class="modal-footer">
-                  <p><a href="https://open.spotify.com/user/p8w8wuaw55jrfixrbpm4kje54?si=387cf1547c81448d">Here</a> is my Spotify account. 
-                    I run a couple of playlists, the most famous of which is based off of a Korean TV show.</p>
-                  <p><a href="https://soundcloud.com/flower_from_mud">Here</a> is my Soundcloud account. My beats are there, and hopefully my rap will be there soon enough.
-                  </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-        
-        
-        <div class="modal fade" id="writing" aria-hidden="true" aria-labelledby="writing">
-              <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
-                <div class="modal-content">
-                  <div class="modal-header">
-                    <h5 class="modal-title" id="writing"> Writing: A note at a time </h5>
-                  </div>
-                  <div class="modal-body">
-                    
-                    <p>I used to write diaries when I was very young, but after a while I got tired of them and stopped writing. 
-                      A few years later I picked up one of my diaries out of boredom, and reading the little writings on the 
-                      small papers gave me the impression of pulling out strands of forgotten, hidden pieces of memories from the dust pile. 
-                      That feeling was so striking that I made it a habit to make a record of my life in whatever form I chose. 
-                  </p>
-                  <p>Sometimes it was through intermittent spurts of diary writing in the Starbucks diaries. 
-                    Sometimes it was through making a “math notes” notebook where I compiled all the math theorems and 
-                    concepts I learned via books. Other times it was through taking photos and leaving visual images. 
-                    When I listened to songs in particular places, I made playlists out of them.
-                  </p>
-                  <p>Then came the more academic side to writing. Mostly it was informative, persuasive writing - 
-                    essays that not many enjoyed. Other times, it was through writing articles - mostly as the copy 
-                    editor of my high school yearbook. Sometimes it was writing fictional stories. I made a Google Doc 
-                    of all the random ideas I had, and made sure to jot them down whenever I thought of something, no matter how stupid it was.
-                  </p>
-                
-                <p>I remember writing a ten page story about a baseball game between Korea and Japan where all the content was basically 
-                  “First hitter Choo Shin Soo. He hit a home run!” for nine innings straight. Another was about a time traveler 
-                  who tried to fix his past self by using lottery tickets. There was a quasi biography about the struggles my mother 
-                  went through as she tried to pursue her dream of being a writer during her childhood. But the most memorable one was 
-                  the one about my grandfather’s love of pro wrestling - most memorable because I won a Scholastic Silver Medal.</p>
-                
-                <p>These days I’m sticking to the fields of poetry and lyric writing. Poetry is of interest mainly because I 
-                  can use the term “free prose” and choose to make whatever I want out of it. I wrote way too many to remember 
-                  any of them but I do remember I had fun writing them. Lyric writing is related to my love of hip hop and music. 
-                  Whenever I find great beats - like Dead Presidents or Onna Come Up - I usually write a verse and a chorus to match the beat. 
-                  Topics range from love to dreams to current affairs; language is mainly Korean but I usually mix it with English.</p>
-                
-                    
-                    
-                  </div>
-                  <div class="modal-footer">
-                  <p><a href="http://chanyeolkim20.weebly.com/literature.html">Here</a> is my former website where I have multiple works of writing that I've done.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-        
-        
-        
-        
-        
-        
-        <div class="modal fade" id="baseball" aria-hidden="true" aria-labelledby="baseball">
-              <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
-                <div class="modal-content">
-                  <div class="modal-header">
-                    <h5 class="modal-title" id="baseball"> Baseball: A pitch at a time </h5>
-                  </div>
-                  <div class="modal-body">
-                    <p>The first memory of baseball was that of 2009 when I joined my father in watching the baseball 
-                      postseason game broadcasting live on TV. Although the team my father supported ended up being 
-                      eliminated from the postseason competition, a few weeks later I had the privilege of watching 
-                      the Korean Series end with a walkoff home run. The thrill conveyed in the crowd’s cheers and 
-                      the players’ excitement was very striking, and this got me into the field of baseball. 
-                      Naturally, the winning team of that Series ended up being my favorite team, the KIA Tigers.
-                  </p>
-                  <p>My grandfather was also a baseball fan, and he taught me a lot of the rules and terms often used in 
-                    baseball broadcasts. We went to spectate baseball games together in the nearby Jamsil stadium and 
-                    had the privilege of watching a few home runs as well.
-                  </p>
-                  <p>After Hyun Jin Ryu made his way to the Dodgers, my attention found its way to the Major League. 
-                    The Dodgers quickly became my favorite team due to its long history of Korean players in the team, 
-                    and my recess hours became MLB watch parties. 
-                  </p>
-                  <p>Towards the end of high school I became interested in how statistics were used in baseball as 
-                    sabermetrics really came into play in operating the teams. Coupled with certain changes and 
-                    evolutions in the game, such as the fly ball revolution and the opener strategy, baseball was 
-                    changing very rapidly, and I also had to adjust and analyze. One of the analysis I did was whether 
-                    the draft system was still doing its job of maintaining league balance even in recent years - 
-                    whether small market teams could cope with big market teams even with the rising payroll gap.
-                  </p>
-                  <p>Something that is of interest to me is constructing an all star predictor model. 
-                    There are many Cy Young or MVP predictors, but there doesn’t seem to be a prominent all star predictor model.
-                    I’m guessing the reason is because the all star definitely has a popularity factor into it, and 
-                    there is the factor of selecting at least one player from every team in the league. I hope to create 
-                    this model as a project once I gain enough knowledge about advanced data analysis and psychology to justify the model.
-                  </p>
-             
-                    
-                    
-                  </div>
-                  <div class="modal-footer">
-                  <p><a href="https://youtu.be/XDUZOEZvVy4?t=190">Here</a> is a clip from the 2017 Korean Series Game 2. 
-                    Yang Hyeon-Jong of the KIA Tigers has ended the 8th with 101 pitches. I saw this moment live, and it gave me chills.</p>
-                  <p><a href="https://www.youtube.com/watch?v=-UdsVO7HaJg">Here</a> is a clip from the 2015 ALDS Game 5. 
-                    Jose Bautista hits a go ahead three run home run, and chaos erupts. I saw this moment live on my computer, and I almost jumped out of my seat.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-        
-        
-        
-        
-        
-        <div class="modal fade" id="wrestling" aria-hidden="true" aria-labelledby="wrestling">
-              <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
-                <div class="modal-content">
-                  <div class="modal-header">
-                    <h5 class="modal-title" id="wrestling"> Wrestling: A count at a time </h5>
-                  </div>
-                  <div class="modal-body">
-                    
-                    <p>I learned about pro wrestling from my grandfather, as he frequently watched pro wrestling 
-                      in his spare time. At first, the concept of pro wrestling was very hard to understand. 
-                      Was this real or was this fake? Is this choreographed? What is happening?
-                    </p>
-                    <p>The more I learned about pro wrestling, the more I began to appreciate it. 
-                      It was a mix of martial arts, acting, and crowd awareness, but most of all it was about trust. 
-                      Trusting the opponent to take the move safely was extremely important, or else injuries would be 
-                      a guarantee - after all, the pain cannot be faked. Combining that with the behind the scenes efforts 
-                      of promo writing, script writing, character buildup, and distributing screen time for all the talent in the roster, 
-                      the pro wrestling industry was so much more than what most people thought of it as.
-                    </p>
-                    <p>My favorite pro wrestling matches are the War Games matches held in NXT. 
-                      First, the uniqueness of the match type - two caged rings and the usage of weapons - 
-                      make the matches more fun and interactive than traditional single or tag team matches. 
-                      Second, the way the tides turn as each team takes turns sending a member into the ring is 
-                      very interesting to watch. Finally, since there are eight wrestlers in the match, the chemistry between 
-                      them is definitely richer than a 1-on-1 or a 3-on-3.
-                    </p>
-             
-                    
-                    
-                  </div>
-                  <div class="modal-footer">
-                  <p><a href="https://youtu.be/NVbQDdVvPUE?t=333">Here</a> is a clip from a War Games match. The sequences shown are just unreal.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-        
-        
-        
-        
-        <div class="modal fade" id="lang" aria-hidden="true" aria-labelledby="lang">
-              <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
-                <div class="modal-content">
-                  <div class="modal-header">
-                    <h5 class="modal-title" id="lang"> Languages: A "hello" at a time </h5>
-                  </div>
-                  <div class="modal-body">
-                    
-                    <p>I learned English when I was very young, and mainly absorbed knowledge of it in the Philippines. 
-                      Using books and other resources definitely helped, but going to an international school and 
-                      using English in school hours was the primary reason I could learn English at a relatively quick pace.
-                    </p>
-                    <p>Although it was “international”, the Filipino schools had Filipino and civics courses I had to attend. 
-                      Thus I naturally had to learn Tagalog to some extent. Although the only knowledge of Tagalog I now have 
-                      are limited to numbers, Pacquiao, and the KKK, learning a completely different language was a fresh experience.
-                    </p>
-                    <p>In third grade I took a Spanish class along with the Tagalog class, and I found many similarities between 
-                      Spanish, English, and Tagalog. Learning all three at the same time was confusing but still very interesting. 
-                      I stopped learning Spanish afterwards, but with the help of Duolingo and a few books, I am picking up Spanish 
-                      once again. One day I hope to fully understand what Bad Bunny is saying in his songs.
-                    </p>
-                    <p>I started learning Chinese in fourth grade, but my knowledge of Chinese characters comes from much earlier years, 
-                      as the Korean language received a lot of influence from Chinese characters. Thus learning Chinese was relatively easy. 
-                      I continued learning Chinese through high school and received HSK certifications as well. The most memorable things 
-                      about my Chinese classes are playing mahjong, cooking Chinese food, and learning calligraphy.
-                    </p>
-                    <p>I would like to pick up Japanese in the near future. I learned hiragana and katakana a few years ago, 
-                      but learning kanji and its pronunciations were too difficult to learn in spare time. 
-                    </p>
-              
-             
-                    
-                    
-                  </div>
-                  <div class="modal-footer">
-                  <p><a href="https://www.duolingo.com/profile/chanyeolkim20">Here</a> is my Duolingo profile. I learn languages here.</p>
-                <p><a href="https://www.flitto.com/users/chanyeolkim20/profile">Here</a> is my Flitto profile. I do freelance translating here.</p>
-             
-                  </div>
-                </div>
-              </div>
-            </div>
-        
-        
-        
-        
-        <div class="modal fade" id="movie" aria-hidden="true" aria-labelledby="movie">
-              <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
-                <div class="modal-content">
-                  <div class="modal-header">
-                    <h5 class="modal-title" id="movie"> TV and Film: A scene at a time </h5>
-                  </div>
-                  <div class="modal-body">
-                    
-                    <p>I often go to theaters to watch movies, and watch K dramas in the evening. 
-                      My most favorite K dramas are Vincenzo, Stove League, and SKY Castle.
-                    </p>
-                    <p>I’ve come to appreciate the art of film making in high school literature classes. 
-                      Oftentimes we watched film interpretations of famous works of literature such as Romeo 
-                      and Juliet or Macbeth. The differences and similarities between the movie and the book 
-                      were interesting to explore. There were also multiple assignments where I had to create 
-                      my own film interpretation of Shakespearean works. I remember putting a lot of work and 
-                      effort into the Macbeth Act 5 Scene 1 interpretation - I translated the context into 
-                      current affairs where Lady Macbeth was the imprisoned President Park Geun-hye of Korea. 
-                      I really put in a lot of effort into angles, props, and editing, and it is a shame that 
-                      I do not have the final copy of the film due to the school Youtube channel shutting down.
-                  </p>
-                  <p>My favorite films are Joker and Interstellar - Joker because of the gravity and the character
-                    development, and Interstellar because of the science and the cinematography.
-                  </p>
-                
-              
-             
-                    
-                    
-                  </div>
-                  <div class="modal-footer">
-                  <p><a href="https://www.youtube.com/watch?v=5xH0HfJHsaY">Here</a> is the trailer for Parasite.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-        
-        
-        
-        
-      </div>
-    </main>
-    <div class="activity">
-        <h3>Layout from</h3><button class="button"><a href="https://codepen.io/sheelah/pen/qYPwBK" class="link">Sheelah Brennan</a></button>
-      <br>
-      <br>
-      <p>
-        Other interests include:</p>
-        <ul>
-          <li>art (history, drawing, digital) </li>
-          <li>architecture </li>
-          <li>astronomy</li>
-          <li>biking</li>
-          <li>chess</li>
-          <li>cooking</li>
-          <li>games</li>
-          <li>going to exhibitions</li>
-          <li>history</li>
-          <li>karaoke</li>
-          <li>learning coding languages</li>
-          <li>listening to the radio</li>
-          <li>managing playlists</li>
-          <li>philosophy</li>
-          <li>piano</li>
-          <li>riding the subway / bus</li>
-          <li>singing in choirs</li>
-          <li>table tennis</li>
-          <li>tarot</li>
-          <li>traveling</li>
-          <li>watching soccer games</li>
-        </ul> 
-      
-    </div>
-</div>
-      
-    
-      
-      
-      
-      
-      
-    </div>
+<header class="wrap masthead">
+  <a class="brand" href="index.html">Chanyeol Paul Kim</a>
+  <nav class="top">
+    <a href="profile.html">Profile</a>
+    <a href="resume.html">Resume</a>
+    <a href="works.html">Works</a>
+    <a class="here" href="interests.html">Interests</a>
+  </nav>
+</header>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
-    
-  </body>
-    
-<footer class="footer">
-    <div class="now-playing">
-      <iframe class="album__image" id="albumimg" frameborder="0" src="https://www.youtube.com/embed/dQw4w9WgXcQ?controls=0"></iframe>
-      <audio id="bgm" type="audio/wav" controls="none" style="display:none"></audio>
-        <div class="album__info">
-          <span class="album__title" id="songtitle">
-            Never Gonna Give You Up
-          </span>
-          <span class="album__musician" id="songartist">
-            Rick Astley
-          </span>
-        </div>
+<main class="wrap">
+  <div class="head m-reveal">
+    <p class="eyebrow">What I love, as a library</p>
+    <h1>Interests</h1>
+    <p class="sub">Photos, music, writing, baseball, wrestling, languages, film. I built them into a Spotify of my own — every tile opens an essay, and every essay carries a song.</p>
+  </div>
+
+  <div class="app-window m-reveal">
+    <div class="app-bar">
+      <span class="dots"><i></i><i></i><i></i></span>
+      <span class="label">Interests &mdash; a hand-built library</span>
+      <a class="open" href="spotify-app.html" target="_blank" rel="noopener">Open full screen ↗</a>
     </div>
-    <div class="play-controls">
-      <i class="fas fa-random"></i>
-      <i class="fas fa-step-backward" id="fa-left"></i>
-      <i class="fas fa-play-circle" id="fa-play"></i>
-      <i class="fas fa-step-forward" id="fa-right"></i>
-      <i class="fas fa-redo" id="fa-repeat"></i>
-    </div>
-    <div class="play-device-controls">
-      <input type="range" id="volume-control">
-    </div>
+    <iframe class="app-frame" src="spotify-app.html" title="Interests — a hand-built music library" loading="lazy"></iframe>
+  </div>
+
+  <p class="caption m-reveal">
+    Press a tile to read why it matters and to hear the track behind it. The player lives at the bottom of the window.
+    <span class="credit">Spotify layout after Sheelah Brennan, rebuilt and filled by hand.</span>
+  </p>
+</main>
+
+<footer class="colophon">
+  <div class="wrap inner">
+    <span>© 2026 Chanyeol Paul Kim</span>
+    <a href="mailto:cpkim0821@gmail.com">cpkim0821@gmail.com</a>
+    <span>
+      <a href="https://github.com/paul821" target="_blank" rel="noopener">GitHub</a> ·
+      <a href="https://www.linkedin.com/in/paul821/" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://www.instagram.com/paulkcpaul/" target="_blank" rel="noopener">Instagram</a> ·
+      <a href="https://cpkim0821.substack.com" target="_blank" rel="noopener">Substack</a> ·
+      <a href="https://soundcloud.com/flower_from_mud" target="_blank" rel="noopener">SoundCloud</a>
+    </span>
+  </div>
 </footer>
-<script type="text/javascript" src="spotify.js"></script>
 
-  </html> 
+<script src="motion.js"></script>
+</body>
+</html>
