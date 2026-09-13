@@ -123,10 +123,9 @@
     {t:'MLB All-Star Predictor',u:'https://github.com/paul821/all-star-predictor',s:'https://cpkim0821.substack.com/p/mlb-all-star-predictor',y:'Dec 2022',c:'datasci',tech:['Python','Machine Learning','Jupyter'],d:`Machine-learning model to predict MLB All-Star selections based on player performance statistics.`},
     {t:'Periodicity of Franchise Performances',u:'https://github.com/paul821/paul821.github.io/blob/master/workfiles/Chanyeol%20Kim_Periodicity%20Of%20The%20Franchise%20Performances%20of%20NBA%20NHL%20And%20MLB.pdf',s:'https://cpkim0821.substack.com/p/periodicity-of-franchise-performances',y:'Summer 2019',c:'research',tech:['MATLAB','Time Series','Fourier Transform','Data Viz'],d:`Statistical study of cyclical patterns in NBA, NHL, and MLB franchise performance, using time-series analysis and Fourier transforms to find periodic trends. Published in KSCY.`},
     {t:'Holt-Winters Forecasting Model',u:'https://github.com/paul821/paul821.github.io/blob/master/workfiles/holt.pdf',s:'https://cpkim0821.substack.com/p/holt-winters-forecasting-model',y:'Winter 2019',c:'research',tech:['Excel','Time Series','Forecasting','Statistical Modeling'],d:`Implementation and analysis of Holt-Winters exponential smoothing for time-series forecasting, with comparison against other techniques and real-world applications.`},
-    {t:'Honors Thesis',u:'https://doi.org/10.21985/n2-5tq4-gv92',y:'2026',c:'research',tech:['Honors Thesis','Northwestern IEMS'],d:``},
-    {t:'Dissertation Sketch',u:'https://cpkim0821.substack.com/p/dissertation-sketch',y:'Jun 2026',c:'research',tech:['Working Paper','Substack'],d:``},
+    {t:'Honors Thesis',u:'workfiles/Kim_Thesis_WritingSample.pdf',y:'2026',c:'research',tech:['Honors Thesis','Northwestern IEMS'],d:`Fiscal debasement, global risk, and the modern-day depreciation of floating-rate currencies (2001-2025). <a href="workfiles/Kim_Thesis_OnlineAppendix.pdf" target="_blank" rel="noopener">Online appendix</a> · <a href="https://doi.org/10.21985/n2-5tq4-gv92" target="_blank" rel="noopener">Northwestern archive</a>.`},
+    {t:'A State-Dependent Fiscal Limit for the Exchange Rate',u:'',y:'2026',c:'research',tech:['Working Paper','Fiscal Limit','Exchange Rates','In Progress'],d:`Working paper extending the honors thesis: tests whether the exchange rate's sensitivity to public debt is a stable linear slope or a threshold that contracts under global stress. Draft in progress.`},
     {t:'How the Catholic Church Diagnosed Economic Disruption from the Steam Engine to GPT',u:'https://cpkim0821.substack.com/p/papal',y:'Jun 2026',c:'research',tech:['Essay','Economic History','Substack'],d:`Essay arguing that the Catholic Church's response to AI in 2026 repeats the diagnostic structure of its 1891 response to industrialization - naming the disruption, tracing its philosophical roots, rejecting purely technical fixes, and advancing human dignity as the corrective - across five disruption cycles.`},
-    {t:'Earthquakes',u:'https://cpkim0821.substack.com/p/earthquakes',y:'Jun 2026',c:'research',tech:['Essay','Substack'],d:``},
     {t:'Waves',u:'https://cpkim0821.substack.com/p/waves',y:'Jun 2026',c:'research',tech:['Essay','Substack'],d:``},
     {t:'Baseball',u:'https://cpkim0821.substack.com/p/baseball',y:'Jun 2026',c:'research',tech:['Essay','Substack'],d:``},
     {t:'LVMH: Investment Thesis and Outlook',u:'https://cpkim0821.substack.com/p/lvmh-investment-thesis-and-outlook',y:'Mar 2026',c:'markets',tech:['Equity Research','Valuation','Substack'],d:`Equity research note developing an investment thesis and forward outlook for LVMH.`},
@@ -162,11 +161,11 @@
   var filtersEl=document.getElementById('filters'), indexEl=document.getElementById('index');
   function catsOf(w){return Array.isArray(w.c)?w.c:[w.c];}
   function count(k){return k==='all'?WORKS.length:WORKS.filter(function(w){return catsOf(w).indexOf(k)>=0;}).length;}
-  var current='all';
+  var current='research';
 
   function renderFilters(){
-    var html='<button class="filt active" data-k="all">All <span class="c">'+count('all')+'</span></button>';
-    CATS.forEach(function(c){html+='<button class="filt" data-k="'+c.k+'">'+c.label+' <span class="c">'+count(c.k)+'</span></button>';});
+    var html='';
+    CATS.forEach(function(c){html+='<button class="filt'+(c.k===current?' active':'')+'" data-k="'+c.k+'">'+c.label+' <span class="c">'+count(c.k)+'</span></button>';});
     filtersEl.innerHTML=html;
     Array.prototype.forEach.call(filtersEl.children,function(b){b.addEventListener('click',function(){setFilter(b.getAttribute('data-k'));});});
   }
@@ -178,7 +177,7 @@
       var tags=w.tech.map(function(t){return '<span class="tag">'+t+'</span>';}).join('');
       html+='<div class="entry" style="--i:'+i+'">'
         +'<span class="num">'+n+'</span>'
-        +'<span class="e-body"><a class="e-title" href="'+w.u+'" target="_blank" rel="noopener">'+w.t+'</a>'
+        +'<span class="e-body">'+(w.u?'<a class="e-title" href="'+w.u+'" target="_blank" rel="noopener">'+w.t+'</a>':'<span class="e-title">'+w.t+'</span>')
         +(w.d?'<span class="e-desc">'+w.d+'</span>':'')+'<span class="tags">'+tags+'</span></span>'
         +'<span class="e-meta"><span class="yr">'+w.y+'</span>'
         +'<span class="cat-label">'+catsOf(w).map(function(k){return CATLABEL[k];}).join(' · ')+'</span>'
