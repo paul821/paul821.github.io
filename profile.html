@@ -12,43 +12,45 @@
 <script>document.documentElement.className+=' js';</script>
 <link rel="stylesheet" href="motion.css">
 <style>
-  :root{--paper:#F4F3EF;--ink:#14120E;--night:#15131B;--star:#F4F3EF;--mut:#8d887f;--line:rgba(20,18,14,.14);--accent:#1A33E0;--accent2:#4E2A84;--accent-soft:#5B79FF;}
+  :root{--paper:#F4F3EF;--ink:#14120E;--night:#15131B;--star:#F4F3EF;--mut:#6f6a61;--line:rgba(20,18,14,.14);--accent:#1A33E0;--accent2:#4E2A84;--accent-soft:#5B79FF;}
   *{box-sizing:border-box;margin:0;padding:0;}
   body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font-weight:400;-webkit-font-smoothing:antialiased;line-height:1.5;}
   a{color:inherit;}
   .wrap{max-width:1180px;margin:0 auto;padding:0 40px;}
   .eyebrow{font-size:13px;letter-spacing:.04em;color:var(--mut);}
 
-  .masthead{display:flex;justify-content:space-between;align-items:baseline;padding:30px 0 26px;border-bottom:1px solid var(--line);}
+  .masthead{position:relative;display:flex;justify-content:space-between;align-items:baseline;padding-top:32px;padding-bottom:24px;}
+  .masthead::after{content:'';position:absolute;left:40px;right:40px;bottom:0;height:1px;background:var(--line);}
   .brand{font-family:'Archivo',sans-serif;font-weight:700;font-size:21px;letter-spacing:.01em;text-decoration:none;}
   nav.top a{font-size:13px;letter-spacing:.03em;color:var(--mut);text-decoration:none;margin-left:26px;}
   nav.top a:hover,nav.top a.here{color:var(--ink);}
-  @media(max-width:720px){nav.top a{margin-left:16px;font-size:12px;}.masthead{flex-direction:column;gap:14px;}}
+  @media(max-width:720px){nav.top a{margin-left:16px;font-size:12px;}nav.top a:first-child{margin-left:0;}.masthead{flex-direction:column;gap:14px;}}
 
-  .intro{padding:74px 0 40px;}
+  .intro{padding-top:72px;padding-bottom:40px;}
   .intro .lead{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(28px,4.4vw,56px);line-height:1.08;letter-spacing:-.01em;}
-  .intro .lead em{font-style:italic;color:var(--accent2);}
-  .seclabel{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut);padding-bottom:8px;border-bottom:1px solid var(--line);margin-bottom:6px;}
+  .seclabel{font-size:13px;color:var(--mut);padding-bottom:8px;border-bottom:1px solid var(--line);margin-bottom:6px;}
 
-  .paul{padding:30px 0 70px;}
+  .paul{padding-top:32px;padding-bottom:72px;}
   .acc{border-bottom:1px solid var(--line);}
   .acc>button{width:100%;background:none;border:0;cursor:pointer;display:flex;align-items:baseline;gap:24px;padding:22px 0;text-align:left;color:inherit;}
   .acc .ttl{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(26px,3.6vw,42px);flex:1;}
   .acc .ttl .init{color:var(--accent2);font-size:1.22em;}
   .acc .pl{font-size:24px;color:var(--mut);transition:transform .25s;}
   .acc.open .pl{transform:rotate(45deg);}
-  .acc .body{max-height:0;overflow:hidden;transition:max-height .5s ease;}
+  .acc .body{display:none;}
+  .acc.open .body{display:block;animation:acc-in .24s cubic-bezier(.22,1,.36,1);}
+  @keyframes acc-in{from{opacity:0;transform:translateY(-4px);}to{opacity:1;transform:none;}}
   .acc .body .inner{padding:0 0 26px clamp(0px,7vw,calc(1.1em + 24px));}
   .acc .body p{margin-bottom:14px;color:#2c2820;font-size:16px;line-height:1.62;}
   .acc .body p a{color:var(--accent);}
 
-  .sky-sec{background:var(--night);color:var(--paper);margin-top:10px;}
+  .sky-sec{--mut:#8d887f;background:var(--night);color:var(--paper);margin-top:10px;}
   .sky-sec .wrap{padding-top:48px;padding-bottom:44px;}
   .sky-sec .eyebrow{color:var(--mut);}
   #sky{width:100%;height:auto;display:block;margin-top:6px;cursor:crosshair;}
   .chartname{font-family:'Archivo',sans-serif;font-style:italic;font-size:15px;fill:var(--mut);}
   .readout{min-height:150px;margin-top:12px;}
-  .readout .rl{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut);}
+  .readout .rl{font-size:13px;color:var(--mut);}
   .readout .rw{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(40px,6vw,80px);line-height:.98;letter-spacing:-.01em;margin:4px 0 10px;color:var(--paper);min-height:.9em;}
   .readout .ra{font-family:'Archivo',sans-serif;font-style:italic;font-size:clamp(19px,2.3vw,27px);line-height:1.35;color:#d8d4cb;}
   .cline{stroke:var(--star);stroke-opacity:.24;stroke-width:1;}
@@ -57,7 +59,7 @@
   @keyframes tw{0%,100%{opacity:.25}50%{opacity:.85}}
   .shoot{stroke:var(--star);stroke-width:1.4;stroke-linecap:round;}
   .star{cursor:pointer;}
-  .star .halo{fill:var(--accent-soft);opacity:0;transition:.2s;}
+  .star .halo{fill:var(--accent-soft);opacity:0;transition:opacity .2s;}
   .star .core{fill:var(--star);}
   .star .core.twinkle{animation:coretw 5s ease-in-out infinite;}
   @keyframes coretw{0%,100%{opacity:.72}50%{opacity:1}}
@@ -68,7 +70,7 @@
   .star.on .core{fill:#fff;animation:none;opacity:1;}
   .star.on .lbl{fill:var(--paper);}
 
-  .places{padding:62px 0 30px;}
+  .places{padding-top:64px;padding-bottom:32px;}
   .places .grid{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;}
   #globe{width:100%;max-width:540px;height:auto;display:block;margin:0 auto;}
   .gland{fill:rgba(20,18,14,.07);}
@@ -86,6 +88,8 @@
   .legend .visited-sw{background:rgba(20,18,14,.26);}
   .legend .list{margin-top:6px;font-size:14px;color:#4b463d;line-height:1.7;}
   @media(max-width:760px){.places .grid{grid-template-columns:1fr;}}
+
+  @media(prefers-reduced-motion:reduce){.tw{animation:none;opacity:.5;}.star .core.twinkle,.acc.open .body{animation:none;}}
 
   .colophon{border-top:1px solid var(--line);margin-top:30px;}
   .colophon .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;padding:24px 40px 48px;font-size:13px;color:var(--mut);}
@@ -106,7 +110,7 @@
 </header>
 
 <section class="wrap intro m-reveal">
-  <p class="lead" data-typing>I'm Paul. Just like my namesake, I strive to explore and spread my <em>curiosity</em> and positivity to the people around me.</p>
+  <p class="lead">I'm Paul. Just like my namesake, I strive to explore and spread my curiosity and positivity to the people around me.</p>
 </section>
 
 <section class="wrap paul m-reveal">
@@ -180,9 +184,8 @@
 /* P·A·U·L accordion */
 document.querySelectorAll('.acc>button').forEach(function(b){
   b.addEventListener('click',function(){
-    var acc=b.parentElement,body=acc.querySelector('.body'),open=acc.classList.toggle('open');
+    var acc=b.parentElement,open=acc.classList.toggle('open');
     b.setAttribute('aria-expanded',open);
-    body.style.maxHeight=open?body.querySelector('.inner').scrollHeight+'px':'0px';
   });
 });
 
@@ -255,8 +258,10 @@ document.querySelectorAll('.acc>button').forEach(function(b){
       l.style.opacity=(fade*0.8).toFixed(2);requestAnimationFrame(step);}
     requestAnimationFrame(step);
   }
-  setInterval(function(){if(Math.random()<0.6)shoot();},5200);
-  setTimeout(shoot,1800);
+  if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    setInterval(function(){if(Math.random()<0.6)shoot();},5200);
+    setTimeout(shoot,1800);
+  }
 })();
 
 /* Places - rotating globe */
@@ -264,10 +269,10 @@ document.querySelectorAll('.acc>button').forEach(function(b){
   var svg=d3.select('#globe'), R=250, cx=280, cy=280;
   var projection=d3.geoOrthographic().scale(R).translate([cx,cy]).clipAngle(90);
   var path=d3.geoPath(projection);
-  var dragLon=0, dragLat=0;
+  var dragLon=0, dragLat=0, onDrag=null;
   svg.style('cursor','grab').call(d3.drag()
     .on('start',function(){svg.style('cursor','grabbing');})
-    .on('drag',function(e){dragLon+=e.dx*0.3;dragLat=Math.max(-90,Math.min(90,dragLat-e.dy*0.3));})
+    .on('drag',function(e){dragLon+=e.dx*0.3;dragLat=Math.max(-90,Math.min(90,dragLat-e.dy*0.3));if(onDrag)onDrag();})
     .on('end',function(){svg.style('cursor','grab');}));
   var visited={156:1,392:1,360:1,116:1,191:1,348:1,203:1,276:1,'040':1};
   var home={410:1,608:1,840:1};
@@ -298,7 +303,9 @@ document.querySelectorAll('.acc>button').forEach(function(b){
     }
     redraw();
     var lon0=-120;
-    d3.timer(function(elapsed){projection.rotate([lon0+elapsed*0.013+dragLon,-14+dragLat]);redraw();});
+    function turn(elapsed){projection.rotate([lon0+elapsed*0.013+dragLon,-14+dragLat]);redraw();}
+    if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){onDrag=function(){turn(0);};turn(0);}
+    else d3.timer(turn);
   }).catch(function(e){console.log('globe load failed',e);});
 })();
 </script>

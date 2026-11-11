@@ -18,24 +18,24 @@
 <script>document.documentElement.className+=' js';</script>
 <link rel="stylesheet" href="motion.css">
 <style>
-  :root{--paper:#F4F3EF;--ink:#14120E;--mut:#8d887f;--line:rgba(20,18,14,.14);--accent:#1A33E0;--accent2:#4E2A84;}
+  :root{--paper:#F4F3EF;--ink:#14120E;--mut:#6f6a61;--line:rgba(20,18,14,.14);--accent:#1A33E0;--accent2:#4E2A84;}
   *{box-sizing:border-box;margin:0;padding:0;}
   body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font-weight:400;-webkit-font-smoothing:antialiased;line-height:1.5;}
   a{color:inherit;}
   .wrap{max-width:1180px;margin:0 auto;padding:0 40px;}
-  .masthead{display:flex;justify-content:space-between;align-items:baseline;padding:30px 0 26px;border-bottom:1px solid var(--line);}
+  .masthead{position:relative;display:flex;justify-content:space-between;align-items:baseline;padding-top:32px;padding-bottom:24px;}
+  .masthead::after{content:'';position:absolute;left:40px;right:40px;bottom:0;height:1px;background:var(--line);}
   .brand{font-family:'Archivo',sans-serif;font-weight:700;font-size:21px;text-decoration:none;}
   nav.top a{font-size:13px;letter-spacing:.03em;color:var(--mut);text-decoration:none;margin-left:26px;}
   nav.top a:hover{color:var(--ink);}
-  @media(max-width:720px){nav.top a{margin-left:15px;font-size:12px;}.masthead{flex-direction:column;gap:14px;}}
+  @media(max-width:720px){nav.top a{margin-left:15px;font-size:12px;}nav.top a:first-child{margin-left:0;}.masthead{flex-direction:column;gap:14px;}}
 
   .identity .tagline{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(26px,3.2vw,42px);line-height:1.06;letter-spacing:-.015em;margin-bottom:14px;}
-  .identity .tagline em{font-style:italic;font-weight:400;color:var(--accent2);}
 
   .band{display:grid;grid-template-columns:0.82fr 1.18fr;gap:44px;padding:46px 0 36px;align-items:start;border-top:0;}
   .portrait img{width:100%;display:block;border:1px solid var(--ink);background:#dcd8cd;}
   .identity .who{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(22px,2.5vw,32px);line-height:1.08;letter-spacing:-.01em;}
-  .identity .geo{font-family:'Archivo',sans-serif;font-style:italic;font-size:clamp(19px,2vw,25px);margin-top:10px;color:var(--accent2);}
+  .identity .geo{font-family:'Archivo',sans-serif;font-size:clamp(19px,2vw,25px);margin-top:10px;color:var(--accent2);}
   .identity .thesis{font-size:15px;line-height:1.6;max-width:46ch;margin-top:16px;color:#4b463d;}
   .signature{margin-top:22px;}
   .signature svg{height:clamp(60px,8vw,92px);width:auto;display:block;}
@@ -44,28 +44,27 @@
   @keyframes sign{from{clip-path:inset(0 100% 0 0);}to{clip-path:inset(0 0 0 0);}}
 
   .lower{display:grid;grid-template-columns:1.5fr 1fr;gap:48px;padding:34px 0 14px;border-top:1px solid var(--line);}
-  .sec{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut);padding-bottom:6px;}
-  .mini .row{display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:baseline;padding:15px 0;border-top:1px solid var(--line);text-decoration:none;color:inherit;}
+  .sec{font-size:13px;color:var(--mut);padding-bottom:8px;}
+  .mini .row{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:baseline;padding:15px 0;border-top:1px solid var(--line);text-decoration:none;color:inherit;}
   .mini .row:first-of-type{border-top:0;}
   .mini .row:hover .mt{color:var(--accent);}
-  .mn{font-size:13px;color:var(--mut);}
   .mt{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(19px,2vw,26px);line-height:1.05;}
   .mmeta{font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin-top:4px;}
   .soon{font-size:9px;border:1px solid var(--accent2);color:var(--accent2);padding:1px 5px;margin-left:8px;letter-spacing:.08em;text-transform:uppercase;vertical-align:2px;}
   .arr{font-family:'Archivo',sans-serif;font-style:italic;font-size:16px;color:var(--mut);}
-  .seeall{display:inline-block;margin-top:18px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;border-bottom:2px solid var(--accent);padding-bottom:3px;}
+  .seeall{display:inline-block;margin-top:16px;font-size:13px;text-decoration:none;border-bottom:2px solid var(--accent);padding-bottom:4px;}
 
   .currently .blk{padding:14px 0;border-top:1px solid var(--line);}
   .currently .blk:first-of-type{border-top:0;}
-  .currently .k{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut);}
+  .currently .k{font-size:12px;color:var(--mut);}
   .currently .v{font-family:'Archivo',sans-serif;font-size:21px;margin-top:4px;}
   .currently .v small{font-family:'Jost',sans-serif;font-size:13px;color:var(--mut);}
   .globe{margin-top:12px;display:flex;align-items:center;gap:14px;padding:15px;border:1px solid var(--ink);text-decoration:none;color:inherit;}
   .globe .big{font-family:'Archivo',sans-serif;font-weight:800;font-size:34px;line-height:.9;}
-  .globe .gs{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);}
+  .globe .gs{display:block;font-size:12px;color:var(--mut);}
 
   .colophon{border-top:1px solid var(--line);margin-top:40px;}
-  .colophon .inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;padding:24px 0 48px;font-size:13px;color:var(--mut);}
+  .colophon .inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;padding:24px 40px 48px;font-size:13px;color:var(--mut);}
   .colophon a{color:var(--mut);text-decoration:none;}
   .colophon a:hover{color:var(--ink);}
 
@@ -90,7 +89,7 @@
       <img src="face.png" alt="Stylized portrait of Chanyeol Paul Kim" />
     </div>
     <div class="identity">
-      <p class="tagline" data-typing>Using data as a lens to rationalize the <em>irrational</em> and uncover the <em>unknown</em>.</p>
+      <p class="tagline">Using data as a lens to rationalize the irrational and uncover the unknown.</p>
       <p class="who">A creative at heart, whether in what I make or where I aim my methods.</p>
       <p class="geo">From Korea to the Philippines to Chicago.</p>
       <p class="thesis">I build models and tools that find structure in noise: epidemics, markets, sports, sound. Good method is invented, not just followed.</p>
@@ -169,17 +168,14 @@
     <div class="mini m-reveal">
       <div class="sec">Selected work</div>
       <a class="row" href="https://doi.org/10.21985/n2-5tq4-gv92" target="_blank" rel="noopener">
-        <span class="mn">01</span>
         <span><span class="mt">Honors Thesis</span></span>
         <span class="arr">↗</span>
       </a>
       <a class="row" href="https://github.com/paul821/clt-calibration-pipeline" target="_blank" rel="noopener">
-        <span class="mn">02</span>
         <span><span class="mt">CLT Calibration Pipeline</span></span>
         <span class="arr">↗</span>
       </a>
       <a class="row" href="https://github.com/paul821/paul821.github.io/blob/master/workfiles/enet.py" target="_blank" rel="noopener">
-        <span class="mn">03</span>
         <span><span class="mt">BxB - Buehler Center</span></span>
         <span class="arr">↗</span>
       </a>
@@ -198,7 +194,7 @@
       </div>
       <a class="globe" href="profile.html">
         <span class="big">3</span>
-        <span><span class="gs">Homes, one map</span><span class="gs" style="opacity:.55">See the globe →</span></span>
+        <span><span class="gs">Homes, one map</span><span class="gs">See the globe →</span></span>
       </a>
     </aside>
   </section>
