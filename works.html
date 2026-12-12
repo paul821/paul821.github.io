@@ -26,8 +26,13 @@
 
   .head{padding:64px 0 22px;}
   .head h1{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(54px,10vw,128px);line-height:.88;letter-spacing:-.02em;}
-  .head .sub{font-size:15px;color:var(--mut);margin-top:16px;max-width:48ch;}
+  .head .tagline{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(24px,3vw,40px);line-height:1.08;letter-spacing:-.015em;margin-top:34px;max-width:24ch;}
+  .head .mission{font-size:16px;line-height:1.6;color:#4b463d;margin-top:16px;max-width:68ch;}
 
+  .groups{display:flex;gap:30px;padding:8px 0 16px;}
+  .grp{background:none;border:0;cursor:pointer;font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(19px,2.2vw,27px);letter-spacing:-.01em;color:var(--mut);padding:0 0 5px;border-bottom:3px solid transparent;}
+  .grp:hover{color:var(--ink);}
+  .grp.active{color:var(--ink);border-bottom-color:var(--accent);}
   .filters{display:flex;flex-wrap:wrap;gap:6px 22px;padding:16px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);}
   .filt{background:none;border:0;cursor:pointer;font-family:'Jost',sans-serif;font-size:13px;letter-spacing:.02em;color:var(--mut);padding:5px 0;border-bottom:2px solid transparent;}
   .filt:hover{color:var(--ink);}
@@ -82,7 +87,10 @@
 <main class="wrap">
   <div class="head m-reveal">
     <h1>Works</h1>
+    <p class="tagline">Using data as a lens to rationalize the irrational and uncover the unknown.</p>
+    <p class="mission">I aspire to construct data-driven models of complex systems, like exchange rate dynamics, that help people make better decisions by investigating where the standard approach of people inside the system behaving rationally breaks down. Most models of a dynamic system assume its agents optimize and read information the same way, leading to unexplained parts often being dismissed as noise. I want to bring back the residual into discussion, systematically analyzing how real behavior departs from the rational benchmark, and modeling this departure to elucidate how much of the seemingly irrational can be recovered.</p>
   </div>
+  <div class="groups m-reveal" id="groups"></div>
   <div class="filters m-reveal" id="filters"></div>
   <div id="index" class="enter"></div>
 </main>
@@ -105,14 +113,26 @@
   var CATS=[
     {k:'research',label:'Research & Working Papers'},
     {k:'datasci',label:'Data Science'},
+    {k:'atlas',label:'Atlases and Labs'},
     {k:'markets',label:'Markets & Finance'},
     {k:'coursework',label:'Academic Coursework'},
     {k:'client',label:'Client & Organization'},
     {k:'production',label:'Web Apps - Production'},
     {k:'personal',label:'Web Apps - Personal'}
   ];
+  var GROUPS=[
+    {k:'research',label:'Research and professional',cats:['research','datasci','markets','coursework','client']},
+    {k:'personal',label:'Personal projects',cats:['atlas','production','personal']}
+  ];
   var CATLABEL={};CATS.forEach(function(c){CATLABEL[c.k]=c.label;});
   var WORKS=[
+    {t:'Body Atlas',u:'body-atlas/',y:'Dec 2026',c:'atlas',tech:['JavaScript','three.js','Z-Anatomy model','PubMed'],d:`A three-dimensional figure of the muscles and skeleton. A click on a muscle opens a card with its actions, the exercises that train it, and what pain there usually means, across 67 muscles, 112 exercises, 28 pain patterns, and 97 cited papers. The anatomy and pain text is a draft that no clinician has reviewed.`},
+    {t:'Contagion Lab',u:'contagion-lab/',y:'Dec 2026',c:['atlas','research'],tech:['JavaScript','Network epidemics','Threshold models','Seeded simulation'],d:`A disease and a behaviour spread on the same network by different rules: the susceptible-infected-recovered model and the Granovetter-Watts threshold model, on random, small-world, scale-free, and grid networks. A budget of actions removes nodes, and the lab compares the same seeded run with and without them.`},
+    {t:'Color Lab',u:'color-lab/',y:'Dec 2026',c:'atlas',tech:['JavaScript','OKLCH','WCAG contrast','Color-blindness simulation'],d:`One color on three color wheels (painter's, screen, and OKLCH), with its harmonies on each, the contrast ratio for text, a view for three kinds of color blindness, and a palette that exports as CSS variables.`},
+    {t:'Currency Map',u:'currency-map/',y:'Dec 2026',c:['atlas','markets'],tech:['JavaScript','D3','Exchange-rate regimes'],d:`A world map of exchange-rate regimes and anchor currencies from 1946 to 2025, with a year slider and a card for each country showing its regime history and its exchange rate against six base currencies.`},
+    {t:'Thinkers',u:'thinkers/',y:'Dec 2026',c:'atlas',tech:['JavaScript','Network graph','Decision tree'],d:`A network of 54 philosophers and psychologists joined by who taught, influenced, and argued against whom, with a 20-question decision tree that narrows the field to the thinkers who share the reader's answers.`},
+    {t:'Wrestling Network',u:'wrestling-network/',y:'Dec 2026',c:'atlas',tech:['JavaScript','Network graph','Wikipedia title data'],d:`WWE and AEW from 2016 to 2026 as a network of 97 wrestlers that moves by quarter, showing alliances, feuds, betrayals, face and heel turns, and title reigns.`},
+    {t:'Taste Atlas',u:'taste-atlas/',y:'Dec 2026',c:'atlas',tech:['JavaScript','Principal components','Nearest neighbours'],d:`120 wines, coffees, cocktails, and perfumes placed on twelve shared descriptors, so that each item shows its nearest matches in the other three categories. The scores are drafts from general descriptions and have not been checked by tasting.`},
     {t:'CLT Calibration Pipeline',u:'https://github.com/paul821/clt-calibration-pipeline',s:'https://cpkim0821.substack.com/p/clt',y:'2025-26',c:['datasci','research'],tech:['Python','PyTorch','Epidemic modeling'],d:`Python epidemic-model calibration pipeline using PyTorch optimizers for public-health policy evaluation, built atop UT Austin's CLT framework.`},
     {t:'CLT Visualizer',u:'https://github.com/paul821/clt-visualizer',y:'Dec 2025',c:['datasci','research'],tech:['Python','Streamlit','Metapopulation models'],d:`Streamlit dashboard for visualizing metapopulation epidemic-model outputs and exploring scenario comparisons.`},
     {t:'Hospital Admissions Simulator',u:'https://paul-hospital-admissions.streamlit.app/',y:'Fall 2025',c:['datasci','research'],tech:['Python','Streamlit','PyTorch','Sensitivity analysis'],d:`An interactive Streamlit dashboard that visualizes aggregate hospital admissions and reactively updates as users move sliders - built atop UT Austin's CLT framework and powered by PyTorch modeling.`},
@@ -163,11 +183,16 @@
   var filtersEl=document.getElementById('filters'), indexEl=document.getElementById('index');
   function catsOf(w){return Array.isArray(w.c)?w.c:[w.c];}
   function count(k){return k==='all'?WORKS.length:WORKS.filter(function(w){return catsOf(w).indexOf(k)>=0;}).length;}
-  var current='research';
+  var group=GROUPS[0], current=group.cats[0];
+  var groupsEl=document.getElementById('groups');
+  function renderGroups(){
+    groupsEl.innerHTML=GROUPS.map(function(g){return '<button class="grp'+(g===group?' active':'')+'" data-g="'+g.k+'">'+g.label+'</button>';}).join('');
+    Array.prototype.forEach.call(groupsEl.children,function(b,i){b.addEventListener('click',function(){group=GROUPS[i];current=group.cats[0];indexEl.classList.remove('enter');renderGroups();renderFilters();renderIndex();});});
+  }
 
   function renderFilters(){
     var html='';
-    CATS.forEach(function(c){html+='<button class="filt'+(c.k===current?' active':'')+'" data-k="'+c.k+'">'+c.label+' <span class="c">'+count(c.k)+'</span></button>';});
+    CATS.filter(function(c){return group.cats.indexOf(c.k)>=0;}).forEach(function(c){html+='<button class="filt'+(c.k===current?' active':'')+'" data-k="'+c.k+'">'+c.label+' <span class="c">'+count(c.k)+'</span></button>';});
     filtersEl.innerHTML=html;
     Array.prototype.forEach.call(filtersEl.children,function(b){b.addEventListener('click',function(){setFilter(b.getAttribute('data-k'));});});
   }
@@ -195,7 +220,7 @@
     Array.prototype.forEach.call(filtersEl.children,function(b){b.classList.toggle('active',b.getAttribute('data-k')===k);});
     renderIndex();
   }
-  renderFilters();renderIndex();
+  renderGroups();renderFilters();renderIndex();
 </script>
 <script src="motion.js"></script>
 </body>

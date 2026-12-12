@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taste atlas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1>Taste atlas</h1>
+    <p class="sub">Wine, coffee, cocktails, and perfume on one set of twelve descriptors.</p>
+  </div>
+  <div class="controls">
+    <div class="seg" id="views" role="group" aria-label="Screen">
+      <button data-v="space">Space</button>
+      <button data-v="tree">Cocktail tree</button>
+    </div>
+    <label class="search"><span class="vh">Start from</span>
+      <input id="search" list="names" placeholder="Start from…" autocomplete="off">
+      <datalist id="names"></datalist>
+    </label>
+  </div>
+</header>
+
+<main class="layout">
+  <section class="stage">
+    <div id="view-space">
+      <div class="bar">
+        <div class="cats" id="cats" role="group" aria-label="Categories"></div>
+        <label>Across <select id="x-axis"></select></label>
+        <label>Up <select id="y-axis"></select></label>
+        <button class="plain" id="reset" hidden>Reset zoom</button>
+      </div>
+      <svg id="plot" viewBox="0 0 900 620" role="img" aria-label="Scatter of every item on the two chosen axes"></svg>
+      <p class="note" id="plot-note"></p>
+    </div>
+    <div id="view-tree" hidden>
+      <p class="note lead">Six families, each defined by a template. Click a drink to open its card.</p>
+      <svg id="tree" viewBox="0 0 900 760" role="img" aria-label="Cocktail families and the drinks in each"></svg>
+    </div>
+  </section>
+  <aside class="card" id="card" aria-live="polite"></aside>
+</main>
+
+<footer class="foot">
+  <p>Claude scored every item from general knowledge on 2026-12-07. No score, recipe, or note list has been checked against a source or a tasting. Edit <code>content/items.txt</code> and run <code>python3 scripts/build_data.py</code> to correct one. Nearness is the root-mean-square difference over the descriptors two items share. A perfume has no sweet, bitter, or acid score, so it is compared on the other nine.</p>
+</footer>
+
+<div id="tip" class="tip" hidden></div>
+<script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+<script src="app.js"></script>
+</body>
+</html>

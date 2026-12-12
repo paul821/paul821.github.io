@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Body atlas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1>Body atlas</h1>
+    <p class="sub">What each muscle does, how to train it, and what it means when it hurts.</p>
+  </div>
+  <div class="controls">
+    <div class="seg" id="views" role="group" aria-label="Screen">
+      <button data-v="body">Body</button>
+      <button data-v="index">Index</button>
+      <button data-v="sources">Sources</button>
+    </div>
+    <div class="search">
+      <label class="vh" for="search">Search</label>
+      <input id="search" placeholder="Search a muscle, a pain, an exercise…" autocomplete="off" spellcheck="false">
+      <ul id="results" class="results" hidden></ul>
+    </div>
+  </div>
+</header>
+
+<main id="view-body" class="layout">
+  <section class="stage">
+    <div id="canvas" class="canvas" aria-label="Three-dimensional figure of the muscles and skeleton. Drag to turn it, scroll to zoom, click a muscle to open its card."></div>
+    <div class="loading" id="loading"><span id="loading-text">Loading the figure</span><i><b id="loading-bar"></b></i></div>
+    <nav class="regions" id="regions" aria-label="Regions"></nav>
+    <div class="tools">
+      <button class="tool" id="t-peel" title="Hide every muscle you can see from here, to show the layer underneath">Peel a layer</button>
+      <button class="tool" id="t-restore" disabled>Put one back</button>
+      <button class="tool" id="t-muscles" aria-pressed="true">Muscles</button>
+      <button class="tool" id="t-home">Whole body</button>
+    </div>
+    <div class="legend" id="legend"></div>
+    <p class="credit">Model: <a href="https://www.z-anatomy.com" target="_blank" rel="noopener">Z-Anatomy</a> (CC BY-SA 4.0), built on BodyParts3D, © The Database Center for Life Science (CC BY 4.0). Simplified for the web.</p>
+    <div class="tip" id="tip" hidden></div>
+  </section>
+  <aside class="card" id="card" aria-live="polite"></aside>
+</main>
+
+<main id="view-index" class="page" hidden></main>
+<main id="view-sources" class="page" hidden></main>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

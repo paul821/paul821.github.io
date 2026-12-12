@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Currency map</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1>Currency map</h1>
+    <p class="sub">Exchange-rate regimes and anchor currencies, 1946 to 2025</p>
+  </div>
+  <div class="controls">
+    <div class="seg" role="group" aria-label="Layer">
+      <button type="button" data-layer="regime" class="on">Regime</button>
+      <button type="button" data-layer="anchor">Anchor</button>
+    </div>
+    <label class="search">
+      <span class="vh">Find a country</span>
+      <input id="search" list="country-list" placeholder="Find a country" autocomplete="off">
+      <datalist id="country-list"></datalist>
+    </label>
+    <button type="button" id="table-toggle" class="plain">Table</button>
+  </div>
+</header>
+
+<main class="layout">
+  <section class="stage">
+    <div class="mapwrap">
+      <svg id="map" role="img" aria-label="World map colored by exchange-rate regime"></svg>
+      <div id="tip" class="tip" hidden></div>
+    </div>
+    <div class="legend" id="legend"></div>
+    <div class="timebar">
+      <button type="button" id="play" class="plain" aria-label="Play">Play</button>
+      <input type="range" id="year" min="1946" max="2025" step="1" value="2025" aria-label="Year">
+      <output id="year-out" for="year">2025</output>
+    </div>
+    <p class="note" id="layer-note"></p>
+    <div id="table" class="tablewrap" hidden></div>
+  </section>
+
+  <aside class="card" id="card" aria-live="polite">
+    <div class="empty">
+      <p>Click a country to see its regime history, its anchor, and its exchange rate.</p>
+    </div>
+  </aside>
+</main>
+
+<footer class="foot">
+  <p>Regime classes and anchor currencies: Ilzetzki, Reinhart and Rogoff, monthly files for 1946 to 2025. The map shows each December.
+  Exchange rates: Bank for International Settlements, monthly, end of period. Borders: Natural Earth, current borders in every year.
+  The de jure regime that each country declares to the International Monetary Fund is not included yet.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3"></script>
+<script src="app.js"></script>
+</body>
+</html>

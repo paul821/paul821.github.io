@@ -1,0 +1,2718 @@
+[
+ {
+  "t": "plato",
+  "q": "knowledge",
+  "a": "reason",
+  "reason": "Knowledge is the recollection of Forms that the intellect grasps. The senses give only opinion.",
+  "source": "Meno 81-86; Republic VI-VII"
+ },
+ {
+  "t": "plato",
+  "q": "certainty",
+  "a": "yes",
+  "reason": "Knowledge is of what fully is, and it cannot be mistaken.",
+  "source": "Republic V, 477"
+ },
+ {
+  "t": "plato",
+  "q": "reality",
+  "a": "real",
+  "reason": "The Forms exist apart from any mind, and the trained intellect knows them.",
+  "source": "Republic VI, 509-511"
+ },
+ {
+  "t": "plato",
+  "q": "truth",
+  "a": "corr",
+  "reason": "A true statement says of things that are that they are.",
+  "source": "Sophist 263"
+ },
+ {
+  "t": "plato",
+  "q": "mind",
+  "a": "dual",
+  "reason": "The soul is unlike the body and survives its death.",
+  "source": "Phaedo"
+ },
+ {
+  "t": "plato",
+  "q": "self",
+  "a": "soul",
+  "reason": "A person is their soul, which existed before birth.",
+  "source": "Phaedo; Meno"
+ },
+ {
+  "t": "plato",
+  "q": "nature",
+  "a": "innate",
+  "reason": "Each soul is born with knowledge to recover and with a ruling part that fits it for one kind of work.",
+  "source": "Meno; Republic III, 415"
+ },
+ {
+  "t": "plato",
+  "q": "drive",
+  "a": "reason",
+  "reason": "In a just soul, reason rules spirit and appetite.",
+  "source": "Republic IV, 441-442"
+ },
+ {
+  "t": "plato",
+  "q": "ethics",
+  "a": "virtue",
+  "reason": "Justice is a condition of the soul, and right acts come from it.",
+  "source": "Republic IV"
+ },
+ {
+  "t": "plato",
+  "q": "moralreal",
+  "a": "obj",
+  "reason": "The Form of the Good holds whatever anyone believes.",
+  "source": "Republic VI, 508"
+ },
+ {
+  "t": "plato",
+  "q": "goodlife",
+  "a": "virtue",
+  "reason": "The just person is the happy one.",
+  "source": "Republic IX"
+ },
+ {
+  "t": "plato",
+  "q": "god",
+  "a": "theist",
+  "reason": "The gods exist and care for human affairs.",
+  "source": "Laws X"
+ },
+ {
+  "t": "plato",
+  "q": "state",
+  "a": "good",
+  "reason": "The city is founded for the happiness of the whole.",
+  "source": "Republic IV, 420"
+ },
+ {
+  "t": "plato",
+  "q": "individual",
+  "a": "community",
+  "reason": "The city is the soul written in large letters, and each person has a part in it.",
+  "source": "Republic II, 368; IV"
+ },
+ {
+  "t": "aristotle",
+  "q": "knowledge",
+  "a": "exp",
+  "reason": "Knowledge starts in perception, and the mind reaches universals by induction.",
+  "source": "Posterior Analytics II.19"
+ },
+ {
+  "t": "aristotle",
+  "q": "certainty",
+  "a": "yes",
+  "reason": "Demonstration from first principles gives knowledge of what cannot be otherwise.",
+  "source": "Posterior Analytics I.2"
+ },
+ {
+  "t": "aristotle",
+  "q": "reality",
+  "a": "real",
+  "reason": "Individual substances exist on their own, and science describes them.",
+  "source": "Categories 5; Metaphysics VII"
+ },
+ {
+  "t": "aristotle",
+  "q": "truth",
+  "a": "corr",
+  "reason": "To say of what is that it is, is true.",
+  "source": "Metaphysics IV.7"
+ },
+ {
+  "t": "aristotle",
+  "q": "nature",
+  "a": "formed",
+  "reason": "We acquire the virtues by practicing them, as we acquire a craft.",
+  "source": "Nicomachean Ethics II.1"
+ },
+ {
+  "t": "aristotle",
+  "q": "humangood",
+  "a": "blank",
+  "reason": "The virtues arise in us neither by nature nor against nature.",
+  "source": "Nicomachean Ethics II.1"
+ },
+ {
+  "t": "aristotle",
+  "q": "drive",
+  "a": "reason",
+  "reason": "In a virtuous person, desire listens to reason.",
+  "source": "Nicomachean Ethics I.13"
+ },
+ {
+  "t": "aristotle",
+  "q": "ethics",
+  "a": "virtue",
+  "reason": "The right act is the one the practically wise person would choose.",
+  "source": "Nicomachean Ethics II.6"
+ },
+ {
+  "t": "aristotle",
+  "q": "moralreal",
+  "a": "obj",
+  "reason": "The human good follows from the human function.",
+  "source": "Nicomachean Ethics I.7"
+ },
+ {
+  "t": "aristotle",
+  "q": "goodlife",
+  "a": "virtue",
+  "reason": "Happiness is activity of the soul in accordance with virtue.",
+  "source": "Nicomachean Ethics I.7"
+ },
+ {
+  "t": "aristotle",
+  "q": "god",
+  "a": "theist",
+  "reason": "An unmoved mover is the final cause of all motion.",
+  "source": "Metaphysics XII"
+ },
+ {
+  "t": "aristotle",
+  "q": "state",
+  "a": "good",
+  "reason": "The city exists for the sake of living well.",
+  "source": "Politics III.9"
+ },
+ {
+  "t": "aristotle",
+  "q": "property",
+  "a": "convention",
+  "reason": "Private ownership with common use works better than common ownership.",
+  "source": "Politics II.5"
+ },
+ {
+  "t": "aristotle",
+  "q": "individual",
+  "a": "community",
+  "reason": "The city is prior by nature to the individual.",
+  "source": "Politics I.2"
+ },
+ {
+  "t": "epicurus",
+  "q": "knowledge",
+  "a": "exp",
+  "reason": "Sensations are the standard by which every belief is tested.",
+  "source": "Letter to Herodotus"
+ },
+ {
+  "t": "epicurus",
+  "q": "reality",
+  "a": "real",
+  "reason": "Bodies and void exist, and the senses report them.",
+  "source": "Letter to Herodotus"
+ },
+ {
+  "t": "epicurus",
+  "q": "mind",
+  "a": "phys",
+  "reason": "The soul is fine atoms, and it disperses at death.",
+  "source": "Letter to Herodotus 63-67"
+ },
+ {
+  "t": "epicurus",
+  "q": "freewill",
+  "a": "lib",
+  "reason": "Some things happen by necessity and some by chance, and what we do is up to us.",
+  "source": "Letter to Menoeceus 133"
+ },
+ {
+  "t": "epicurus",
+  "q": "ethics",
+  "a": "conseq",
+  "reason": "Pleasure is the standard for every choice and avoidance.",
+  "source": "Letter to Menoeceus 129"
+ },
+ {
+  "t": "epicurus",
+  "q": "moralreal",
+  "a": "made",
+  "reason": "Justice is an agreement neither to harm nor to be harmed.",
+  "source": "Principal Doctrines 31-33"
+ },
+ {
+  "t": "epicurus",
+  "q": "goodlife",
+  "a": "pleasure",
+  "reason": "The goal is a body free of pain and a mind free of disturbance.",
+  "source": "Letter to Menoeceus 131"
+ },
+ {
+  "t": "epicurus",
+  "q": "god",
+  "a": "other",
+  "reason": "The gods exist, and they take no part in the world.",
+  "source": "Letter to Menoeceus 123"
+ },
+ {
+  "t": "epictetus",
+  "q": "reality",
+  "a": "real",
+  "reason": "The world is an ordered whole that exists whether or not we assent to it.",
+  "source": "Discourses I.12"
+ },
+ {
+  "t": "epictetus",
+  "q": "freewill",
+  "a": "comp",
+  "reason": "Events follow fate, and our assent to them is still our own.",
+  "source": "Enchiridion 1; Discourses I.1"
+ },
+ {
+  "t": "epictetus",
+  "q": "drive",
+  "a": "reason",
+  "reason": "People are disturbed by their judgments about things, and judgments answer to reason.",
+  "source": "Enchiridion 5"
+ },
+ {
+  "t": "epictetus",
+  "q": "ethics",
+  "a": "virtue",
+  "reason": "Only the state of one's own will is good or bad.",
+  "source": "Discourses II.1"
+ },
+ {
+  "t": "epictetus",
+  "q": "moralreal",
+  "a": "obj",
+  "reason": "The good is to live in agreement with nature.",
+  "source": "Discourses I.4"
+ },
+ {
+  "t": "epictetus",
+  "q": "goodlife",
+  "a": "virtue",
+  "reason": "Freedom and happiness come from wanting only what is in one's power.",
+  "source": "Enchiridion 1-2"
+ },
+ {
+  "t": "epictetus",
+  "q": "god",
+  "a": "theist",
+  "reason": "Providence orders the world, and each person carries a part of Zeus.",
+  "source": "Discourses I.14, I.16"
+ },
+ {
+  "t": "buddha",
+  "q": "knowledge",
+  "a": "exp",
+  "reason": "A teaching is to be accepted when one knows for oneself that it leads to welfare.",
+  "source": "Kalama Sutta (Anguttara Nikaya 3.65)"
+ },
+ {
+  "t": "buddha",
+  "q": "self",
+  "a": "none",
+  "reason": "Body, feeling, perception, formations, and consciousness are each \"not mine, not my self\".",
+  "source": "Samyutta Nikaya 22.59"
+ },
+ {
+  "t": "buddha",
+  "q": "nature",
+  "a": "formed",
+  "reason": "A person becomes noble by deeds, and birth settles nothing.",
+  "source": "Vasettha Sutta (Sutta Nipata 3.9)"
+ },
+ {
+  "t": "buddha",
+  "q": "drive",
+  "a": "passion",
+  "reason": "Craving is the origin of suffering.",
+  "source": "Samyutta Nikaya 56.11"
+ },
+ {
+  "t": "buddha",
+  "q": "goodlife",
+  "a": "release",
+  "reason": "The end of suffering is the fading and ceasing of craving.",
+  "source": "Samyutta Nikaya 56.11"
+ },
+ {
+  "t": "buddha",
+  "q": "god",
+  "a": "other",
+  "reason": "He set aside questions about the origin of the world as no help toward the end of suffering.",
+  "source": "Cula-Malunkyovada Sutta (Majjhima Nikaya 63)"
+ },
+ {
+  "t": "confucius",
+  "q": "nature",
+  "a": "formed",
+  "reason": "People are close to one another by nature and grow far apart through practice.",
+  "source": "Analects 17.2"
+ },
+ {
+  "t": "confucius",
+  "q": "ethics",
+  "a": "virtue",
+  "reason": "The exemplary person acts from humaneness and a sense of what is fitting.",
+  "source": "Analects 4.5, 4.16"
+ },
+ {
+  "t": "confucius",
+  "q": "goodlife",
+  "a": "virtue",
+  "reason": "Learning and self-cultivation are their own reward.",
+  "source": "Analects 1.1, 7.16"
+ },
+ {
+  "t": "confucius",
+  "q": "god",
+  "a": "other",
+  "reason": "Respect the spirits and keep them at a distance.",
+  "source": "Analects 6.22"
+ },
+ {
+  "t": "confucius",
+  "q": "state",
+  "a": "good",
+  "reason": "Lead people by virtue and ritual, and they will have a sense of shame and reform themselves.",
+  "source": "Analects 2.3"
+ },
+ {
+  "t": "confucius",
+  "q": "individual",
+  "a": "community",
+  "reason": "Filial and fraternal conduct is the root of humaneness.",
+  "source": "Analects 1.2"
+ },
+ {
+  "t": "mencius",
+  "q": "nature",
+  "a": "innate",
+  "reason": "Humaneness, rightness, propriety, and wisdom are not welded onto us from outside.",
+  "source": "Mencius 6A6"
+ },
+ {
+  "t": "mencius",
+  "q": "humangood",
+  "a": "good",
+  "reason": "Anyone who sees a child about to fall into a well feels alarm and compassion.",
+  "source": "Mencius 2A6"
+ },
+ {
+  "t": "mencius",
+  "q": "ethics",
+  "a": "virtue",
+  "reason": "Right action is the growth of the four sprouts of the heart.",
+  "source": "Mencius 2A6"
+ },
+ {
+  "t": "mencius",
+  "q": "goodlife",
+  "a": "virtue",
+  "reason": "The one who develops their heart fully comes to know their nature.",
+  "source": "Mencius 7A1"
+ },
+ {
+  "t": "mencius",
+  "q": "state",
+  "a": "good",
+  "reason": "The people come first, and a ruler must secure their livelihood before he teaches them.",
+  "source": "Mencius 1A7, 7B14"
+ },
+ {
+  "t": "mencius",
+  "q": "individual",
+  "a": "community",
+  "reason": "The five relationships define what a person owes and is owed.",
+  "source": "Mencius 3A4"
+ },
+ {
+  "t": "augustine",
+  "q": "knowledge",
+  "a": "reason",
+  "reason": "A teacher's words only prompt us. The mind sees truth by an inner light.",
+  "source": "The Teacher"
+ },
+ {
+  "t": "augustine",
+  "q": "certainty",
+  "a": "yes",
+  "reason": "\"If I am mistaken, I exist.\"",
+  "source": "City of God XI.26"
+ },
+ {
+  "t": "augustine",
+  "q": "mind",
+  "a": "dual",
+  "reason": "The soul is an immaterial substance that rules the body.",
+  "source": "On the Greatness of the Soul"
+ },
+ {
+  "t": "augustine",
+  "q": "self",
+  "a": "soul",
+  "reason": "The self is the soul that remembers, understands, and wills.",
+  "source": "On the Trinity X"
+ },
+ {
+  "t": "augustine",
+  "q": "freewill",
+  "a": "lib",
+  "reason": "Evil comes from the free choice of the will.",
+  "source": "On Free Choice of the Will"
+ },
+ {
+  "t": "augustine",
+  "q": "humangood",
+  "a": "bad",
+  "reason": "Since the Fall, people are born turned toward themselves.",
+  "source": "Confessions I-II; City of God XIV"
+ },
+ {
+  "t": "augustine",
+  "q": "drive",
+  "a": "passion",
+  "reason": "A person goes where their love carries them: \"my weight is my love\".",
+  "source": "Confessions XIII.9"
+ },
+ {
+  "t": "augustine",
+  "q": "moralreal",
+  "a": "obj",
+  "reason": "An eternal law stands above every human law.",
+  "source": "On Free Choice of the Will I"
+ },
+ {
+  "t": "augustine",
+  "q": "god",
+  "a": "theist",
+  "reason": "The book is addressed to God from its first line.",
+  "source": "Confessions"
+ },
+ {
+  "t": "augustine",
+  "q": "state",
+  "a": "order",
+  "reason": "Earthly rule exists to keep the peace among sinful people.",
+  "source": "City of God XIX"
+ },
+ {
+  "t": "augustine",
+  "q": "history",
+  "a": "progress",
+  "reason": "History runs once, from creation to judgment.",
+  "source": "City of God"
+ },
+ {
+  "t": "aquinas",
+  "q": "knowledge",
+  "a": "exp",
+  "reason": "The intellect knows nothing without turning to what the senses supply.",
+  "source": "Summa Theologiae I q.84 a.6-7"
+ },
+ {
+  "t": "aquinas",
+  "q": "certainty",
+  "a": "yes",
+  "reason": "The first principles of demonstration are known through themselves.",
+  "source": "Summa Theologiae I-II q.94 a.2"
+ },
+ {
+  "t": "aquinas",
+  "q": "reality",
+  "a": "real",
+  "reason": "The intellect knows the natures of material things.",
+  "source": "Summa Theologiae I q.85"
+ },
+ {
+  "t": "aquinas",
+  "q": "truth",
+  "a": "corr",
+  "reason": "Truth is the conformity of intellect and thing.",
+  "source": "Summa Theologiae I q.16 a.1"
+ },
+ {
+  "t": "aquinas",
+  "q": "self",
+  "a": "soul",
+  "reason": "The human soul subsists and cannot be destroyed.",
+  "source": "Summa Theologiae I q.75"
+ },
+ {
+  "t": "aquinas",
+  "q": "freewill",
+  "a": "lib",
+  "reason": "Humans have free decision, or counsel and command would be pointless.",
+  "source": "Summa Theologiae I q.83 a.1"
+ },
+ {
+  "t": "aquinas",
+  "q": "drive",
+  "a": "reason",
+  "reason": "The will is a rational appetite and follows what the intellect presents as good.",
+  "source": "Summa Theologiae I q.82"
+ },
+ {
+  "t": "aquinas",
+  "q": "ethics",
+  "a": "virtue",
+  "reason": "The moral part of the Summa is arranged by the virtues.",
+  "source": "Summa Theologiae II-II"
+ },
+ {
+  "t": "aquinas",
+  "q": "moralreal",
+  "a": "obj",
+  "reason": "Natural law is the rational creature's share in the eternal law.",
+  "source": "Summa Theologiae I-II q.91 a.2"
+ },
+ {
+  "t": "aquinas",
+  "q": "god",
+  "a": "theist",
+  "reason": "The existence of God can be shown in five ways.",
+  "source": "Summa Theologiae I q.2 a.3"
+ },
+ {
+  "t": "aquinas",
+  "q": "state",
+  "a": "good",
+  "reason": "Law is an ordinance of reason for the common good.",
+  "source": "Summa Theologiae I-II q.90 a.4"
+ },
+ {
+  "t": "aquinas",
+  "q": "property",
+  "a": "convention",
+  "reason": "Private possession is an addition to natural law that human reason devised.",
+  "source": "Summa Theologiae II-II q.66 a.2"
+ },
+ {
+  "t": "aquinas",
+  "q": "individual",
+  "a": "community",
+  "reason": "Man is by nature a social and political animal.",
+  "source": "On Kingship I.1"
+ },
+ {
+  "t": "hobbes",
+  "q": "knowledge",
+  "a": "exp",
+  "reason": "Every conception starts in the organs of sense.",
+  "source": "Leviathan ch. 1"
+ },
+ {
+  "t": "hobbes",
+  "q": "reality",
+  "a": "real",
+  "reason": "The universe is body, and what is not body is nothing.",
+  "source": "Leviathan ch. 46"
+ },
+ {
+  "t": "hobbes",
+  "q": "mind",
+  "a": "phys",
+  "reason": "Thought is motion in the body.",
+  "source": "Leviathan ch. 1-3"
+ },
+ {
+  "t": "hobbes",
+  "q": "freewill",
+  "a": "comp",
+  "reason": "Liberty is the absence of external obstacles, and it is consistent with necessity.",
+  "source": "Leviathan ch. 21"
+ },
+ {
+  "t": "hobbes",
+  "q": "humangood",
+  "a": "bad",
+  "reason": "Without a common power, people live in a war of every man against every man.",
+  "source": "Leviathan ch. 13"
+ },
+ {
+  "t": "hobbes",
+  "q": "drive",
+  "a": "passion",
+  "reason": "Thoughts are to the desires as scouts and spies.",
+  "source": "Leviathan ch. 8"
+ },
+ {
+  "t": "hobbes",
+  "q": "moralreal",
+  "a": "made",
+  "reason": "\"Good\" and \"evil\" name what each person desires and avoids.",
+  "source": "Leviathan ch. 6"
+ },
+ {
+  "t": "hobbes",
+  "q": "state",
+  "a": "order",
+  "reason": "The sovereign exists to keep the peace.",
+  "source": "Leviathan ch. 17"
+ },
+ {
+  "t": "hobbes",
+  "q": "property",
+  "a": "convention",
+  "reason": "There is no \"mine\" and \"thine\" until a sovereign makes law.",
+  "source": "Leviathan ch. 13, 24"
+ },
+ {
+  "t": "hobbes",
+  "q": "individual",
+  "a": "indiv",
+  "reason": "The commonwealth is made by the covenant of each person with every other.",
+  "source": "Leviathan ch. 17"
+ },
+ {
+  "t": "descartes",
+  "q": "knowledge",
+  "a": "reason",
+  "reason": "Even bodies are known by the intellect alone.",
+  "source": "Meditations II"
+ },
+ {
+  "t": "descartes",
+  "q": "certainty",
+  "a": "yes",
+  "reason": "\"I am, I exist\" is true whenever I think it.",
+  "source": "Meditations II"
+ },
+ {
+  "t": "descartes",
+  "q": "reality",
+  "a": "real",
+  "reason": "Material things exist, because God does not deceive.",
+  "source": "Meditations VI"
+ },
+ {
+  "t": "descartes",
+  "q": "truth",
+  "a": "corr",
+  "reason": "Truth is the conformity of thought with its object.",
+  "source": "Letter to Mersenne, 16 October 1639"
+ },
+ {
+  "t": "descartes",
+  "q": "mind",
+  "a": "dual",
+  "reason": "Mind and body are distinct substances.",
+  "source": "Meditations VI"
+ },
+ {
+  "t": "descartes",
+  "q": "self",
+  "a": "soul",
+  "reason": "I am a thing that thinks.",
+  "source": "Meditations II"
+ },
+ {
+  "t": "descartes",
+  "q": "unconscious",
+  "a": "no",
+  "reason": "Nothing can be in the mind of which the mind is not aware.",
+  "source": "Fourth Replies"
+ },
+ {
+  "t": "descartes",
+  "q": "freewill",
+  "a": "lib",
+  "reason": "We experience our freedom, and nothing is known more clearly.",
+  "source": "Principles of Philosophy I.39-41"
+ },
+ {
+  "t": "descartes",
+  "q": "nature",
+  "a": "innate",
+  "reason": "The ideas of God, mind, and extension are born with us.",
+  "source": "Meditations III"
+ },
+ {
+  "t": "descartes",
+  "q": "drive",
+  "a": "reason",
+  "reason": "No soul is so weak that it cannot gain mastery over its passions.",
+  "source": "The Passions of the Soul, art. 50"
+ },
+ {
+  "t": "descartes",
+  "q": "god",
+  "a": "theist",
+  "reason": "The idea of a perfect being can only come from one.",
+  "source": "Meditations III, V"
+ },
+ {
+  "t": "spinoza",
+  "q": "knowledge",
+  "a": "reason",
+  "reason": "Knowledge from the senses is confused. Reason and intuition are adequate.",
+  "source": "Ethics II p40 s2"
+ },
+ {
+  "t": "spinoza",
+  "q": "certainty",
+  "a": "yes",
+  "reason": "Whoever has a true idea knows that they have it.",
+  "source": "Ethics II p43"
+ },
+ {
+  "t": "spinoza",
+  "q": "reality",
+  "a": "real",
+  "reason": "The order of ideas is the same as the order of things.",
+  "source": "Ethics II p7"
+ },
+ {
+  "t": "spinoza",
+  "q": "mind",
+  "a": "neutral",
+  "reason": "Mind and body are one thing under two attributes.",
+  "source": "Ethics III p2 s"
+ },
+ {
+  "t": "spinoza",
+  "q": "freewill",
+  "a": "none",
+  "reason": "People believe that they are free because they do not know the causes of their wants.",
+  "source": "Ethics I Appendix; II p48"
+ },
+ {
+  "t": "spinoza",
+  "q": "drive",
+  "a": "passion",
+  "reason": "We judge a thing good because we desire it.",
+  "source": "Ethics III p9 s"
+ },
+ {
+  "t": "spinoza",
+  "q": "moralreal",
+  "a": "made",
+  "reason": "Good and evil are ways of thinking that we form by comparing things.",
+  "source": "Ethics IV Preface"
+ },
+ {
+  "t": "spinoza",
+  "q": "goodlife",
+  "a": "virtue",
+  "reason": "Blessedness is virtue itself, and virtue is understanding.",
+  "source": "Ethics V p42"
+ },
+ {
+  "t": "spinoza",
+  "q": "god",
+  "a": "other",
+  "reason": "God is nature, and has neither purposes nor a will like ours.",
+  "source": "Ethics I Appendix"
+ },
+ {
+  "t": "spinoza",
+  "q": "state",
+  "a": "liberty",
+  "reason": "The purpose of the state is freedom.",
+  "source": "Theological-Political Treatise ch. 20"
+ },
+ {
+  "t": "locke",
+  "q": "knowledge",
+  "a": "exp",
+  "reason": "The mind starts as white paper, and experience writes on it.",
+  "source": "Essay II.i.2"
+ },
+ {
+  "t": "locke",
+  "q": "reality",
+  "a": "real",
+  "reason": "The senses give assurance that things outside us exist.",
+  "source": "Essay IV.xi"
+ },
+ {
+  "t": "locke",
+  "q": "truth",
+  "a": "corr",
+  "reason": "Truth is the joining of signs as the things they stand for agree.",
+  "source": "Essay IV.v"
+ },
+ {
+  "t": "locke",
+  "q": "self",
+  "a": "cont",
+  "reason": "A person reaches as far back as their consciousness does.",
+  "source": "Essay II.xxvii"
+ },
+ {
+  "t": "locke",
+  "q": "unconscious",
+  "a": "no",
+  "reason": "The mind cannot think without perceiving that it thinks.",
+  "source": "Essay II.i.10-19"
+ },
+ {
+  "t": "locke",
+  "q": "freewill",
+  "a": "comp",
+  "reason": "Liberty is the power to act or not act as the mind directs.",
+  "source": "Essay II.xxi"
+ },
+ {
+  "t": "locke",
+  "q": "nature",
+  "a": "formed",
+  "reason": "Nine parts in ten of people are what they are by their education.",
+  "source": "Some Thoughts Concerning Education, sec. 1"
+ },
+ {
+  "t": "locke",
+  "q": "humangood",
+  "a": "blank",
+  "reason": "A child is white paper, or wax to be molded.",
+  "source": "Some Thoughts Concerning Education, sec. 217"
+ },
+ {
+  "t": "locke",
+  "q": "moralreal",
+  "a": "obj",
+  "reason": "The law of nature binds everyone, and reason teaches it.",
+  "source": "Second Treatise, sec. 6"
+ },
+ {
+  "t": "locke",
+  "q": "god",
+  "a": "theist",
+  "reason": "The existence of God can be demonstrated.",
+  "source": "Essay IV.x"
+ },
+ {
+  "t": "locke",
+  "q": "state",
+  "a": "liberty",
+  "reason": "People form governments to preserve their lives, liberties, and estates.",
+  "source": "Second Treatise, sec. 123"
+ },
+ {
+  "t": "locke",
+  "q": "property",
+  "a": "right",
+  "reason": "A person owns what they have mixed their labor with.",
+  "source": "Second Treatise, ch. 5"
+ },
+ {
+  "t": "locke",
+  "q": "individual",
+  "a": "indiv",
+  "reason": "People are by nature free, equal, and independent.",
+  "source": "Second Treatise, sec. 95"
+ },
+ {
+  "t": "leibniz",
+  "q": "knowledge",
+  "a": "reason",
+  "reason": "The senses never give necessary truths. The mind holds their source.",
+  "source": "New Essays, Preface"
+ },
+ {
+  "t": "leibniz",
+  "q": "certainty",
+  "a": "yes",
+  "reason": "Truths of reason are necessary, and their opposite is impossible.",
+  "source": "Monadology 31-33"
+ },
+ {
+  "t": "leibniz",
+  "q": "reality",
+  "a": "mental",
+  "reason": "The world consists of monads, which have perception and appetite.",
+  "source": "Monadology 1-19"
+ },
+ {
+  "t": "leibniz",
+  "q": "mind",
+  "a": "ideal",
+  "reason": "Bodies are well-founded appearances of monads.",
+  "source": "Monadology"
+ },
+ {
+  "t": "leibniz",
+  "q": "self",
+  "a": "soul",
+  "reason": "Each rational soul is a substance that keeps its identity.",
+  "source": "Discourse on Metaphysics 34"
+ },
+ {
+  "t": "leibniz",
+  "q": "unconscious",
+  "a": "yes",
+  "reason": "At every moment we have countless small perceptions that we do not notice.",
+  "source": "New Essays, Preface"
+ },
+ {
+  "t": "leibniz",
+  "q": "freewill",
+  "a": "comp",
+  "reason": "Reasons incline the will without necessitating it.",
+  "source": "Discourse on Metaphysics 13, 30"
+ },
+ {
+  "t": "leibniz",
+  "q": "nature",
+  "a": "innate",
+  "reason": "Ideas and truths are in us as veins are in marble.",
+  "source": "New Essays, Preface"
+ },
+ {
+  "t": "leibniz",
+  "q": "god",
+  "a": "theist",
+  "reason": "God chose the best of all possible worlds.",
+  "source": "Theodicy"
+ },
+ {
+  "t": "berkeley",
+  "q": "knowledge",
+  "a": "exp",
+  "reason": "The objects of knowledge are ideas of sense, of reflection, and of memory.",
+  "source": "Principles, sec. 1"
+ },
+ {
+  "t": "berkeley",
+  "q": "reality",
+  "a": "mental",
+  "reason": "For a sensible thing, to be is to be perceived.",
+  "source": "Principles, sec. 3"
+ },
+ {
+  "t": "berkeley",
+  "q": "mind",
+  "a": "ideal",
+  "reason": "Nothing exists except minds and their ideas.",
+  "source": "Principles, sec. 7"
+ },
+ {
+  "t": "berkeley",
+  "q": "self",
+  "a": "soul",
+  "reason": "A spirit is a simple, undivided, active being.",
+  "source": "Principles, sec. 27"
+ },
+ {
+  "t": "berkeley",
+  "q": "god",
+  "a": "theist",
+  "reason": "God produces the order of our ideas.",
+  "source": "Principles, sec. 146-149"
+ },
+ {
+  "t": "hume",
+  "q": "knowledge",
+  "a": "exp",
+  "reason": "Every idea is a copy of an earlier impression.",
+  "source": "Enquiry, sec. 2"
+ },
+ {
+  "t": "hume",
+  "q": "certainty",
+  "a": "no",
+  "reason": "Beliefs about matters of fact rest on custom.",
+  "source": "Enquiry, sec. 4-5"
+ },
+ {
+  "t": "hume",
+  "q": "reality",
+  "a": "appear",
+  "reason": "The mind has only perceptions before it and cannot reach past them to objects.",
+  "source": "Enquiry, sec. 12"
+ },
+ {
+  "t": "hume",
+  "q": "self",
+  "a": "none",
+  "reason": "A person is a bundle of perceptions in constant flux.",
+  "source": "Treatise I.iv.6"
+ },
+ {
+  "t": "hume",
+  "q": "freewill",
+  "a": "comp",
+  "reason": "Liberty is the power of acting according to the will, and it requires necessity.",
+  "source": "Enquiry, sec. 8"
+ },
+ {
+  "t": "hume",
+  "q": "drive",
+  "a": "passion",
+  "reason": "\"Reason is, and ought only to be the slave of the passions.\"",
+  "source": "Treatise II.iii.3"
+ },
+ {
+  "t": "hume",
+  "q": "ethics",
+  "a": "virtue",
+  "reason": "Moral approval attaches to traits of character that are useful or agreeable.",
+  "source": "Enquiry Concerning the Principles of Morals"
+ },
+ {
+  "t": "hume",
+  "q": "moralreal",
+  "a": "made",
+  "reason": "Moral distinctions come from a moral sense.",
+  "source": "Treatise III.i.1-2"
+ },
+ {
+  "t": "hume",
+  "q": "god",
+  "a": "other",
+  "reason": "The design argument proves almost nothing about the cause of the world.",
+  "source": "Dialogues Concerning Natural Religion"
+ },
+ {
+  "t": "hume",
+  "q": "property",
+  "a": "convention",
+  "reason": "Justice is an artificial virtue that grows out of convention.",
+  "source": "Treatise III.ii.2"
+ },
+ {
+  "t": "rousseau",
+  "q": "mind",
+  "a": "dual",
+  "reason": "The will moves the body and is not itself matter.",
+  "source": "Emile IV (Savoyard Vicar)"
+ },
+ {
+  "t": "rousseau",
+  "q": "freewill",
+  "a": "lib",
+  "reason": "What sets humans apart from animals is their free agency.",
+  "source": "Discourse on Inequality, Part I"
+ },
+ {
+  "t": "rousseau",
+  "q": "nature",
+  "a": "formed",
+  "reason": "Humans can be perfected, and society has remade them.",
+  "source": "Discourse on Inequality, Part I"
+ },
+ {
+  "t": "rousseau",
+  "q": "humangood",
+  "a": "good",
+  "reason": "\"Man is naturally good.\"",
+  "source": "Discourse on Inequality, note 9; Emile I"
+ },
+ {
+  "t": "rousseau",
+  "q": "drive",
+  "a": "passion",
+  "reason": "Self-love and pity come before reason.",
+  "source": "Discourse on Inequality, Preface"
+ },
+ {
+  "t": "rousseau",
+  "q": "god",
+  "a": "theist",
+  "reason": "A will moves the universe and an intelligence orders it.",
+  "source": "Emile IV (Savoyard Vicar)"
+ },
+ {
+  "t": "rousseau",
+  "q": "state",
+  "a": "good",
+  "reason": "The general will aims at the common good.",
+  "source": "The Social Contract II.1-3"
+ },
+ {
+  "t": "rousseau",
+  "q": "property",
+  "a": "unjust",
+  "reason": "The first person who enclosed a piece of land founded civil society and its miseries.",
+  "source": "Discourse on Inequality, Part II"
+ },
+ {
+  "t": "rousseau",
+  "q": "individual",
+  "a": "community",
+  "reason": "Each member gives himself entirely to the whole community.",
+  "source": "The Social Contract I.6"
+ },
+ {
+  "t": "rousseau",
+  "q": "history",
+  "a": "none",
+  "reason": "The arts and sciences have advanced, and morals have declined with them.",
+  "source": "Discourse on the Sciences and Arts"
+ },
+ {
+  "t": "kant",
+  "q": "knowledge",
+  "a": "both",
+  "reason": "\"Thoughts without content are empty, intuitions without concepts are blind.\"",
+  "source": "Critique of Pure Reason A51/B75"
+ },
+ {
+  "t": "kant",
+  "q": "certainty",
+  "a": "yes",
+  "reason": "Mathematics and pure natural science contain judgments that are necessary and universal.",
+  "source": "Critique of Pure Reason B14-18"
+ },
+ {
+  "t": "kant",
+  "q": "reality",
+  "a": "appear",
+  "reason": "We know things as they appear to us, and what they are in themselves stays unknown.",
+  "source": "Critique of Pure Reason A42/B59"
+ },
+ {
+  "t": "kant",
+  "q": "truth",
+  "a": "corr",
+  "reason": "Truth is the agreement of a cognition with its object.",
+  "source": "Critique of Pure Reason A58/B82"
+ },
+ {
+  "t": "kant",
+  "q": "unconscious",
+  "a": "yes",
+  "reason": "The field of representations that we have without being aware of them is immense.",
+  "source": "Anthropology, sec. 5"
+ },
+ {
+  "t": "kant",
+  "q": "freewill",
+  "a": "lib",
+  "reason": "A rational will is free because it can act on a law that it gives itself.",
+  "source": "Groundwork III"
+ },
+ {
+  "t": "kant",
+  "q": "humangood",
+  "a": "bad",
+  "reason": "A propensity to evil is rooted in human nature.",
+  "source": "Religion within the Boundaries of Mere Reason, Part I"
+ },
+ {
+  "t": "kant",
+  "q": "drive",
+  "a": "reason",
+  "reason": "Pure reason can by itself determine the will.",
+  "source": "Critique of Practical Reason"
+ },
+ {
+  "t": "kant",
+  "q": "ethics",
+  "a": "duty",
+  "reason": "An act has moral worth only when it is done from duty.",
+  "source": "Groundwork I"
+ },
+ {
+  "t": "kant",
+  "q": "moralreal",
+  "a": "obj",
+  "reason": "The moral law holds for every rational being.",
+  "source": "Groundwork II"
+ },
+ {
+  "t": "kant",
+  "q": "goodlife",
+  "a": "virtue",
+  "reason": "Virtue is the supreme good and the condition of deserving happiness.",
+  "source": "Critique of Practical Reason, Dialectic"
+ },
+ {
+  "t": "kant",
+  "q": "god",
+  "a": "theist",
+  "reason": "God is a postulate of practical reason.",
+  "source": "Critique of Practical Reason, Dialectic"
+ },
+ {
+  "t": "kant",
+  "q": "state",
+  "a": "liberty",
+  "reason": "Right is the condition under which each person's freedom can coexist with everyone else's.",
+  "source": "Metaphysics of Morals, Doctrine of Right, Introduction"
+ },
+ {
+  "t": "kant",
+  "q": "individual",
+  "a": "indiv",
+  "reason": "Every person is an end in themselves.",
+  "source": "Groundwork II"
+ },
+ {
+  "t": "kant",
+  "q": "history",
+  "a": "progress",
+  "reason": "Nature's plan is the full development of human capacities under a just constitution.",
+  "source": "Idea for a Universal History (1784)"
+ },
+ {
+  "t": "bentham",
+  "q": "knowledge",
+  "a": "exp",
+  "reason": "Words that cannot be traced to things we can sense stand for fictions.",
+  "source": "Essay on Logic (theory of fictions)"
+ },
+ {
+  "t": "bentham",
+  "q": "drive",
+  "a": "passion",
+  "reason": "\"Nature has placed mankind under the governance of two sovereign masters, pain and pleasure.\"",
+  "source": "Principles of Morals and Legislation, ch. 1"
+ },
+ {
+  "t": "bentham",
+  "q": "ethics",
+  "a": "conseq",
+  "reason": "An act is right when it adds to the happiness of those it affects.",
+  "source": "Principles of Morals and Legislation, ch. 1"
+ },
+ {
+  "t": "bentham",
+  "q": "goodlife",
+  "a": "pleasure",
+  "reason": "Happiness is pleasure and the absence of pain.",
+  "source": "Principles of Morals and Legislation, ch. 1"
+ },
+ {
+  "t": "bentham",
+  "q": "state",
+  "a": "good",
+  "reason": "The greatest happiness of the greatest number is the measure of right and wrong.",
+  "source": "A Fragment on Government, Preface"
+ },
+ {
+  "t": "bentham",
+  "q": "property",
+  "a": "convention",
+  "reason": "\"Property and law are born together, and die together.\"",
+  "source": "Principles of the Civil Code"
+ },
+ {
+  "t": "bentham",
+  "q": "individual",
+  "a": "indiv",
+  "reason": "The community is a fictitious body, and its interest is the sum of its members' interests.",
+  "source": "Principles of Morals and Legislation, ch. 1"
+ },
+ {
+  "t": "hegel",
+  "q": "reality",
+  "a": "mental",
+  "reason": "Reality is spirit, and what is rational is actual.",
+  "source": "Phenomenology of Spirit, Preface; Philosophy of Right, Preface"
+ },
+ {
+  "t": "hegel",
+  "q": "mind",
+  "a": "ideal",
+  "reason": "Nature is spirit outside itself.",
+  "source": "Encyclopaedia of the Philosophical Sciences"
+ },
+ {
+  "t": "hegel",
+  "q": "moralreal",
+  "a": "obj",
+  "reason": "Duties are found in the ethical life of family, civil society, and state.",
+  "source": "Philosophy of Right, sec. 142-157"
+ },
+ {
+  "t": "hegel",
+  "q": "state",
+  "a": "good",
+  "reason": "The state is the actuality of the ethical idea.",
+  "source": "Philosophy of Right, sec. 257"
+ },
+ {
+  "t": "hegel",
+  "q": "property",
+  "a": "right",
+  "reason": "Property is the first existence of freedom.",
+  "source": "Philosophy of Right, sec. 41-45"
+ },
+ {
+  "t": "hegel",
+  "q": "individual",
+  "a": "community",
+  "reason": "The individual has objectivity and truth only as a member of the state.",
+  "source": "Philosophy of Right, sec. 258"
+ },
+ {
+  "t": "hegel",
+  "q": "history",
+  "a": "progress",
+  "reason": "\"World history is the progress of the consciousness of freedom.\"",
+  "source": "Lectures on the Philosophy of History, Introduction"
+ },
+ {
+  "t": "schopenhauer",
+  "q": "reality",
+  "a": "appear",
+  "reason": "\"The world is my representation.\"",
+  "source": "The World as Will and Representation I, sec. 1"
+ },
+ {
+  "t": "schopenhauer",
+  "q": "unconscious",
+  "a": "yes",
+  "reason": "Consciousness is the surface of the mind, and the will works beneath it.",
+  "source": "The World as Will and Representation II, ch. 14-15"
+ },
+ {
+  "t": "schopenhauer",
+  "q": "freewill",
+  "a": "none",
+  "reason": "A person can do what they will, and cannot will what they will.",
+  "source": "On the Freedom of the Will"
+ },
+ {
+  "t": "schopenhauer",
+  "q": "nature",
+  "a": "innate",
+  "reason": "Character is inborn and does not change.",
+  "source": "On the Freedom of the Will, ch. 3"
+ },
+ {
+  "t": "schopenhauer",
+  "q": "humangood",
+  "a": "bad",
+  "reason": "Egoism is the chief motive in humans, and it has no limit.",
+  "source": "On the Basis of Morality, sec. 14"
+ },
+ {
+  "t": "schopenhauer",
+  "q": "drive",
+  "a": "passion",
+  "reason": "The intellect is the servant of the will.",
+  "source": "The World as Will and Representation II, ch. 19"
+ },
+ {
+  "t": "schopenhauer",
+  "q": "goodlife",
+  "a": "release",
+  "reason": "Salvation is the denial of the will to live.",
+  "source": "The World as Will and Representation I, sec. 68"
+ },
+ {
+  "t": "schopenhauer",
+  "q": "god",
+  "a": "atheist",
+  "reason": "The suffering of the world rules out a good creator.",
+  "source": "Parerga and Paralipomena II, ch. 12"
+ },
+ {
+  "t": "schopenhauer",
+  "q": "state",
+  "a": "order",
+  "reason": "The state is a device that protects each person from the egoism of the rest.",
+  "source": "The World as Will and Representation I, sec. 62"
+ },
+ {
+  "t": "schopenhauer",
+  "q": "history",
+  "a": "none",
+  "reason": "History shows the same thing in every age under different names.",
+  "source": "The World as Will and Representation II, ch. 38"
+ },
+ {
+  "t": "mill",
+  "q": "knowledge",
+  "a": "exp",
+  "reason": "Even the axioms of mathematics are generalizations from experience.",
+  "source": "A System of Logic II.v-vi"
+ },
+ {
+  "t": "mill",
+  "q": "certainty",
+  "a": "no",
+  "reason": "Our best beliefs rest only on a standing invitation to the world to prove them wrong.",
+  "source": "On Liberty, ch. 2"
+ },
+ {
+  "t": "mill",
+  "q": "reality",
+  "a": "appear",
+  "reason": "Matter is a permanent possibility of sensation.",
+  "source": "An Examination of Sir William Hamilton's Philosophy, ch. 11"
+ },
+ {
+  "t": "mill",
+  "q": "freewill",
+  "a": "comp",
+  "reason": "Our acts follow from our characters, and we can help to form our characters.",
+  "source": "A System of Logic VI.ii"
+ },
+ {
+  "t": "mill",
+  "q": "nature",
+  "a": "formed",
+  "reason": "What is called the nature of women is an artificial product of their training.",
+  "source": "The Subjection of Women, ch. 1"
+ },
+ {
+  "t": "mill",
+  "q": "ethics",
+  "a": "conseq",
+  "reason": "Acts are right as they tend to promote happiness.",
+  "source": "Utilitarianism, ch. 2"
+ },
+ {
+  "t": "mill",
+  "q": "goodlife",
+  "a": "pleasure",
+  "reason": "Happiness is pleasure, and the pleasures of the intellect rank highest.",
+  "source": "Utilitarianism, ch. 2"
+ },
+ {
+  "t": "mill",
+  "q": "god",
+  "a": "other",
+  "reason": "The evidence allows at most a designer of limited power.",
+  "source": "Three Essays on Religion, \"Theism\""
+ },
+ {
+  "t": "mill",
+  "q": "state",
+  "a": "liberty",
+  "reason": "Power may be used over a person against their will only to prevent harm to others.",
+  "source": "On Liberty, ch. 1"
+ },
+ {
+  "t": "mill",
+  "q": "property",
+  "a": "convention",
+  "reason": "The distribution of wealth is a matter of human institution.",
+  "source": "Principles of Political Economy II.i"
+ },
+ {
+  "t": "mill",
+  "q": "individual",
+  "a": "indiv",
+  "reason": "Individuality is one of the elements of well-being.",
+  "source": "On Liberty, ch. 3"
+ },
+ {
+  "t": "mill",
+  "q": "history",
+  "a": "progress",
+  "reason": "The general tendency of human affairs is toward improvement.",
+  "source": "A System of Logic VI.x"
+ },
+ {
+  "t": "kierkegaard",
+  "q": "certainty",
+  "a": "no",
+  "reason": "Faith is an objective uncertainty held fast with the most passionate inwardness.",
+  "source": "Concluding Unscientific Postscript"
+ },
+ {
+  "t": "kierkegaard",
+  "q": "freewill",
+  "a": "lib",
+  "reason": "Anxiety is the dizziness of freedom.",
+  "source": "The Concept of Anxiety"
+ },
+ {
+  "t": "kierkegaard",
+  "q": "nature",
+  "a": "chosen",
+  "reason": "A person becomes a self by choosing themselves.",
+  "source": "Either/Or II"
+ },
+ {
+  "t": "kierkegaard",
+  "q": "drive",
+  "a": "passion",
+  "reason": "What the age lacks is passion, and reflection will not supply it.",
+  "source": "Two Ages; Fear and Trembling"
+ },
+ {
+  "t": "kierkegaard",
+  "q": "goodlife",
+  "a": "meaning",
+  "reason": "The task is to find the idea for which one is willing to live and die.",
+  "source": "Journals, 1 August 1835"
+ },
+ {
+  "t": "kierkegaard",
+  "q": "god",
+  "a": "theist",
+  "reason": "The self rests in the power that established it.",
+  "source": "The Sickness unto Death"
+ },
+ {
+  "t": "kierkegaard",
+  "q": "individual",
+  "a": "indiv",
+  "reason": "\"The crowd is untruth.\"",
+  "source": "The Point of View for My Work as an Author"
+ },
+ {
+  "t": "kierkegaard",
+  "q": "history",
+  "a": "none",
+  "reason": "A system of existence cannot be given, because existence is unfinished.",
+  "source": "Concluding Unscientific Postscript"
+ },
+ {
+  "t": "marx",
+  "q": "reality",
+  "a": "real",
+  "reason": "The premises are real individuals and the material conditions of their lives.",
+  "source": "The German Ideology, Part I"
+ },
+ {
+  "t": "marx",
+  "q": "mind",
+  "a": "phys",
+  "reason": "Consciousness is a product of material life.",
+  "source": "The German Ideology, Part I"
+ },
+ {
+  "t": "marx",
+  "q": "nature",
+  "a": "formed",
+  "reason": "The human essence is the ensemble of social relations.",
+  "source": "Theses on Feuerbach VI"
+ },
+ {
+  "t": "marx",
+  "q": "moralreal",
+  "a": "made",
+  "reason": "Law, morality, and religion are so many bourgeois prejudices that hide bourgeois interests.",
+  "source": "The Communist Manifesto I"
+ },
+ {
+  "t": "marx",
+  "q": "god",
+  "a": "atheist",
+  "reason": "Religion is the opium of the people.",
+  "source": "A Contribution to the Critique of Hegel's Philosophy of Right, Introduction"
+ },
+ {
+  "t": "marx",
+  "q": "state",
+  "a": "good",
+  "reason": "From each according to ability, to each according to need.",
+  "source": "Critique of the Gotha Programme"
+ },
+ {
+  "t": "marx",
+  "q": "property",
+  "a": "unjust",
+  "reason": "The theory of the communists is the abolition of private property.",
+  "source": "The Communist Manifesto II"
+ },
+ {
+  "t": "marx",
+  "q": "individual",
+  "a": "community",
+  "reason": "Social being determines consciousness.",
+  "source": "A Contribution to the Critique of Political Economy, Preface"
+ },
+ {
+  "t": "marx",
+  "q": "history",
+  "a": "progress",
+  "reason": "Each mode of production gives way to the next, and the sequence ends in a classless society.",
+  "source": "A Contribution to the Critique of Political Economy, Preface"
+ },
+ {
+  "t": "nietzsche",
+  "q": "certainty",
+  "a": "no",
+  "reason": "The \"immediate certainties\" of philosophers are prejudices.",
+  "source": "Beyond Good and Evil, sec. 16"
+ },
+ {
+  "t": "nietzsche",
+  "q": "truth",
+  "a": "persp",
+  "reason": "There is only a perspectival seeing and a perspectival knowing.",
+  "source": "Genealogy of Morality III.12"
+ },
+ {
+  "t": "nietzsche",
+  "q": "self",
+  "a": "none",
+  "reason": "There is no doer behind the deed.",
+  "source": "Genealogy of Morality I.13"
+ },
+ {
+  "t": "nietzsche",
+  "q": "unconscious",
+  "a": "yes",
+  "reason": "By far the greatest part of thinking goes on without awareness.",
+  "source": "The Gay Science, sec. 333, 354"
+ },
+ {
+  "t": "nietzsche",
+  "q": "freewill",
+  "a": "none",
+  "reason": "Free will is an invention of theologians, made so that people could be found guilty.",
+  "source": "Twilight of the Idols, \"The Four Great Errors\""
+ },
+ {
+  "t": "nietzsche",
+  "q": "drive",
+  "a": "passion",
+  "reason": "Thinking is only the relation of the drives to one another.",
+  "source": "Beyond Good and Evil, sec. 36"
+ },
+ {
+  "t": "nietzsche",
+  "q": "moralreal",
+  "a": "made",
+  "reason": "There are no moral phenomena, only moral interpretations of phenomena.",
+  "source": "Beyond Good and Evil, sec. 108"
+ },
+ {
+  "t": "nietzsche",
+  "q": "goodlife",
+  "a": "meaning",
+  "reason": "One thing is needful, which is to give style to one's character.",
+  "source": "The Gay Science, sec. 290"
+ },
+ {
+  "t": "nietzsche",
+  "q": "god",
+  "a": "atheist",
+  "reason": "\"God is dead.\"",
+  "source": "The Gay Science, sec. 125"
+ },
+ {
+  "t": "nietzsche",
+  "q": "individual",
+  "a": "indiv",
+  "reason": "Morality is herd instinct in the individual.",
+  "source": "The Gay Science, sec. 116"
+ },
+ {
+  "t": "nietzsche",
+  "q": "history",
+  "a": "none",
+  "reason": "Mankind does not represent a development toward the better.",
+  "source": "The Antichrist, sec. 4"
+ },
+ {
+  "t": "peirce",
+  "q": "certainty",
+  "a": "no",
+  "reason": "We cannot start from complete doubt, and no belief is beyond correction.",
+  "source": "Some Consequences of Four Incapacities (1868)"
+ },
+ {
+  "t": "peirce",
+  "q": "reality",
+  "a": "real",
+  "reason": "The real is what it is whatever anyone thinks about it.",
+  "source": "How to Make Our Ideas Clear"
+ },
+ {
+  "t": "peirce",
+  "q": "truth",
+  "a": "prag",
+  "reason": "The truth is the opinion that all who investigate are fated to agree on.",
+  "source": "How to Make Our Ideas Clear"
+ },
+ {
+  "t": "peirce",
+  "q": "god",
+  "a": "theist",
+  "reason": "The idea of God commends itself to anyone who muses on the three universes.",
+  "source": "A Neglected Argument for the Reality of God (1908)"
+ },
+ {
+  "t": "peirce",
+  "q": "individual",
+  "a": "community",
+  "reason": "Logic is rooted in the social principle.",
+  "source": "The Doctrine of Chances (1878)"
+ },
+ {
+  "t": "james",
+  "q": "knowledge",
+  "a": "exp",
+  "reason": "Only things that can be experienced are fit matter for debate.",
+  "source": "Essays in Radical Empiricism"
+ },
+ {
+  "t": "james",
+  "q": "certainty",
+  "a": "no",
+  "reason": "Objective certainty is a fine ideal, and nowhere on this planet is it found.",
+  "source": "The Will to Believe, sec. VI"
+ },
+ {
+  "t": "james",
+  "q": "truth",
+  "a": "prag",
+  "reason": "\"The true is only the expedient in the way of our thinking.\"",
+  "source": "Pragmatism, Lecture VI"
+ },
+ {
+  "t": "james",
+  "q": "mind",
+  "a": "neutral",
+  "reason": "Thoughts and things are made of the same stuff, pure experience.",
+  "source": "Does \"Consciousness\" Exist? (1904)"
+ },
+ {
+  "t": "james",
+  "q": "self",
+  "a": "cont",
+  "reason": "The passing thought is the only thinker, and it inherits the thoughts before it.",
+  "source": "The Principles of Psychology, ch. 10"
+ },
+ {
+  "t": "james",
+  "q": "freewill",
+  "a": "lib",
+  "reason": "Indeterminism leaves the future open to what we do.",
+  "source": "The Dilemma of Determinism (1884)"
+ },
+ {
+  "t": "james",
+  "q": "drive",
+  "a": "passion",
+  "reason": "Our passional nature must decide between options that evidence cannot settle.",
+  "source": "The Will to Believe, sec. IV"
+ },
+ {
+  "t": "james",
+  "q": "method",
+  "a": "inner",
+  "reason": "\"Introspective observation is what we have to rely on first and foremost and always.\"",
+  "source": "The Principles of Psychology, ch. 7"
+ },
+ {
+  "t": "james",
+  "q": "ethics",
+  "a": "conseq",
+  "reason": "The best act satisfies as many demands as possible.",
+  "source": "The Moral Philosopher and the Moral Life (1891)"
+ },
+ {
+  "t": "james",
+  "q": "moralreal",
+  "a": "made",
+  "reason": "There is no obligation without a claim made by some living creature.",
+  "source": "The Moral Philosopher and the Moral Life"
+ },
+ {
+  "t": "james",
+  "q": "god",
+  "a": "theist",
+  "reason": "A finite God works alongside us in an unfinished world.",
+  "source": "A Pluralistic Universe, Lecture VIII"
+ },
+ {
+  "t": "wundt",
+  "q": "knowledge",
+  "a": "exp",
+  "reason": "Psychology became a science when it took up experiment.",
+  "source": "Principles of Physiological Psychology, Preface"
+ },
+ {
+  "t": "wundt",
+  "q": "unconscious",
+  "a": "no",
+  "reason": "Psychology studies the processes of consciousness, and unconscious mental states explain nothing.",
+  "source": "Outlines of Psychology, Introduction"
+ },
+ {
+  "t": "wundt",
+  "q": "drive",
+  "a": "passion",
+  "reason": "Volition and feeling are the basic mental processes, and ideas depend on them.",
+  "source": "Outlines of Psychology, sec. 14"
+ },
+ {
+  "t": "wundt",
+  "q": "method",
+  "a": "inner",
+  "reason": "The subject matter is immediate experience, observed under controlled conditions.",
+  "source": "Outlines of Psychology, sec. 1-3"
+ },
+ {
+  "t": "wundt",
+  "q": "individual",
+  "a": "community",
+  "reason": "Language, myth, and custom are products of a community and cannot be studied in a single mind.",
+  "source": "Volkerpsychologie (1900-1920)"
+ },
+ {
+  "t": "pavlov",
+  "q": "knowledge",
+  "a": "exp",
+  "reason": "The study of the brain has to keep to facts that can be measured from outside.",
+  "source": "Conditioned Reflexes, Lecture I"
+ },
+ {
+  "t": "pavlov",
+  "q": "mind",
+  "a": "phys",
+  "reason": "What is called mental activity is the higher nervous activity of the cortex.",
+  "source": "Conditioned Reflexes, Lecture I"
+ },
+ {
+  "t": "pavlov",
+  "q": "method",
+  "a": "behavior",
+  "reason": "The laboratory dropped all guesses about the animal's inner states.",
+  "source": "Conditioned Reflexes, Lecture I"
+ },
+ {
+  "t": "freud",
+  "q": "unconscious",
+  "a": "yes",
+  "reason": "Mental processes are in themselves unconscious.",
+  "source": "The Unconscious (1915)"
+ },
+ {
+  "t": "freud",
+  "q": "freewill",
+  "a": "none",
+  "reason": "Nothing in the mind is arbitrary or undetermined.",
+  "source": "The Psychopathology of Everyday Life, ch. 12"
+ },
+ {
+  "t": "freud",
+  "q": "humangood",
+  "a": "bad",
+  "reason": "Aggression is an original instinct: \"man is a wolf to man\".",
+  "source": "Civilization and Its Discontents, ch. 5"
+ },
+ {
+  "t": "freud",
+  "q": "drive",
+  "a": "passion",
+  "reason": "The ego is a rider who has to guide the horse where the horse wants to go.",
+  "source": "The Ego and the Id, ch. 2"
+ },
+ {
+  "t": "freud",
+  "q": "method",
+  "a": "inferred",
+  "reason": "The unconscious is inferred from the gaps in what consciousness reports.",
+  "source": "The Unconscious, sec. I"
+ },
+ {
+  "t": "freud",
+  "q": "moralreal",
+  "a": "made",
+  "reason": "Conscience is the authority of the parents taken inside.",
+  "source": "The Ego and the Id, ch. 3"
+ },
+ {
+  "t": "freud",
+  "q": "god",
+  "a": "atheist",
+  "reason": "Religious belief is the fulfilment of a child's wish for a protecting father.",
+  "source": "The Future of an Illusion"
+ },
+ {
+  "t": "jung",
+  "q": "unconscious",
+  "a": "yes",
+  "reason": "Beneath the personal unconscious lies a collective layer that is the same in everyone.",
+  "source": "The Archetypes and the Collective Unconscious"
+ },
+ {
+  "t": "jung",
+  "q": "nature",
+  "a": "innate",
+  "reason": "The archetypes are inherited.",
+  "source": "The Archetypes and the Collective Unconscious"
+ },
+ {
+  "t": "jung",
+  "q": "goodlife",
+  "a": "meaning",
+  "reason": "The aim of life is individuation, the becoming of one's whole self.",
+  "source": "Two Essays on Analytical Psychology"
+ },
+ {
+  "t": "jung",
+  "q": "god",
+  "a": "other",
+  "reason": "The image of God is a fact of the psyche, whatever lies behind it.",
+  "source": "Answer to Job"
+ },
+ {
+  "t": "watson",
+  "q": "knowledge",
+  "a": "exp",
+  "reason": "Psychology is a purely objective experimental branch of natural science.",
+  "source": "Psychology as the Behaviorist Views It"
+ },
+ {
+  "t": "watson",
+  "q": "mind",
+  "a": "phys",
+  "reason": "Consciousness is neither a definable nor a usable concept.",
+  "source": "Behaviorism, ch. 1"
+ },
+ {
+  "t": "watson",
+  "q": "nature",
+  "a": "formed",
+  "reason": "Give me a dozen healthy infants, and I will train any one of them for any profession.",
+  "source": "Behaviorism, ch. 5"
+ },
+ {
+  "t": "watson",
+  "q": "humangood",
+  "a": "blank",
+  "reason": "The infant arrives with a few reflexes and no character.",
+  "source": "Behaviorism, ch. 5-6"
+ },
+ {
+  "t": "watson",
+  "q": "method",
+  "a": "behavior",
+  "reason": "The goal is the prediction and control of behavior, and introspection plays no part.",
+  "source": "Psychology as the Behaviorist Views It"
+ },
+ {
+  "t": "skinner",
+  "q": "mind",
+  "a": "phys",
+  "reason": "What is felt or seen inside is the observer's own body.",
+  "source": "About Behaviorism, ch. 1"
+ },
+ {
+  "t": "skinner",
+  "q": "self",
+  "a": "none",
+  "reason": "A self is a repertoire of behavior that fits a given set of contingencies.",
+  "source": "About Behaviorism, ch. 9"
+ },
+ {
+  "t": "skinner",
+  "q": "freewill",
+  "a": "none",
+  "reason": "Behavior is the product of genes and a history of reinforcement.",
+  "source": "Beyond Freedom and Dignity, ch. 1"
+ },
+ {
+  "t": "skinner",
+  "q": "nature",
+  "a": "formed",
+  "reason": "The environment selects behavior as it selects species.",
+  "source": "Science and Human Behavior, ch. 5-6"
+ },
+ {
+  "t": "skinner",
+  "q": "humangood",
+  "a": "blank",
+  "reason": "A person acts well or badly as the contingencies arrange.",
+  "source": "Beyond Freedom and Dignity, ch. 4"
+ },
+ {
+  "t": "skinner",
+  "q": "method",
+  "a": "behavior",
+  "reason": "Private events are more behavior and cause nothing.",
+  "source": "Science and Human Behavior, ch. 17"
+ },
+ {
+  "t": "skinner",
+  "q": "moralreal",
+  "a": "made",
+  "reason": "Good things are positive reinforcers.",
+  "source": "Beyond Freedom and Dignity, ch. 6"
+ },
+ {
+  "t": "skinner",
+  "q": "state",
+  "a": "good",
+  "reason": "A culture should be designed for the well-being and survival of its members.",
+  "source": "Walden Two; Beyond Freedom and Dignity, ch. 7-8"
+ },
+ {
+  "t": "piaget",
+  "q": "knowledge",
+  "a": "both",
+  "reason": "The child builds knowledge by acting on things, so that it is neither copied from the world nor present at birth.",
+  "source": "Genetic Epistemology (1970), Lecture 1"
+ },
+ {
+  "t": "piaget",
+  "q": "unconscious",
+  "a": "yes",
+  "reason": "The structures that direct thinking are unknown to the thinker.",
+  "source": "The Affective Unconscious and the Cognitive Unconscious (1973)"
+ },
+ {
+  "t": "piaget",
+  "q": "method",
+  "a": "inferred",
+  "reason": "The clinical interview uses a child's answers and errors to infer the structure of their thought.",
+  "source": "The Child's Conception of the World, Introduction"
+ },
+ {
+  "t": "piaget",
+  "q": "individual",
+  "a": "indiv",
+  "reason": "The young child's speech is egocentric, and socialized thought comes later.",
+  "source": "The Language and Thought of the Child (1923)"
+ },
+ {
+  "t": "vygotsky",
+  "q": "nature",
+  "a": "formed",
+  "reason": "The higher mental functions originate as relations between people.",
+  "source": "Mind in Society, ch. 4"
+ },
+ {
+  "t": "vygotsky",
+  "q": "method",
+  "a": "inferred",
+  "reason": "Introspection and reflex study both fail, and mental processes have to be reconstructed from their development.",
+  "source": "Mind in Society, ch. 5"
+ },
+ {
+  "t": "vygotsky",
+  "q": "individual",
+  "a": "community",
+  "reason": "Every function appears twice, first between people and then inside the child.",
+  "source": "Mind in Society, ch. 4"
+ },
+ {
+  "t": "rogers",
+  "q": "humangood",
+  "a": "good",
+  "reason": "The core of personality is positive, and people can be trusted when they are free to be themselves.",
+  "source": "On Becoming a Person, ch. 5"
+ },
+ {
+  "t": "rogers",
+  "q": "drive",
+  "a": "passion",
+  "reason": "Doing what \"feels right\" turns out to be a trustworthy guide to conduct.",
+  "source": "On Becoming a Person, ch. 9"
+ },
+ {
+  "t": "rogers",
+  "q": "method",
+  "a": "inner",
+  "reason": "Behavior is best understood from the person's own internal frame of reference.",
+  "source": "Client-Centered Therapy, ch. 11"
+ },
+ {
+  "t": "rogers",
+  "q": "goodlife",
+  "a": "meaning",
+  "reason": "The good life is a process and a direction that the whole person selects.",
+  "source": "On Becoming a Person, ch. 9"
+ },
+ {
+  "t": "rogers",
+  "q": "individual",
+  "a": "indiv",
+  "reason": "The person has to become the source of their own evaluations.",
+  "source": "On Becoming a Person, ch. 6"
+ },
+ {
+  "t": "maslow",
+  "q": "nature",
+  "a": "innate",
+  "reason": "The basic needs are instinct-like, and each person has an inner nature.",
+  "source": "Motivation and Personality, ch. 6"
+ },
+ {
+  "t": "maslow",
+  "q": "humangood",
+  "a": "good",
+  "reason": "This inner nature is good or neutral, and it is better to bring it out than to suppress it.",
+  "source": "Toward a Psychology of Being, ch. 1"
+ },
+ {
+  "t": "maslow",
+  "q": "goodlife",
+  "a": "meaning",
+  "reason": "\"What a man can be, he must be.\"",
+  "source": "Motivation and Personality, ch. 2"
+ },
+ {
+  "t": "frankl",
+  "q": "unconscious",
+  "a": "yes",
+  "reason": "The unconscious has a spiritual side as well as an instinctual one.",
+  "source": "The Unconscious God (1948)"
+ },
+ {
+  "t": "frankl",
+  "q": "freewill",
+  "a": "lib",
+  "reason": "The last human freedom is to choose one's attitude in any set of circumstances.",
+  "source": "Man's Search for Meaning, Part I"
+ },
+ {
+  "t": "frankl",
+  "q": "nature",
+  "a": "chosen",
+  "reason": "\"Man is ultimately self-determining.\"",
+  "source": "Man's Search for Meaning, Part II"
+ },
+ {
+  "t": "frankl",
+  "q": "goodlife",
+  "a": "meaning",
+  "reason": "The primary motive in life is the will to meaning.",
+  "source": "Man's Search for Meaning, Part II"
+ },
+ {
+  "t": "frankl",
+  "q": "god",
+  "a": "theist",
+  "reason": "A relation to God is present in every person, often unconsciously.",
+  "source": "The Unconscious God"
+ },
+ {
+  "t": "chomsky",
+  "q": "knowledge",
+  "a": "reason",
+  "reason": "The form of grammar is fixed in the mind before experience.",
+  "source": "Aspects of the Theory of Syntax, ch. 1, sec. 8"
+ },
+ {
+  "t": "chomsky",
+  "q": "unconscious",
+  "a": "yes",
+  "reason": "A speaker's knowledge of grammar is tacit and closed to introspection.",
+  "source": "Aspects of the Theory of Syntax, ch. 1, sec. 1"
+ },
+ {
+  "t": "chomsky",
+  "q": "nature",
+  "a": "innate",
+  "reason": "The language faculty is part of the human biological endowment.",
+  "source": "Language and Mind"
+ },
+ {
+  "t": "chomsky",
+  "q": "method",
+  "a": "inferred",
+  "reason": "A grammar is a theory of mental structure that is tested against what speakers say and accept.",
+  "source": "Review of Verbal Behavior"
+ },
+ {
+  "t": "chomsky",
+  "q": "state",
+  "a": "liberty",
+  "reason": "Structures of authority have to justify themselves or be taken apart.",
+  "source": "Notes on Anarchism (1970)"
+ },
+ {
+  "t": "kahneman",
+  "q": "unconscious",
+  "a": "yes",
+  "reason": "System 1 runs automatically, and its workings are closed to introspection.",
+  "source": "Thinking, Fast and Slow, ch. 1"
+ },
+ {
+  "t": "kahneman",
+  "q": "drive",
+  "a": "passion",
+  "reason": "System 2 believes that it is in charge, and mostly endorses what System 1 suggests.",
+  "source": "Thinking, Fast and Slow, ch. 1-3"
+ },
+ {
+  "t": "kahneman",
+  "q": "method",
+  "a": "inferred",
+  "reason": "Patterns of error in judgment reveal the heuristics that produced them.",
+  "source": "Judgment under Uncertainty"
+ },
+ {
+  "t": "husserl",
+  "q": "certainty",
+  "a": "yes",
+  "reason": "Philosophy has to rest on evidence that excludes all doubt.",
+  "source": "Cartesian Meditations, sec. 5-6"
+ },
+ {
+  "t": "husserl",
+  "q": "method",
+  "a": "inner",
+  "reason": "A science of the mind starts from experience as it is given in the first person.",
+  "source": "Philosophy as Rigorous Science (1911)"
+ },
+ {
+  "t": "heidegger",
+  "q": "nature",
+  "a": "chosen",
+  "reason": "The \"essence\" of human existence lies in the way that it takes up its own possibilities.",
+  "source": "Being and Time, sec. 9"
+ },
+ {
+  "t": "heidegger",
+  "q": "goodlife",
+  "a": "meaning",
+  "reason": "To exist authentically is to choose one's own possibilities in the face of death.",
+  "source": "Being and Time, sec. 53, 60"
+ },
+ {
+  "t": "sartre",
+  "q": "self",
+  "a": "none",
+  "reason": "The ego is an object in the world, and nobody lives inside consciousness.",
+  "source": "The Transcendence of the Ego"
+ },
+ {
+  "t": "sartre",
+  "q": "unconscious",
+  "a": "no",
+  "reason": "Consciousness is transparent to itself, and what Freud called repression is bad faith.",
+  "source": "Being and Nothingness I.2"
+ },
+ {
+  "t": "sartre",
+  "q": "freewill",
+  "a": "lib",
+  "reason": "\"Man is condemned to be free.\"",
+  "source": "Existentialism Is a Humanism"
+ },
+ {
+  "t": "sartre",
+  "q": "nature",
+  "a": "chosen",
+  "reason": "\"Existence precedes essence.\"",
+  "source": "Existentialism Is a Humanism"
+ },
+ {
+  "t": "sartre",
+  "q": "humangood",
+  "a": "blank",
+  "reason": "There is no human nature, because there is no God to conceive it.",
+  "source": "Existentialism Is a Humanism"
+ },
+ {
+  "t": "sartre",
+  "q": "moralreal",
+  "a": "made",
+  "reason": "Nothing is written in a heaven of values, and each person invents their own law.",
+  "source": "Existentialism Is a Humanism"
+ },
+ {
+  "t": "sartre",
+  "q": "goodlife",
+  "a": "meaning",
+  "reason": "A person is nothing other than their project.",
+  "source": "Existentialism Is a Humanism"
+ },
+ {
+  "t": "sartre",
+  "q": "god",
+  "a": "atheist",
+  "reason": "God does not exist, and the consequences have to be drawn to the end.",
+  "source": "Existentialism Is a Humanism"
+ },
+ {
+  "t": "sartre",
+  "q": "individual",
+  "a": "indiv",
+  "reason": "Each person chooses alone and without excuse.",
+  "source": "Existentialism Is a Humanism"
+ },
+ {
+  "t": "beauvoir",
+  "q": "freewill",
+  "a": "lib",
+  "reason": "Freedom is the source of all meaning and all value.",
+  "source": "The Ethics of Ambiguity, ch. 1"
+ },
+ {
+  "t": "beauvoir",
+  "q": "nature",
+  "a": "formed",
+  "reason": "\"One is not born, but rather becomes, a woman.\"",
+  "source": "The Second Sex, volume II, ch. 1"
+ },
+ {
+  "t": "beauvoir",
+  "q": "humangood",
+  "a": "blank",
+  "reason": "Humans have a situation and a history where others have looked for a nature.",
+  "source": "The Second Sex, Introduction"
+ },
+ {
+  "t": "beauvoir",
+  "q": "moralreal",
+  "a": "made",
+  "reason": "Human existence makes values spring up in the world.",
+  "source": "The Ethics of Ambiguity, ch. 1"
+ },
+ {
+  "t": "beauvoir",
+  "q": "goodlife",
+  "a": "meaning",
+  "reason": "To will oneself free is to take on a project that stays open.",
+  "source": "The Ethics of Ambiguity, ch. 2"
+ },
+ {
+  "t": "beauvoir",
+  "q": "god",
+  "a": "atheist",
+  "reason": "Without God, humans alone answer for the world.",
+  "source": "The Ethics of Ambiguity, ch. 1"
+ },
+ {
+  "t": "camus",
+  "q": "certainty",
+  "a": "no",
+  "reason": "The world is not reasonable, and that is all that can be said.",
+  "source": "The Myth of Sisyphus, \"Absurd Walls\""
+ },
+ {
+  "t": "camus",
+  "q": "goodlife",
+  "a": "meaning",
+  "reason": "\"One must imagine Sisyphus happy.\"",
+  "source": "The Myth of Sisyphus"
+ },
+ {
+  "t": "camus",
+  "q": "god",
+  "a": "other",
+  "reason": "\"I do not believe in God and I am not an atheist.\"",
+  "source": "Notebooks 1951-1959"
+ },
+ {
+  "t": "camus",
+  "q": "history",
+  "a": "none",
+  "reason": "Rebellion has to refuse the promise of an end of history.",
+  "source": "The Rebel, Part III"
+ },
+ {
+  "t": "dewey",
+  "q": "knowledge",
+  "a": "exp",
+  "reason": "Knowing is a kind of doing, and it is tested by its results.",
+  "source": "The Quest for Certainty, ch. 4"
+ },
+ {
+  "t": "dewey",
+  "q": "certainty",
+  "a": "no",
+  "reason": "The search for certainty is an escape from the risks of practice.",
+  "source": "The Quest for Certainty, ch. 1"
+ },
+ {
+  "t": "dewey",
+  "q": "truth",
+  "a": "prag",
+  "reason": "The outcome of successful inquiry is warranted assertibility.",
+  "source": "Logic: The Theory of Inquiry"
+ },
+ {
+  "t": "dewey",
+  "q": "nature",
+  "a": "formed",
+  "reason": "Conduct is habit, and habits are formed in a social environment.",
+  "source": "Human Nature and Conduct, Part I"
+ },
+ {
+  "t": "dewey",
+  "q": "god",
+  "a": "other",
+  "reason": "The religious attitude can be kept without belief in the supernatural.",
+  "source": "A Common Faith"
+ },
+ {
+  "t": "dewey",
+  "q": "state",
+  "a": "good",
+  "reason": "Democracy is a way of living together that frees the capacities of every member.",
+  "source": "Democracy and Education, ch. 7"
+ },
+ {
+  "t": "dewey",
+  "q": "individual",
+  "a": "community",
+  "reason": "Individuals are formed through their associations.",
+  "source": "The Public and Its Problems, ch. 1"
+ },
+ {
+  "t": "russell",
+  "q": "certainty",
+  "a": "no",
+  "reason": "All human knowledge is uncertain, inexact, and partial.",
+  "source": "Human Knowledge: Its Scope and Limits, Part VI"
+ },
+ {
+  "t": "russell",
+  "q": "reality",
+  "a": "real",
+  "reason": "The simplest hypothesis is that physical objects exist and cause our sensations.",
+  "source": "The Problems of Philosophy, ch. 2"
+ },
+ {
+  "t": "russell",
+  "q": "truth",
+  "a": "corr",
+  "reason": "A belief is true when a corresponding fact exists.",
+  "source": "The Problems of Philosophy, ch. 12"
+ },
+ {
+  "t": "russell",
+  "q": "mind",
+  "a": "neutral",
+  "reason": "Mind and matter are both built from a stuff that is neither.",
+  "source": "The Analysis of Mind, Lecture I"
+ },
+ {
+  "t": "russell",
+  "q": "moralreal",
+  "a": "made",
+  "reason": "A judgment of value expresses a wish and states no fact.",
+  "source": "Religion and Science, ch. 9"
+ },
+ {
+  "t": "russell",
+  "q": "god",
+  "a": "other",
+  "reason": "He called himself an agnostic in philosophy and an atheist in practice.",
+  "source": "Am I an Atheist or an Agnostic? (1947)"
+ },
+ {
+  "t": "wittgenstein",
+  "q": "individual",
+  "a": "community",
+  "reason": "To follow a rule is a practice, and nobody can follow a rule privately.",
+  "source": "Philosophical Investigations, sec. 198-202"
+ },
+ {
+  "t": "popper",
+  "q": "certainty",
+  "a": "no",
+  "reason": "Every scientific statement remains tentative for ever.",
+  "source": "The Logic of Scientific Discovery, sec. 85"
+ },
+ {
+  "t": "popper",
+  "q": "reality",
+  "a": "real",
+  "reason": "Realism cannot be proved, and every argument favors it.",
+  "source": "Objective Knowledge, ch. 2"
+ },
+ {
+  "t": "popper",
+  "q": "truth",
+  "a": "corr",
+  "reason": "Tarski made it respectable again to say that truth is correspondence with the facts.",
+  "source": "Conjectures and Refutations, ch. 10"
+ },
+ {
+  "t": "popper",
+  "q": "mind",
+  "a": "dual",
+  "reason": "Mental states are real and act on the brain.",
+  "source": "The Self and Its Brain (1977)"
+ },
+ {
+  "t": "popper",
+  "q": "freewill",
+  "a": "lib",
+  "reason": "The physical world is open, and human freedom fits inside it.",
+  "source": "The Open Universe"
+ },
+ {
+  "t": "popper",
+  "q": "state",
+  "a": "liberty",
+  "reason": "The state exists to protect the freedom of its citizens.",
+  "source": "The Open Society and Its Enemies, ch. 6"
+ },
+ {
+  "t": "popper",
+  "q": "individual",
+  "a": "indiv",
+  "reason": "Social facts have to be explained by the actions of individuals.",
+  "source": "The Open Society and Its Enemies, ch. 14"
+ },
+ {
+  "t": "popper",
+  "q": "history",
+  "a": "none",
+  "reason": "History has no laws of development and no meaning apart from the one we give it.",
+  "source": "The Poverty of Historicism; The Open Society, ch. 25"
+ },
+ {
+  "t": "rawls",
+  "q": "ethics",
+  "a": "duty",
+  "reason": "The right is prior to the good.",
+  "source": "A Theory of Justice, sec. 6"
+ },
+ {
+  "t": "rawls",
+  "q": "moralreal",
+  "a": "made",
+  "reason": "Principles of justice are constructed by a procedure, and they are not found.",
+  "source": "Kantian Constructivism in Moral Theory (1980)"
+ },
+ {
+  "t": "rawls",
+  "q": "state",
+  "a": "liberty",
+  "reason": "Equal basic liberties take priority, and inequalities must then benefit the least advantaged.",
+  "source": "A Theory of Justice, sec. 11, 46"
+ },
+ {
+  "t": "rawls",
+  "q": "property",
+  "a": "convention",
+  "reason": "Nobody deserves their starting place, and institutions decide what holdings are just.",
+  "source": "A Theory of Justice, sec. 17, 48"
+ },
+ {
+  "t": "rawls",
+  "q": "individual",
+  "a": "indiv",
+  "reason": "Utilitarianism does not take seriously the distinction between persons.",
+  "source": "A Theory of Justice, sec. 5"
+ },
+ {
+  "t": "nozick",
+  "q": "freewill",
+  "a": "lib",
+  "reason": "A free choice gives weight to the reasons on which it acts.",
+  "source": "Philosophical Explanations, ch. 4"
+ },
+ {
+  "t": "nozick",
+  "q": "ethics",
+  "a": "duty",
+  "reason": "Rights are side constraints on what anyone may do.",
+  "source": "Anarchy, State, and Utopia, ch. 3"
+ },
+ {
+  "t": "nozick",
+  "q": "state",
+  "a": "liberty",
+  "reason": "Only a minimal state, limited to protection against force and fraud, is justified.",
+  "source": "Anarchy, State, and Utopia, Preface"
+ },
+ {
+  "t": "nozick",
+  "q": "property",
+  "a": "right",
+  "reason": "A holding is just when it came about by just acquisition and transfer.",
+  "source": "Anarchy, State, and Utopia, ch. 7"
+ },
+ {
+  "t": "nozick",
+  "q": "individual",
+  "a": "indiv",
+  "reason": "There are only individual people, with their own individual lives.",
+  "source": "Anarchy, State, and Utopia, ch. 3"
+ },
+ {
+  "t": "foucault",
+  "q": "truth",
+  "a": "persp",
+  "reason": "Each society has its regime of truth.",
+  "source": "Truth and Power (1977)"
+ },
+ {
+  "t": "foucault",
+  "q": "self",
+  "a": "none",
+  "reason": "Man is a recent invention, and one that may be nearing its end.",
+  "source": "The Order of Things, ch. 10"
+ },
+ {
+  "t": "foucault",
+  "q": "nature",
+  "a": "formed",
+  "reason": "Discipline makes individuals.",
+  "source": "Discipline and Punish, Part 3"
+ },
+ {
+  "t": "foucault",
+  "q": "moralreal",
+  "a": "made",
+  "reason": "Moral codes have a history of struggles, and genealogy records it.",
+  "source": "Nietzsche, Genealogy, History"
+ },
+ {
+  "t": "foucault",
+  "q": "history",
+  "a": "none",
+  "reason": "History moves from one domination to another.",
+  "source": "Nietzsche, Genealogy, History"
+ },
+ {
+  "t": "parfit",
+  "q": "self",
+  "a": "cont",
+  "reason": "A person is a chain of psychological connections, and identity is not what matters.",
+  "source": "Reasons and Persons, Part III"
+ },
+ {
+  "t": "parfit",
+  "q": "drive",
+  "a": "reason",
+  "reason": "Facts give us reasons to want things, whatever we happen to desire.",
+  "source": "On What Matters, Part I"
+ },
+ {
+  "t": "parfit",
+  "q": "moralreal",
+  "a": "obj",
+  "reason": "Some things matter in a sense that does not depend on anyone's attitudes.",
+  "source": "On What Matters, Part VI"
+ },
+ {
+  "t": "dennett",
+  "q": "reality",
+  "a": "real",
+  "reason": "Science describes a world that exists apart from us.",
+  "source": "Darwin's Dangerous Idea"
+ },
+ {
+  "t": "dennett",
+  "q": "mind",
+  "a": "phys",
+  "reason": "Consciousness is the activity of many parallel processes in the brain.",
+  "source": "Consciousness Explained, ch. 5"
+ },
+ {
+  "t": "dennett",
+  "q": "self",
+  "a": "none",
+  "reason": "The self is a center of narrative gravity.",
+  "source": "Consciousness Explained, ch. 13"
+ },
+ {
+  "t": "dennett",
+  "q": "unconscious",
+  "a": "yes",
+  "reason": "No central place exists in the brain where everything comes together for a viewer.",
+  "source": "Consciousness Explained, ch. 5"
+ },
+ {
+  "t": "dennett",
+  "q": "freewill",
+  "a": "comp",
+  "reason": "Determinism leaves us the kinds of free will that are worth wanting.",
+  "source": "Elbow Room"
+ },
+ {
+  "t": "dennett",
+  "q": "method",
+  "a": "inferred",
+  "reason": "A subject's reports are data to be explained, and the theorist decides what they show.",
+  "source": "Consciousness Explained, ch. 4"
+ },
+ {
+  "t": "dennett",
+  "q": "god",
+  "a": "atheist",
+  "reason": "Religion is a natural phenomenon and can be studied as one.",
+  "source": "Breaking the Spell"
+ }
+]

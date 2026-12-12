@@ -1,0 +1,566 @@
+[
+ {
+  "s": "plato",
+  "t": "aristotle",
+  "rel": "taught",
+  "basis": "Aristotle studied at Plato's Academy for about twenty years. He criticizes the Forms in Nicomachean Ethics I.6."
+ },
+ {
+  "s": "confucius",
+  "t": "mencius",
+  "rel": "influenced",
+  "basis": "Mencius 2A2: \"What I wish to do is learn to be like Confucius.\""
+ },
+ {
+  "s": "plato",
+  "t": "augustine",
+  "rel": "influenced",
+  "basis": "Confessions VII describes how the \"books of the Platonists\" turned Augustine toward an immaterial God."
+ },
+ {
+  "s": "aristotle",
+  "t": "aquinas",
+  "rel": "influenced",
+  "basis": "The Summa Theologiae cites Aristotle throughout as \"the Philosopher\"."
+ },
+ {
+  "s": "augustine",
+  "t": "aquinas",
+  "rel": "influenced",
+  "basis": "Augustine is the church father cited most often in the Summa Theologiae."
+ },
+ {
+  "s": "augustine",
+  "t": "descartes",
+  "rel": "influenced",
+  "basis": "Arnauld points out in the Fourth Objections that the cogito repeats Augustine's argument."
+ },
+ {
+  "s": "hobbes",
+  "t": "aristotle",
+  "rel": "argued",
+  "basis": "Leviathan ch. 17 denies that humans are political by nature, and ch. 46 attacks \"Aristotelity\"."
+ },
+ {
+  "s": "epicurus",
+  "t": "marx",
+  "rel": "influenced",
+  "basis": "Marx wrote his doctoral dissertation (1841) on Democritus and Epicurus."
+ },
+ {
+  "s": "descartes",
+  "t": "spinoza",
+  "rel": "influenced",
+  "basis": "Spinoza's first book was an exposition, Principles of Cartesian Philosophy (1663)."
+ },
+ {
+  "s": "hobbes",
+  "t": "spinoza",
+  "rel": "influenced",
+  "basis": "Theological-Political Treatise ch. 16 builds on Hobbes's state of nature. Letter 50 states where Spinoza differs."
+ },
+ {
+  "s": "locke",
+  "t": "descartes",
+  "rel": "argued",
+  "basis": "Book I of the Essay rejects innate ideas."
+ },
+ {
+  "s": "spinoza",
+  "t": "leibniz",
+  "rel": "influenced",
+  "basis": "Leibniz visited Spinoza in 1676 and read the Ethics in manuscript."
+ },
+ {
+  "s": "leibniz",
+  "t": "locke",
+  "rel": "argued",
+  "basis": "The New Essays answer Locke's Essay chapter by chapter."
+ },
+ {
+  "s": "rousseau",
+  "t": "hobbes",
+  "rel": "argued",
+  "basis": "Discourse on Inequality, Part I, says Hobbes read the vices of society back into natural man."
+ },
+ {
+  "s": "berkeley",
+  "t": "locke",
+  "rel": "argued",
+  "basis": "The Introduction to the Principles attacks Locke's abstract ideas, and the main text attacks his material substance."
+ },
+ {
+  "s": "locke",
+  "t": "hume",
+  "rel": "influenced",
+  "basis": "The Introduction to the Treatise names Locke first among those who put the science of man on a new footing."
+ },
+ {
+  "s": "berkeley",
+  "t": "hume",
+  "rel": "influenced",
+  "basis": "Treatise I.i.7 calls Berkeley's account of general ideas one of the greatest discoveries of recent years."
+ },
+ {
+  "s": "hume",
+  "t": "descartes",
+  "rel": "argued",
+  "basis": "Enquiry sec. 12 argues that Cartesian doubt, once entered, could never be left."
+ },
+ {
+  "s": "hume",
+  "t": "kant",
+  "rel": "influenced",
+  "basis": "Prolegomena, Preface: Hume \"first interrupted my dogmatic slumber\"."
+ },
+ {
+  "s": "leibniz",
+  "t": "kant",
+  "rel": "influenced",
+  "basis": "Kant was trained in the Leibniz-Wolff school and answers Leibniz in the Amphiboly chapter of the first Critique."
+ },
+ {
+  "s": "rousseau",
+  "t": "kant",
+  "rel": "influenced",
+  "basis": "Kant's notes of 1764-65: \"Rousseau set me right\", teaching him to honor ordinary people."
+ },
+ {
+  "s": "hume",
+  "t": "bentham",
+  "rel": "influenced",
+  "basis": "A Fragment on Government: on reading Treatise Book III, \"I felt as if scales had fallen from my eyes.\""
+ },
+ {
+  "s": "bentham",
+  "t": "mill",
+  "rel": "influenced",
+  "basis": "Mill's Autobiography ch. 3 describes reading Bentham at fifteen as the turning point of his thinking."
+ },
+ {
+  "s": "kant",
+  "t": "hegel",
+  "rel": "influenced",
+  "basis": "Hegel's system starts from Kant's critical philosophy and rejects its unknowable thing in itself."
+ },
+ {
+  "s": "spinoza",
+  "t": "hegel",
+  "rel": "influenced",
+  "basis": "Lectures on the History of Philosophy: to begin philosophy one must first be a Spinozist."
+ },
+ {
+  "s": "kant",
+  "t": "schopenhauer",
+  "rel": "influenced",
+  "basis": "The appendix to The World as Will and Representation is a critique of Kant by a writer who claims to be his heir."
+ },
+ {
+  "s": "buddha",
+  "t": "schopenhauer",
+  "rel": "influenced",
+  "basis": "The World as Will and Representation II ch. 17 gives Buddhism first place among religions."
+ },
+ {
+  "s": "schopenhauer",
+  "t": "hegel",
+  "rel": "argued",
+  "basis": "The preface to the second edition of The World as Will and Representation calls Hegel a charlatan."
+ },
+ {
+  "s": "hegel",
+  "t": "marx",
+  "rel": "influenced",
+  "basis": "Capital, afterword to the second edition: Marx calls himself the pupil of \"that mighty thinker\" and turns the dialectic right side up."
+ },
+ {
+  "s": "marx",
+  "t": "bentham",
+  "rel": "argued",
+  "basis": "Capital I ch. 24 calls Bentham \"a genius in the way of bourgeois stupidity\"."
+ },
+ {
+  "s": "kierkegaard",
+  "t": "hegel",
+  "rel": "argued",
+  "basis": "The Concluding Unscientific Postscript argues that an existing person cannot live inside a finished system."
+ },
+ {
+  "s": "hegel",
+  "t": "dewey",
+  "rel": "influenced",
+  "basis": "Dewey, \"From Absolutism to Experimentalism\" (1930): Hegel \"left a permanent deposit in my thinking\"."
+ },
+ {
+  "s": "schopenhauer",
+  "t": "nietzsche",
+  "rel": "influenced",
+  "basis": "Nietzsche's third Untimely Meditation is \"Schopenhauer as Educator\" (1874)."
+ },
+ {
+  "s": "spinoza",
+  "t": "nietzsche",
+  "rel": "influenced",
+  "basis": "Postcard to Overbeck, 30 July 1881: \"I have a precursor, and what a precursor!\""
+ },
+ {
+  "s": "nietzsche",
+  "t": "plato",
+  "rel": "argued",
+  "basis": "Beyond Good and Evil, Preface, calls Plato's pure spirit and the good in itself the worst of errors."
+ },
+ {
+  "s": "schopenhauer",
+  "t": "freud",
+  "rel": "influenced",
+  "basis": "Freud, \"On the History of the Psycho-Analytic Movement\" (1914), grants that Schopenhauer anticipated repression."
+ },
+ {
+  "s": "schopenhauer",
+  "t": "wittgenstein",
+  "rel": "influenced",
+  "basis": "Von Wright's biographical sketch reports that Wittgenstein's first philosophy was a Schopenhauerian idealism."
+ },
+ {
+  "s": "kant",
+  "t": "peirce",
+  "rel": "influenced",
+  "basis": "Peirce said that he read the Critique of Pure Reason for two hours a day for more than three years."
+ },
+ {
+  "s": "peirce",
+  "t": "james",
+  "rel": "influenced",
+  "basis": "James credits Peirce with the principle of pragmatism in \"Philosophical Conceptions and Practical Results\" (1898)."
+ },
+ {
+  "s": "mill",
+  "t": "james",
+  "rel": "influenced",
+  "basis": "Pragmatism (1907) is dedicated to the memory of John Stuart Mill."
+ },
+ {
+  "s": "peirce",
+  "t": "dewey",
+  "rel": "taught",
+  "basis": "Dewey attended Peirce's logic lectures at Johns Hopkins in the early 1880s."
+ },
+ {
+  "s": "james",
+  "t": "dewey",
+  "rel": "influenced",
+  "basis": "Dewey, \"From Absolutism to Experimentalism\": James's Principles of Psychology gave his thinking a new direction."
+ },
+ {
+  "s": "james",
+  "t": "wundt",
+  "rel": "argued",
+  "basis": "Principles of Psychology ch. 7 mocks the German laboratory method as one that taxes patience to the utmost."
+ },
+ {
+  "s": "james",
+  "t": "russell",
+  "rel": "influenced",
+  "basis": "The Analysis of Mind, Lecture I, adopts James's view that consciousness is not a thing. Russell had attacked James's theory of truth in 1908."
+ },
+ {
+  "s": "leibniz",
+  "t": "russell",
+  "rel": "influenced",
+  "basis": "Russell's first philosophical monograph was A Critical Exposition of the Philosophy of Leibniz (1900)."
+ },
+ {
+  "s": "russell",
+  "t": "wittgenstein",
+  "rel": "taught",
+  "basis": "Wittgenstein studied with Russell at Cambridge from 1911 to 1913."
+ },
+ {
+  "s": "hume",
+  "t": "popper",
+  "rel": "influenced",
+  "basis": "The Logic of Scientific Discovery sec. 1 starts from Hume's problem of induction."
+ },
+ {
+  "s": "popper",
+  "t": "plato",
+  "rel": "argued",
+  "basis": "The Open Society and Its Enemies, volume 1, is \"The Spell of Plato\"."
+ },
+ {
+  "s": "popper",
+  "t": "marx",
+  "rel": "argued",
+  "basis": "The Open Society and Its Enemies, volume 2, rejects Marx's claim to predict the course of history."
+ },
+ {
+  "s": "popper",
+  "t": "freud",
+  "rel": "argued",
+  "basis": "Conjectures and Refutations ch. 1 gives psychoanalysis as a theory that no observation could refute."
+ },
+ {
+  "s": "popper",
+  "t": "wittgenstein",
+  "rel": "argued",
+  "basis": "Unended Quest sec. 26 gives Popper's account of their confrontation at Cambridge in October 1946."
+ },
+ {
+  "s": "descartes",
+  "t": "husserl",
+  "rel": "influenced",
+  "basis": "Husserl named his 1929 Paris lectures the Cartesian Meditations."
+ },
+ {
+  "s": "husserl",
+  "t": "heidegger",
+  "rel": "taught",
+  "basis": "Heidegger was Husserl's assistant at Freiburg, and Being and Time is dedicated to him."
+ },
+ {
+  "s": "kierkegaard",
+  "t": "heidegger",
+  "rel": "influenced",
+  "basis": "Being and Time sec. 40 credits Kierkegaard with the deepest analysis of anxiety."
+ },
+ {
+  "s": "nietzsche",
+  "t": "heidegger",
+  "rel": "influenced",
+  "basis": "Heidegger lectured on Nietzsche from 1936 to 1940 and published the lectures in two volumes."
+ },
+ {
+  "s": "husserl",
+  "t": "sartre",
+  "rel": "influenced",
+  "basis": "Sartre spent 1933-34 in Berlin studying Husserl, and The Transcendence of the Ego came out of that year."
+ },
+ {
+  "s": "heidegger",
+  "t": "sartre",
+  "rel": "influenced",
+  "basis": "Being and Nothingness reworks Being and Time. Heidegger rejected the reading in the Letter on Humanism (1947)."
+ },
+ {
+  "s": "sartre",
+  "t": "beauvoir",
+  "rel": "influenced",
+  "basis": "The Second Sex uses the vocabulary of Being and Nothingness. The influence ran both ways across fifty years."
+ },
+ {
+  "s": "sartre",
+  "t": "freud",
+  "rel": "argued",
+  "basis": "Being and Nothingness I.2 argues that Freud's censor must know what it hides, which makes repression bad faith."
+ },
+ {
+  "s": "sartre",
+  "t": "camus",
+  "rel": "argued",
+  "basis": "The two broke in 1952 over the review of The Rebel in Les Temps modernes."
+ },
+ {
+  "s": "nietzsche",
+  "t": "camus",
+  "rel": "influenced",
+  "basis": "The Rebel gives a chapter to Nietzsche, and The Myth of Sisyphus starts from his diagnosis of nihilism."
+ },
+ {
+  "s": "camus",
+  "t": "kierkegaard",
+  "rel": "argued",
+  "basis": "The Myth of Sisyphus calls the leap of faith \"philosophical suicide\"."
+ },
+ {
+  "s": "marx",
+  "t": "sartre",
+  "rel": "influenced",
+  "basis": "Critique of Dialectical Reason (1960) calls Marxism the philosophy of the age that cannot be gone beyond."
+ },
+ {
+  "s": "nietzsche",
+  "t": "foucault",
+  "rel": "influenced",
+  "basis": "Foucault's last interview (1984): \"I am simply Nietzschean.\""
+ },
+ {
+  "s": "heidegger",
+  "t": "foucault",
+  "rel": "influenced",
+  "basis": "The same interview: \"Heidegger has always been for me the essential philosopher.\""
+ },
+ {
+  "s": "foucault",
+  "t": "sartre",
+  "rel": "argued",
+  "basis": "In a 1966 interview Foucault called the Critique of Dialectical Reason the effort of a nineteenth-century man to think the twentieth century."
+ },
+ {
+  "s": "chomsky",
+  "t": "foucault",
+  "rel": "argued",
+  "basis": "Their televised debate of 1971 turned on whether there is a human nature."
+ },
+ {
+  "s": "kant",
+  "t": "rawls",
+  "rel": "influenced",
+  "basis": "A Theory of Justice sec. 40 gives \"the Kantian interpretation of justice as fairness\"."
+ },
+ {
+  "s": "rawls",
+  "t": "bentham",
+  "rel": "argued",
+  "basis": "A Theory of Justice sec. 5 sets out classical utilitarianism in order to replace it."
+ },
+ {
+  "s": "locke",
+  "t": "nozick",
+  "rel": "influenced",
+  "basis": "Anarchy, State, and Utopia ch. 2 starts from Locke's state of nature."
+ },
+ {
+  "s": "nozick",
+  "t": "rawls",
+  "rel": "argued",
+  "basis": "Anarchy, State, and Utopia ch. 7 answers A Theory of Justice."
+ },
+ {
+  "s": "buddha",
+  "t": "parfit",
+  "rel": "influenced",
+  "basis": "Reasons and Persons, Appendix J, is \"Buddha's View\"."
+ },
+ {
+  "s": "kant",
+  "t": "parfit",
+  "rel": "influenced",
+  "basis": "On What Matters gives its longest part to rebuilding Kant's formulas."
+ },
+ {
+  "s": "dennett",
+  "t": "descartes",
+  "rel": "argued",
+  "basis": "Consciousness Explained ch. 5 rejects the \"Cartesian theater\"."
+ },
+ {
+  "s": "dennett",
+  "t": "skinner",
+  "rel": "argued",
+  "basis": "\"Skinner Skinned\", in Brainstorms (1978)."
+ },
+ {
+  "s": "pavlov",
+  "t": "watson",
+  "rel": "influenced",
+  "basis": "Watson's 1915 presidential address was \"The Place of the Conditioned Reflex in Psychology\"."
+ },
+ {
+  "s": "watson",
+  "t": "wundt",
+  "rel": "argued",
+  "basis": "\"Psychology as the Behaviorist Views It\" (1913) rejects the introspective method of Wundt's school."
+ },
+ {
+  "s": "pavlov",
+  "t": "skinner",
+  "rel": "influenced",
+  "basis": "Skinner, \"A Case History in Scientific Method\" (1956): Pavlov gave him the rule to control the conditions and see the order."
+ },
+ {
+  "s": "watson",
+  "t": "skinner",
+  "rel": "influenced",
+  "basis": "Skinner's autobiography reports that he bought Watson's Behaviorism before starting graduate school."
+ },
+ {
+  "s": "russell",
+  "t": "skinner",
+  "rel": "influenced",
+  "basis": "Skinner's autobiography credits Russell's Philosophy (1927), which took Watson seriously, with turning him to behaviorism."
+ },
+ {
+  "s": "skinner",
+  "t": "freud",
+  "rel": "argued",
+  "basis": "\"Critique of Psychoanalytic Concepts and Theories\" (1954) treats Freud's mental apparatus as an explanatory fiction."
+ },
+ {
+  "s": "chomsky",
+  "t": "skinner",
+  "rel": "argued",
+  "basis": "Chomsky's review of Verbal Behavior (Language, 1959)."
+ },
+ {
+  "s": "descartes",
+  "t": "chomsky",
+  "rel": "influenced",
+  "basis": "Chomsky's Cartesian Linguistics (1966) claims the rationalists as forerunners of generative grammar."
+ },
+ {
+  "s": "chomsky",
+  "t": "piaget",
+  "rel": "argued",
+  "basis": "Their 1975 debate at Royaumont was published as Language and Learning (1980)."
+ },
+ {
+  "s": "vygotsky",
+  "t": "piaget",
+  "rel": "argued",
+  "basis": "Thought and Language ch. 2 reinterprets Piaget's egocentric speech as speech on its way inward."
+ },
+ {
+  "s": "marx",
+  "t": "vygotsky",
+  "rel": "influenced",
+  "basis": "\"The Historical Meaning of the Crisis in Psychology\" (1927) says psychology needs its own Capital."
+ },
+ {
+  "s": "freud",
+  "t": "jung",
+  "rel": "influenced",
+  "basis": "The two worked together from 1907. Jung broke with Freud's theory of libido in Symbols of Transformation (1912)."
+ },
+ {
+  "s": "nietzsche",
+  "t": "jung",
+  "rel": "influenced",
+  "basis": "Jung held a seminar on Thus Spoke Zarathustra from 1934 to 1939."
+ },
+ {
+  "s": "frankl",
+  "t": "freud",
+  "rel": "argued",
+  "basis": "Man's Search for Meaning, Part II, sets the will to meaning against Freud's pleasure principle."
+ },
+ {
+  "s": "nietzsche",
+  "t": "frankl",
+  "rel": "influenced",
+  "basis": "Man's Search for Meaning quotes Nietzsche twice: \"He who has a why to live for can bear almost any how.\""
+ },
+ {
+  "s": "maslow",
+  "t": "freud",
+  "rel": "argued",
+  "basis": "Toward a Psychology of Being: Freud supplied the sick half of psychology, and the healthy half remains to be written."
+ },
+ {
+  "s": "kierkegaard",
+  "t": "rogers",
+  "rel": "influenced",
+  "basis": "On Becoming a Person ch. 8 takes its title, \"To Be That Self Which One Truly Is\", from Kierkegaard."
+ },
+ {
+  "s": "rogers",
+  "t": "skinner",
+  "rel": "argued",
+  "basis": "Their symposium \"Some Issues Concerning the Control of Human Behavior\" (Science, 1956)."
+ },
+ {
+  "s": "bentham",
+  "t": "kahneman",
+  "rel": "influenced",
+  "basis": "Kahneman, Wakker, and Sarin, \"Back to Bentham? Explorations of Experienced Utility\" (1997)."
+ }
+]

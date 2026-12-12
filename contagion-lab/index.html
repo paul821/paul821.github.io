@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contagion lab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1>Contagion lab</h1>
+    <p class="sub">A disease and a behaviour spread on the same network, by different rules, with a budget to stop them.</p>
+  </div>
+  <div class="examples">
+    <span>Examples</span>
+    <a href="#m=sir&net=ws&n=300&k=4&p=0&b=0.5&g=0.5&sm=nb&s=7">Disease on a ring</a>
+    <a href="#m=sir&net=ws&n=300&k=4&p=0.1&b=0.5&g=0.5&sm=nb&s=7">Disease, with shortcuts</a>
+    <a href="#m=thr&net=ws&n=300&k=4&p=0&f=0.5&sm=nb&s=7">Behaviour on a ring</a>
+    <a href="#m=thr&net=ws&n=300&k=4&p=0.1&f=0.5&sm=nb&s=7">Behaviour, with shortcuts</a>
+    <a href="#m=sir&net=ba&n=400&k=4&b=0.3&g=0.5&s=2&B=20">Disease on a network with hubs</a>
+  </div>
+</header>
+
+<main class="layout">
+  <form class="panel" id="controls" onsubmit="return false">
+    <h2>What spreads</h2>
+    <div class="seg" id="model" role="group" aria-label="What spreads">
+      <button type="button" data-v="sir">A disease</button>
+      <button type="button" data-v="thr">A behaviour</button>
+    </div>
+    <p class="rule" id="rule"></p>
+
+    <div id="p-sir">
+      <label class="row"><span><i>β</i> Infection probability</span><output id="o-b"></output>
+        <input type="range" id="b" min="0" max="1" step="0.01"></label>
+      <p class="hint">The chance that an infected node infects one susceptible neighbour in one step.</p>
+      <label class="row"><span><i>γ</i> Recovery probability</span><output id="o-g"></output>
+        <input type="range" id="g" min="0.05" max="1" step="0.01"></label>
+      <p class="hint">The chance that an infected node recovers at the end of a step. It stays infected for 1/γ steps on average.</p>
+    </div>
+    <div id="p-thr" hidden>
+      <label class="row"><span><i>φ</i> Threshold</span><output id="o-f"></output>
+        <input type="range" id="f" min="0.05" max="1" step="0.01"></label>
+      <p class="hint">A node adopts when at least this share of its neighbours have adopted.</p>
+    </div>
+
+    <h2>Network</h2>
+    <label class="row"><span>Shape</span>
+      <select id="net">
+        <option value="er">Random</option>
+        <option value="ws">Small world</option>
+        <option value="ba">Scale-free (hubs)</option>
+        <option value="grid">Grid</option>
+      </select></label>
+    <p class="hint" id="net-hint"></p>
+    <label class="row"><span><i>n</i> Nodes</span><output id="o-n"></output>
+      <input type="range" id="n" min="50" max="1000" step="50"></label>
+    <label class="row"><span><i>k</i> Links per node</span><output id="o-k"></output>
+      <input type="range" id="k" min="2" max="12" step="2"></label>
+    <label class="row" id="row-p"><span><i>p</i> Share of links rewired</span><output id="o-p"></output>
+      <input type="range" id="p" min="0" max="1" step="0.01"></label>
+    <p class="hint" id="net-stats"></p>
+
+    <h2>Start</h2>
+    <div class="seg" id="sm" role="group" aria-label="Starting set">
+      <button type="button" data-v="1">One node</button>
+      <button type="button" data-v="nb">A node and its neighbours</button>
+    </div>
+    <p class="hint" id="start-hint"></p>
+    <label class="row"><span>Seed</span>
+      <span class="inline"><input type="number" id="s" min="0" max="999999" step="1"><button type="button" class="plain" id="reseed">New</button></span></label>
+    <p class="hint">The seed fixes every random draw. The same seed and settings always give the same network and the same run.</p>
+
+    <h2>Actions</h2>
+    <label class="row"><span>Budget</span>
+      <input type="number" id="B" min="0" max="200" step="1"></label>
+    <p class="hint">An action removes a node from the spread: a vaccination, or a correction that a person will not pass on. <b id="left"></b></p>
+    <div class="seg" id="click" role="group" aria-label="What a click on a node does">
+      <button type="button" data-v="start">Click sets the start</button>
+      <button type="button" data-v="act">Click places an action</button>
+    </div>
+    <p class="hint">Fill the budget by a rule:</p>
+    <div class="btns">
+      <button type="button" class="plain" data-fill="random">Random nodes</button>
+      <button type="button" class="plain" data-fill="hubs">Most-connected nodes</button>
+      <button type="button" class="plain" data-fill="friends">Neighbours of random nodes</button>
+      <button type="button" class="plain" id="clear">Clear actions</button>
+    </div>
+  </form>
+
+  <section class="stage">
+    <div class="canvas-wrap" id="wrap">
+      <canvas id="canvas" aria-label="The network. Each dot is a node, and its colour shows its state."></canvas>
+      <div class="tip" id="tip" hidden></div>
+    </div>
+    <div class="legend" id="legend"></div>
+    <div class="bar">
+      <button type="button" class="primary" id="run">Run</button>
+      <button type="button" class="plain" id="step">Step</button>
+      <button type="button" class="plain" id="reset">Reset</button>
+      <label class="speed">Speed
+        <select id="speed"><option value="400">Slow</option><option value="120" selected>Medium</option><option value="30">Fast</option></select></label>
+      <button type="button" class="plain" id="compare">Compare with no actions</button>
+      <button type="button" class="plain" id="repeat">Repeat 200 times</button>
+    </div>
+  </section>
+
+  <aside class="panel results" aria-live="polite">
+    <h2>This run</h2>
+    <p class="big" id="status"></p>
+    <svg id="chart" role="img" aria-label="Number of nodes in each state at each step"></svg>
+    <p class="note" id="cmp"></p>
+
+    <h2>What the rule implies</h2>
+    <div id="theory"></div>
+
+    <h2>Final size over 200 runs</h2>
+    <svg id="hist" role="img" aria-label="Histogram of the final size of the spread over 200 runs"></svg>
+    <p class="note" id="hist-note">"Repeat 200 times" runs the same network with 200 different seeds and counts how far the spread reached each time.</p>
+  </aside>
+</main>
+
+<footer class="foot">
+  <p>The disease rule is the susceptible, infected, recovered model of Kermack and McKendrick (1927), run on a network
+  in discrete steps. The behaviour rule is the threshold model of Granovetter (1978) and Watts (2002). The networks
+  follow Erdős and Rényi (1959), Watts and Strogatz (1998), and Barabási and Albert (1999). The "neighbours of random
+  nodes" rule is the acquaintance strategy of Cohen, Havlin, and ben-Avraham (2003), and the ring examples follow
+  Centola and Macy (2007). The lab illustrates the rules and does not reproduce any real outbreak.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+<script src="sim.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,422 @@
+[
+ {
+  "id": "knowledge",
+  "text": "Where does knowledge come from?",
+  "note": "The answer decides what counts as evidence, and how far observation alone can take a science.",
+  "answers": [
+   {
+    "id": "exp",
+    "label": "Experience",
+    "desc": "The senses and observation supply everything we know."
+   },
+   {
+    "id": "reason",
+    "label": "Reason",
+    "desc": "The mind reaches the most important truths by thinking, without help from the senses."
+   },
+   {
+    "id": "both",
+    "label": "Both together",
+    "desc": "Experience supplies the material and the mind supplies its form."
+   }
+  ]
+ },
+ {
+  "id": "certainty",
+  "text": "Can anything be known with certainty?",
+  "note": "A yes makes knowledge a building on fixed foundations. A no makes it a set of working beliefs under repair.",
+  "answers": [
+   {
+    "id": "yes",
+    "label": "Yes",
+    "desc": "Some truths are beyond doubt, and the rest can be built on them."
+   },
+   {
+    "id": "no",
+    "label": "No",
+    "desc": "Every belief stays open to revision."
+   }
+  ]
+ },
+ {
+  "id": "reality",
+  "text": "What do we know of the world outside the mind?",
+  "note": "The answer sets the limit of what science and philosophy can claim to describe.",
+  "answers": [
+   {
+    "id": "real",
+    "label": "The world itself",
+    "desc": "Things exist apart from any mind, and we can know them."
+   },
+   {
+    "id": "appear",
+    "label": "Appearances only",
+    "desc": "We know how things appear to us and cannot compare that with things in themselves."
+   },
+   {
+    "id": "mental",
+    "label": "It is mental",
+    "desc": "What exists is minds and their contents."
+   }
+  ]
+ },
+ {
+  "id": "truth",
+  "text": "What makes a belief true?",
+  "note": "The answer decides whether a disagreement can be settled by looking, by testing, or by neither.",
+  "answers": [
+   {
+    "id": "corr",
+    "label": "It matches the facts",
+    "desc": "A belief is true when the world is the way the belief says."
+   },
+   {
+    "id": "prag",
+    "label": "It survives inquiry",
+    "desc": "A belief is true when it holds up in practice and under continued testing."
+   },
+   {
+    "id": "persp",
+    "label": "It depends on perspective",
+    "desc": "Every truth is held from a standpoint that interest and power have shaped."
+   }
+  ]
+ },
+ {
+  "id": "mind",
+  "text": "How does the mind relate to the body?",
+  "note": "The answer decides whether the brain sciences can explain the mind completely.",
+  "answers": [
+   {
+    "id": "dual",
+    "label": "They are two things",
+    "desc": "The mind is distinct from the body and could exist without it."
+   },
+   {
+    "id": "phys",
+    "label": "The mind is physical",
+    "desc": "Mental life is an activity of the body and brain."
+   },
+   {
+    "id": "ideal",
+    "label": "Mind comes first",
+    "desc": "Matter depends on mind."
+   },
+   {
+    "id": "neutral",
+    "label": "One thing, two descriptions",
+    "desc": "Mind and matter are two aspects of something that is neither."
+   }
+  ]
+ },
+ {
+  "id": "self",
+  "text": "What is the self?",
+  "note": "The answer bears on responsibility, on the fear of death, and on what it means to change.",
+  "answers": [
+   {
+    "id": "soul",
+    "label": "A lasting subject",
+    "desc": "A soul or subject stays the same through every change."
+   },
+   {
+    "id": "cont",
+    "label": "A chain of memory and character",
+    "desc": "A person is the continuity of a mental life."
+   },
+   {
+    "id": "none",
+    "label": "A construction",
+    "desc": "No single thing answers to the word \"I\"."
+   }
+  ]
+ },
+ {
+  "id": "unconscious",
+  "text": "Does most mental life happen outside awareness?",
+  "note": "A yes means that a person's report of their own reasons cannot be taken at face value.",
+  "answers": [
+   {
+    "id": "yes",
+    "label": "Yes",
+    "desc": "Awareness covers a small part of what the mind does."
+   },
+   {
+    "id": "no",
+    "label": "No",
+    "desc": "The mind is open to itself."
+   }
+  ]
+ },
+ {
+  "id": "freewill",
+  "text": "Are our choices free?",
+  "note": "The answer bears on praise, blame, and punishment.",
+  "answers": [
+   {
+    "id": "lib",
+    "label": "Free, and undetermined",
+    "desc": "A choice can start a chain of events that earlier causes did not fix."
+   },
+   {
+    "id": "comp",
+    "label": "Free, though determined",
+    "desc": "A choice is free when it comes from the person's own wants and reasons, even if causes fixed those."
+   },
+   {
+    "id": "none",
+    "label": "They are determined",
+    "desc": "Earlier causes fix every choice, and freedom is a feeling."
+   }
+  ]
+ },
+ {
+  "id": "nature",
+  "text": "Is a person's character inborn or formed?",
+  "note": "The answer decides how much education, therapy, and reform can change.",
+  "answers": [
+   {
+    "id": "innate",
+    "label": "Mostly inborn",
+    "desc": "The main lines of mind and character are present at birth."
+   },
+   {
+    "id": "formed",
+    "label": "Mostly formed",
+    "desc": "Upbringing, habit, and society make a person what they are."
+   },
+   {
+    "id": "chosen",
+    "label": "Chosen",
+    "desc": "A person makes themselves through their own decisions."
+   }
+  ]
+ },
+ {
+  "id": "humangood",
+  "text": "Are people good by nature?",
+  "note": "The answer decides whether institutions exist to restrain people or to free them.",
+  "answers": [
+   {
+    "id": "good",
+    "label": "Good",
+    "desc": "People are good, and bad conditions corrupt them."
+   },
+   {
+    "id": "bad",
+    "label": "Self-seeking",
+    "desc": "People are self-seeking or aggressive, and they need restraint."
+   },
+   {
+    "id": "blank",
+    "label": "Neither",
+    "desc": "People start with no moral direction."
+   }
+  ]
+ },
+ {
+  "id": "drive",
+  "text": "What leads in human action?",
+  "note": "The answer decides whether argument can change what people do.",
+  "answers": [
+   {
+    "id": "reason",
+    "label": "Reason",
+    "desc": "Reason can set a person's ends and govern desire."
+   },
+   {
+    "id": "passion",
+    "label": "Desire and feeling",
+    "desc": "Desire and feeling set the ends, and reason works out the means."
+   }
+  ]
+ },
+ {
+  "id": "method",
+  "text": "What should psychology study?",
+  "note": "The three answers are the three research programs of twentieth-century psychology.",
+  "answers": [
+   {
+    "id": "inner",
+    "label": "Conscious experience",
+    "desc": "The evidence is experience as the person who has it reports it."
+   },
+   {
+    "id": "behavior",
+    "label": "Behavior",
+    "desc": "The evidence is what an observer can record, and nothing is inferred behind it."
+   },
+   {
+    "id": "inferred",
+    "label": "Hidden processes",
+    "desc": "The evidence is behavior, and from it the psychologist infers processes that the person cannot report."
+   }
+  ]
+ },
+ {
+  "id": "ethics",
+  "text": "What makes an act right?",
+  "note": "The three answers are the three main families of moral theory.",
+  "answers": [
+   {
+    "id": "conseq",
+    "label": "Its consequences",
+    "desc": "The right act produces the best outcome."
+   },
+   {
+    "id": "duty",
+    "label": "Duty",
+    "desc": "The right act follows a rule or respects a right, whatever the outcome."
+   },
+   {
+    "id": "virtue",
+    "label": "Character",
+    "desc": "The right act is what a person of good character would do."
+   }
+  ]
+ },
+ {
+  "id": "moralreal",
+  "text": "Are moral truths discovered or made?",
+  "note": "The answer decides whether a whole society can be mistaken about right and wrong.",
+  "answers": [
+   {
+    "id": "obj",
+    "label": "Discovered",
+    "desc": "Moral truths hold whatever anyone thinks of them."
+   },
+   {
+    "id": "made",
+    "label": "Made",
+    "desc": "Morality comes from human feeling, agreement, or will."
+   }
+  ]
+ },
+ {
+  "id": "goodlife",
+  "text": "What is the good life?",
+  "note": "This is the oldest question on the list, and the four answers are four ways to spend a life.",
+  "answers": [
+   {
+    "id": "pleasure",
+    "label": "Pleasure",
+    "desc": "A life with the most enjoyment and the least pain."
+   },
+   {
+    "id": "virtue",
+    "label": "Excellence",
+    "desc": "A life of good character, exercised well."
+   },
+   {
+    "id": "meaning",
+    "label": "A chosen purpose",
+    "desc": "A life committed to a purpose that the person has taken as their own."
+   },
+   {
+    "id": "release",
+    "label": "Release",
+    "desc": "A life freed from craving."
+   }
+  ]
+ },
+ {
+  "id": "god",
+  "text": "Is there a God?",
+  "note": "The answer changes the grounds available for morality, meaning, and hope.",
+  "answers": [
+   {
+    "id": "theist",
+    "label": "Yes",
+    "desc": "A God exists who knows and cares about the world."
+   },
+   {
+    "id": "atheist",
+    "label": "No",
+    "desc": "There is no God."
+   },
+   {
+    "id": "other",
+    "label": "Unknown or impersonal",
+    "desc": "The question cannot be settled, or the divine is not a person."
+   }
+  ]
+ },
+ {
+  "id": "state",
+  "text": "What should a political order secure first?",
+  "note": "The answer decides which good wins when liberty, safety, and equality conflict.",
+  "answers": [
+   {
+    "id": "liberty",
+    "label": "Liberty",
+    "desc": "The freedom of each person to run their own life."
+   },
+   {
+    "id": "order",
+    "label": "Order",
+    "desc": "Peace and security."
+   },
+   {
+    "id": "good",
+    "label": "The common good",
+    "desc": "The shared flourishing or equality of all members."
+   }
+  ]
+ },
+ {
+  "id": "property",
+  "text": "What is private property?",
+  "note": "The answer decides whether redistribution takes what belongs to someone.",
+  "answers": [
+   {
+    "id": "right",
+    "label": "A natural right",
+    "desc": "People own what they make or acquire fairly, before any law says so."
+   },
+   {
+    "id": "convention",
+    "label": "A useful convention",
+    "desc": "Law creates property and may shape it for the general benefit."
+   },
+   {
+    "id": "unjust",
+    "label": "A source of injustice",
+    "desc": "Private ownership is the root of inequality and domination."
+   }
+  ]
+ },
+ {
+  "id": "individual",
+  "text": "Which comes first, the individual or the community?",
+  "note": "The answer decides where an explanation of a person starts.",
+  "answers": [
+   {
+    "id": "indiv",
+    "label": "The individual",
+    "desc": "Society is made of individuals and answers to them."
+   },
+   {
+    "id": "community",
+    "label": "The community",
+    "desc": "A person becomes who they are only inside a shared life."
+   }
+  ]
+ },
+ {
+  "id": "history",
+  "text": "Does history have a direction?",
+  "note": "The answer decides whether the present can be judged as a stage on the way to something.",
+  "answers": [
+   {
+    "id": "progress",
+    "label": "Yes",
+    "desc": "History moves toward a goal, such as freedom, knowledge, or salvation."
+   },
+   {
+    "id": "none",
+    "label": "No",
+    "desc": "History has no goal, and what looks like progress can be lost."
+   }
+  ]
+ }
+]

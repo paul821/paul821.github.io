@@ -1,0 +1,7199 @@
+{
+ "first": "2016-01",
+ "horizon": "2025-09",
+ "wrestlers": [
+  {
+   "id": "roman",
+   "name": "Roman Reigns",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2016-01",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2020-08",
+     "to": "heel",
+     "note": "SummerSlam 2020: returns, attacks The Fiend and Braun Strowman, and takes Paul Heyman as counsel"
+    },
+    {
+     "date": "2024-08",
+     "to": "face",
+     "note": "SummerSlam 2024: returns and attacks Solo Sikoa"
+    }
+   ]
+  },
+  {
+   "id": "seth",
+   "name": "Seth Rollins",
+   "alts": [
+    "Seth Freakin Rollins"
+   ],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2016-01",
+     "end": null,
+     "align": "heel"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2016-10",
+     "to": "face",
+     "note": "Turns after Triple H costs him the Universal title in August 2016"
+    },
+    {
+     "date": "2019-12",
+     "to": "heel",
+     "note": "Becomes the \"Monday Night Messiah\" with AOP"
+    },
+    {
+     "date": "2023-01",
+     "to": "face",
+     "note": "Crowds turn him during the feuds with Austin Theory and Logan Paul"
+    },
+    {
+     "date": "2025-04",
+     "to": "heel",
+     "note": "WrestleMania 41: Paul Heyman helps him beat Roman Reigns and CM Punk"
+    }
+   ]
+  },
+  {
+   "id": "moxley",
+   "name": "Jon Moxley",
+   "alts": [
+    "Dean Ambrose"
+   ],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2016-01",
+     "end": "2019-04",
+     "align": "face"
+    },
+    {
+     "promo": "AEW",
+     "start": "2019-05",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2018-10",
+     "to": "heel",
+     "note": "Raw, 22 October 2018: attacks Seth Rollins the night they win the tag titles"
+    },
+    {
+     "date": "2019-03",
+     "to": "face",
+     "note": "Reunites with the Shield before leaving"
+    },
+    {
+     "date": "2024-09",
+     "to": "heel",
+     "note": "All Out 2024: the attack on Bryan Danielson that starts the Death Riders"
+    }
+   ]
+  },
+  {
+   "id": "aj",
+   "name": "AJ Styles",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2016-01",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2016-05",
+     "to": "heel",
+     "note": "Raw, 30 May 2016: attacks John Cena with the Club"
+    },
+    {
+     "date": "2017-04",
+     "to": "face",
+     "note": "Moves to SmackDown after WrestleMania 33"
+    },
+    {
+     "date": "2019-07",
+     "to": "heel",
+     "note": "Reforms the Club as the O.C."
+    },
+    {
+     "date": "2022-01",
+     "to": "face",
+     "note": "Splits from Omos"
+    },
+    {
+     "date": "2024-01",
+     "to": "heel",
+     "note": "Returns and goes after LA Knight and Cody Rhodes"
+    }
+   ]
+  },
+  {
+   "id": "cena",
+   "name": "John Cena",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2016-01",
+     "end": "2025-12",
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2025-03",
+     "to": "heel",
+     "note": "Elimination Chamber 2025: attacks Cody Rhodes on the Rock's signal"
+    },
+    {
+     "date": "2025-08",
+     "to": "face",
+     "note": "SummerSlam 2025 build: apologizes and wrestles Cody clean"
+    }
+   ]
+  },
+  {
+   "id": "ko",
+   "name": "Kevin Owens",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2016-01",
+     "end": null,
+     "align": "heel"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2019-07",
+     "to": "face",
+     "note": "Stands up to Shane McMahon"
+    },
+    {
+     "date": "2021-10",
+     "to": "heel",
+     "note": "Attacks Big E"
+    },
+    {
+     "date": "2022-08",
+     "to": "face",
+     "note": "Returns to the \"Prizefighter\" and then to Sami Zayn's side"
+    },
+    {
+     "date": "2024-10",
+     "to": "heel",
+     "note": "Bad Blood 2024: attacks Cody Rhodes in the parking lot"
+    }
+   ]
+  },
+  {
+   "id": "sami",
+   "name": "Sami Zayn",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2016-01",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2017-10",
+     "to": "heel",
+     "note": "Hell in a Cell 2017: saves Kevin Owens from Shane McMahon"
+    },
+    {
+     "date": "2023-01",
+     "to": "face",
+     "note": "Royal Rumble 2023: hits Roman Reigns with the chair"
+    }
+   ]
+  },
+  {
+   "id": "jericho",
+   "name": "Chris Jericho",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2016-01",
+     "end": "2017-07",
+     "align": "face"
+    },
+    {
+     "promo": "AEW",
+     "start": "2019-05",
+     "end": null,
+     "align": "heel"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2016-03",
+     "to": "heel",
+     "note": "Attacks AJ Styles after they lose a tag title match"
+    },
+    {
+     "date": "2017-02",
+     "to": "face",
+     "note": "The Festival of Friendship"
+    },
+    {
+     "date": "2021-03",
+     "to": "face",
+     "note": "The Inner Circle turns when MJF and the Pinnacle attack it"
+    },
+    {
+     "date": "2022-03",
+     "to": "heel",
+     "note": "Attacks Eddie Kingston and forms the Jericho Appreciation Society"
+    },
+    {
+     "date": "2023-08",
+     "to": "face",
+     "note": "Refuses the Don Callis Family"
+    },
+    {
+     "date": "2024-05",
+     "to": "heel",
+     "note": "\"The Learning Tree\""
+    }
+   ]
+  },
+  {
+   "id": "brock",
+   "name": "Brock Lesnar",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2016-01",
+     "end": "2023-08",
+     "align": "heel"
+    },
+    {
+     "promo": "WWE",
+     "start": "2025-08",
+     "end": null,
+     "align": "heel"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2021-08",
+     "to": "face",
+     "note": "SummerSlam 2021: returns to confront Roman Reigns"
+    }
+   ]
+  },
+  {
+   "id": "wyatt",
+   "name": "Bray Wyatt",
+   "alts": [
+    "The Fiend"
+   ],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2016-01",
+     "end": "2021-07",
+     "align": "heel"
+    },
+    {
+     "promo": "WWE",
+     "start": "2022-10",
+     "end": "2023-02",
+     "align": "face"
+    }
+   ],
+   "turns": []
+  },
+  {
+   "id": "orton",
+   "name": "Randy Orton",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2016-07",
+     "end": "2022-05",
+     "align": "face"
+    },
+    {
+     "promo": "WWE",
+     "start": "2023-11",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2016-10",
+     "to": "heel",
+     "note": "Joins the Wyatt Family"
+    },
+    {
+     "date": "2017-02",
+     "to": "face",
+     "note": "Burns down the Wyatt compound"
+    },
+    {
+     "date": "2018-07",
+     "to": "heel",
+     "note": "Returns and attacks Jeff Hardy"
+    },
+    {
+     "date": "2021-05",
+     "to": "face",
+     "note": "RK-Bro"
+    }
+   ]
+  },
+  {
+   "id": "miz",
+   "name": "The Miz",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2016-01",
+     "end": null,
+     "align": "heel"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2019-03",
+     "to": "face",
+     "note": "Shane McMahon turns on him at Fastlane"
+    },
+    {
+     "date": "2020-04",
+     "to": "heel",
+     "note": "Back with John Morrison"
+    }
+   ]
+  },
+  {
+   "id": "shane",
+   "name": "Shane McMahon",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2016-02",
+     "end": "2019-10",
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2019-03",
+     "to": "heel",
+     "note": "Fastlane 2019: attacks the Miz in front of the Miz's father"
+    }
+   ]
+  },
+  {
+   "id": "hhh",
+   "name": "Triple H",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2016-01",
+     "end": "2019-06",
+     "align": "heel"
+    }
+   ],
+   "turns": []
+  },
+  {
+   "id": "heyman",
+   "name": "Paul Heyman",
+   "alts": [
+    "manager"
+   ],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2016-01",
+     "end": null,
+     "align": "heel"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2024-06",
+     "to": "face",
+     "note": "Solo Sikoa's Bloodline puts him through a table"
+    },
+    {
+     "date": "2025-04",
+     "to": "heel",
+     "note": "WrestleMania 41: betrays CM Punk and Roman Reigns for Seth Rollins"
+    }
+   ]
+  },
+  {
+   "id": "strowman",
+   "name": "Braun Strowman",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2016-01",
+     "end": "2021-06",
+     "align": "heel"
+    },
+    {
+     "promo": "WWE",
+     "start": "2022-09",
+     "end": "2025-05",
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2018-01",
+     "to": "face",
+     "note": "Crowds turn him during the feud with Kane and Brock Lesnar"
+    }
+   ]
+  },
+  {
+   "id": "balor",
+   "name": "Finn Balor",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2016-07",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2022-06",
+     "to": "heel",
+     "note": "Joins the Judgment Day as it throws Edge out"
+    }
+   ]
+  },
+  {
+   "id": "joe",
+   "name": "Samoa Joe",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2017-01",
+     "end": "2021-04",
+     "align": "heel"
+    },
+    {
+     "promo": "AEW",
+     "start": "2022-04",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2022-11",
+     "to": "heel",
+     "note": "Full Gear 2022: turns on Wardlow"
+    },
+    {
+     "date": "2024-06",
+     "to": "face",
+     "note": "Stands against the Learning Tree"
+    }
+   ]
+  },
+  {
+   "id": "nakamura",
+   "name": "Shinsuke Nakamura",
+   "alts": [
+    "King Nakamura"
+   ],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2017-04",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2018-04",
+     "to": "heel",
+     "note": "WrestleMania 34: low blow on AJ Styles after losing"
+    }
+   ]
+  },
+  {
+   "id": "danielson",
+   "name": "Bryan Danielson",
+   "alts": [
+    "Daniel Bryan"
+   ],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2018-03",
+     "end": "2021-04",
+     "align": "face"
+    },
+    {
+     "promo": "AEW",
+     "start": "2021-09",
+     "end": "2024-10",
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2018-11",
+     "to": "heel",
+     "note": "Low blow on AJ Styles to win the WWE title"
+    },
+    {
+     "date": "2020-01",
+     "to": "face",
+     "note": "The feud with the Fiend"
+    },
+    {
+     "date": "2021-11",
+     "to": "heel",
+     "note": "The build to the Hangman Page title matches"
+    },
+    {
+     "date": "2022-06",
+     "to": "face",
+     "note": "The Blackpool Combat Club becomes a crowd favorite"
+    }
+   ]
+  },
+  {
+   "id": "cody",
+   "name": "Cody Rhodes",
+   "alts": [
+    "Cody",
+    "Stardust"
+   ],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2016-01",
+     "end": "2016-05",
+     "align": "face"
+    },
+    {
+     "promo": "AEW",
+     "start": "2019-05",
+     "end": "2022-02",
+     "align": "face"
+    },
+    {
+     "promo": "WWE",
+     "start": "2022-04",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": []
+  },
+  {
+   "id": "jey",
+   "name": "Jey Uso",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2016-01",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2016-09",
+     "to": "heel",
+     "note": "The Usos turn after losing to American Alpha"
+    },
+    {
+     "date": "2017-10",
+     "to": "face",
+     "note": "Crowds turn the Usos during the feud with the New Day"
+    },
+    {
+     "date": "2020-10",
+     "to": "heel",
+     "note": "Hell in a Cell 2020: says \"I quit\" and becomes Roman Reigns's right hand"
+    },
+    {
+     "date": "2023-06",
+     "to": "face",
+     "note": "SmackDown, 16 June 2023: superkicks Roman Reigns"
+    }
+   ]
+  },
+  {
+   "id": "jimmy",
+   "name": "Jimmy Uso",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2016-01",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2016-09",
+     "to": "heel",
+     "note": "The Usos turn after losing to American Alpha"
+    },
+    {
+     "date": "2017-10",
+     "to": "face",
+     "note": "Crowds turn the Usos during the feud with the New Day"
+    },
+    {
+     "date": "2021-05",
+     "to": "heel",
+     "note": "Returns from injury and joins the Bloodline"
+    },
+    {
+     "date": "2023-05",
+     "to": "face",
+     "note": "Night of Champions 2023: superkicks Roman Reigns"
+    },
+    {
+     "date": "2023-08",
+     "to": "heel",
+     "note": "SummerSlam 2023: costs Jey the match with Roman"
+    },
+    {
+     "date": "2024-10",
+     "to": "face",
+     "note": "Returns to stand with Roman Reigns"
+    }
+   ]
+  },
+  {
+   "id": "solo",
+   "name": "Solo Sikoa",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2022-09",
+     "end": null,
+     "align": "heel"
+    }
+   ],
+   "turns": []
+  },
+  {
+   "id": "fatu",
+   "name": "Jacob Fatu",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2024-06",
+     "end": null,
+     "align": "heel"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2025-06",
+     "to": "face",
+     "note": "Night of Champions 2025: turns on Solo Sikoa"
+    }
+   ]
+  },
+  {
+   "id": "tama",
+   "name": "Tama Tonga",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2024-04",
+     "end": null,
+     "align": "heel"
+    }
+   ],
+   "turns": []
+  },
+  {
+   "id": "rock",
+   "name": "The Rock",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2024-01",
+     "end": "2025-03",
+     "align": "heel"
+    }
+   ],
+   "turns": []
+  },
+  {
+   "id": "punk",
+   "name": "CM Punk",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "AEW",
+     "start": "2021-08",
+     "end": "2023-09",
+     "align": "face"
+    },
+    {
+     "promo": "WWE",
+     "start": "2023-11",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": []
+  },
+  {
+   "id": "drew",
+   "name": "Drew McIntyre",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2018-04",
+     "end": null,
+     "align": "heel"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2020-01",
+     "to": "face",
+     "note": "Royal Rumble 2020: eliminates Brock Lesnar and wins"
+    },
+    {
+     "date": "2023-11",
+     "to": "heel",
+     "note": "Survivor Series 2023: joins the Judgment Day's side in WarGames"
+    }
+   ]
+  },
+  {
+   "id": "sheamus",
+   "name": "Sheamus",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2016-01",
+     "end": null,
+     "align": "heel"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2022-09",
+     "to": "face",
+     "note": "Clash at the Castle 2022: the match with Gunther"
+    }
+   ]
+  },
+  {
+   "id": "claudio",
+   "name": "Claudio Castagnoli",
+   "alts": [
+    "Cesaro"
+   ],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2016-01",
+     "end": "2022-02",
+     "align": "face"
+    },
+    {
+     "promo": "AEW",
+     "start": "2022-06",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2016-12",
+     "to": "heel",
+     "note": "The Bar"
+    },
+    {
+     "date": "2020-10",
+     "to": "face",
+     "note": "Singles run on SmackDown"
+    },
+    {
+     "date": "2024-09",
+     "to": "heel",
+     "note": "The Death Riders"
+    }
+   ]
+  },
+  {
+   "id": "bige",
+   "name": "Big E",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2016-01",
+     "end": "2022-03",
+     "align": "face"
+    }
+   ],
+   "turns": []
+  },
+  {
+   "id": "kofi",
+   "name": "Kofi Kingston",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2016-01",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2024-12",
+     "to": "heel",
+     "note": "Raw, 2 December 2024: he and Xavier Woods disown Big E"
+    }
+   ]
+  },
+  {
+   "id": "woods",
+   "name": "Xavier Woods",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2016-01",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2024-12",
+     "to": "heel",
+     "note": "Raw, 2 December 2024: he and Kofi Kingston disown Big E"
+    }
+   ]
+  },
+  {
+   "id": "miro",
+   "name": "Miro",
+   "alts": [
+    "Rusev"
+   ],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2016-01",
+     "end": "2020-04",
+     "align": "heel"
+    },
+    {
+     "promo": "AEW",
+     "start": "2020-09",
+     "end": "2025-02",
+     "align": "heel"
+    },
+    {
+     "promo": "WWE",
+     "start": "2025-04",
+     "end": null,
+     "align": "heel"
+    }
+   ],
+   "turns": []
+  },
+  {
+   "id": "mercedes",
+   "name": "Mercedes Mone",
+   "alts": [
+    "Sasha Banks"
+   ],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2016-01",
+     "end": "2022-05",
+     "align": "face"
+    },
+    {
+     "promo": "AEW",
+     "start": "2024-03",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2019-08",
+     "to": "heel",
+     "note": "Returns and attacks Natalya and Becky Lynch"
+    },
+    {
+     "date": "2020-09",
+     "to": "face",
+     "note": "Bayley turns on her"
+    },
+    {
+     "date": "2024-07",
+     "to": "heel",
+     "note": "The feud with Britt Baker"
+    }
+   ]
+  },
+  {
+   "id": "bayley",
+   "name": "Bayley",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2016-08",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2019-09",
+     "to": "heel",
+     "note": "Attacks Becky Lynch with a chair, then cuts her hair"
+    },
+    {
+     "date": "2024-02",
+     "to": "face",
+     "note": "Damage CTRL turns on her"
+    }
+   ]
+  },
+  {
+   "id": "charlotte",
+   "name": "Charlotte Flair",
+   "alts": [
+    "Charlotte"
+   ],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2016-01",
+     "end": null,
+     "align": "heel"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2017-06",
+     "to": "face",
+     "note": "SmackDown"
+    },
+    {
+     "date": "2018-12",
+     "to": "heel",
+     "note": "TLC 2018: attacks Becky Lynch and Ronda Rousey"
+    },
+    {
+     "date": "2022-12",
+     "to": "face",
+     "note": "Returns and beats Ronda Rousey for the title"
+    }
+   ]
+  },
+  {
+   "id": "becky",
+   "name": "Becky Lynch",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2016-01",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2018-08",
+     "to": "heel",
+     "note": "SummerSlam 2018: attacks Charlotte Flair"
+    },
+    {
+     "date": "2018-10",
+     "to": "face",
+     "note": "Crowds side with her, and she becomes \"The Man\""
+    },
+    {
+     "date": "2021-08",
+     "to": "heel",
+     "note": "SummerSlam 2021: returns and beats Bianca Belair in seconds"
+    },
+    {
+     "date": "2022-08",
+     "to": "face",
+     "note": "SummerSlam 2022: embraces Bianca Belair"
+    },
+    {
+     "date": "2025-04",
+     "to": "heel",
+     "note": "Raw after WrestleMania 41: attacks Lyra Valkyria"
+    }
+   ]
+  },
+  {
+   "id": "ronda",
+   "name": "Ronda Rousey",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2018-01",
+     "end": "2019-04",
+     "align": "face"
+    },
+    {
+     "promo": "WWE",
+     "start": "2022-01",
+     "end": "2023-08",
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2019-03",
+     "to": "heel",
+     "note": "Turns on the crowd before WrestleMania 35"
+    },
+    {
+     "date": "2022-08",
+     "to": "heel",
+     "note": "After the SummerSlam loss to Liv Morgan"
+    }
+   ]
+  },
+  {
+   "id": "alexa",
+   "name": "Alexa Bliss",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2016-07",
+     "end": null,
+     "align": "heel"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2019-10",
+     "to": "face",
+     "note": "Team with Nikki Cross"
+    },
+    {
+     "date": "2020-09",
+     "to": "heel",
+     "note": "Falls under the Fiend"
+    },
+    {
+     "date": "2022-01",
+     "to": "face",
+     "note": "Returns alone"
+    }
+   ]
+  },
+  {
+   "id": "asuka",
+   "name": "Asuka",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2017-10",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2023-11",
+     "to": "heel",
+     "note": "Joins Damage CTRL"
+    }
+   ]
+  },
+  {
+   "id": "bianca",
+   "name": "Bianca Belair",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2020-04",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": []
+  },
+  {
+   "id": "iyo",
+   "name": "Iyo Sky",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2022-07",
+     "end": null,
+     "align": "heel"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2025-01",
+     "to": "face",
+     "note": "Crowds turn her before the WrestleMania 41 title win"
+    }
+   ]
+  },
+  {
+   "id": "rhea",
+   "name": "Rhea Ripley",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2021-03",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2022-04",
+     "to": "heel",
+     "note": "Turns on Liv Morgan and joins the Judgment Day"
+    },
+    {
+     "date": "2024-07",
+     "to": "face",
+     "note": "Returns from injury to find Liv Morgan in her place"
+    }
+   ]
+  },
+  {
+   "id": "liv",
+   "name": "Liv Morgan",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2017-11",
+     "end": null,
+     "align": "heel"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2020-10",
+     "to": "face",
+     "note": "Team with Ruby Riott, then a singles run"
+    },
+    {
+     "date": "2024-05",
+     "to": "heel",
+     "note": "The \"Revenge Tour\" against Rhea Ripley"
+    }
+   ]
+  },
+  {
+   "id": "dominik",
+   "name": "Dominik Mysterio",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2020-08",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2022-09",
+     "to": "heel",
+     "note": "Clash at the Castle 2022: attacks Edge and Rey Mysterio"
+    }
+   ]
+  },
+  {
+   "id": "rey",
+   "name": "Rey Mysterio",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2018-10",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": []
+  },
+  {
+   "id": "cope",
+   "name": "Adam Copeland",
+   "alts": [
+    "Edge",
+    "Cope"
+   ],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2020-01",
+     "end": "2023-08",
+     "align": "face"
+    },
+    {
+     "promo": "AEW",
+     "start": "2023-10",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2022-02",
+     "to": "heel",
+     "note": "Attacks AJ Styles, then founds the Judgment Day"
+    },
+    {
+     "date": "2022-06",
+     "to": "face",
+     "note": "The Judgment Day throws him out"
+    }
+   ]
+  },
+  {
+   "id": "priest",
+   "name": "Damian Priest",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2021-01",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2022-04",
+     "to": "heel",
+     "note": "WrestleMania 38: helps Edge beat AJ Styles"
+    },
+    {
+     "date": "2024-08",
+     "to": "face",
+     "note": "SummerSlam 2024: Finn Balor costs him the title"
+    }
+   ]
+  },
+  {
+   "id": "lashley",
+   "name": "Bobby Lashley",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2018-04",
+     "end": "2024-08",
+     "align": "face"
+    },
+    {
+     "promo": "AEW",
+     "start": "2024-10",
+     "end": null,
+     "align": "heel"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2018-10",
+     "to": "heel",
+     "note": "Takes Lio Rush as his mouthpiece"
+    },
+    {
+     "date": "2022-01",
+     "to": "face",
+     "note": "Crowds turn him during the feuds with Brock Lesnar and MVP"
+    }
+   ]
+  },
+  {
+   "id": "mvp",
+   "name": "MVP",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2020-01",
+     "end": "2024-08",
+     "align": "heel"
+    },
+    {
+     "promo": "AEW",
+     "start": "2024-09",
+     "end": null,
+     "align": "heel"
+    }
+   ],
+   "turns": []
+  },
+  {
+   "id": "shelton",
+   "name": "Shelton Benjamin",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2017-08",
+     "end": "2023-09",
+     "align": "heel"
+    },
+    {
+     "promo": "AEW",
+     "start": "2024-10",
+     "end": null,
+     "align": "heel"
+    }
+   ],
+   "turns": []
+  },
+  {
+   "id": "omos",
+   "name": "Omos",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2020-10",
+     "end": "2024-12",
+     "align": "heel"
+    }
+   ],
+   "turns": []
+  },
+  {
+   "id": "gunther",
+   "name": "Gunther",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2022-04",
+     "end": null,
+     "align": "heel"
+    }
+   ],
+   "turns": []
+  },
+  {
+   "id": "bron",
+   "name": "Bron Breakker",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2024-02",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2024-07",
+     "to": "heel",
+     "note": "The feud with Sami Zayn over the Intercontinental title"
+    }
+   ]
+  },
+  {
+   "id": "reed",
+   "name": "Bronson Reed",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2022-12",
+     "end": null,
+     "align": "heel"
+    }
+   ],
+   "turns": []
+  },
+  {
+   "id": "goldberg",
+   "name": "Goldberg",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2016-10",
+     "end": "2017-04",
+     "align": "face"
+    },
+    {
+     "promo": "WWE",
+     "start": "2019-06",
+     "end": "2022-02",
+     "align": "face"
+    },
+    {
+     "promo": "WWE",
+     "start": "2025-06",
+     "end": "2025-07",
+     "align": "face"
+    }
+   ],
+   "turns": []
+  },
+  {
+   "id": "taker",
+   "name": "The Undertaker",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2016-01",
+     "end": "2020-06",
+     "align": "face"
+    }
+   ],
+   "turns": []
+  },
+  {
+   "id": "ziggler",
+   "name": "Dolph Ziggler",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2016-01",
+     "end": "2023-09",
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2017-08",
+     "to": "heel",
+     "note": "Returns mocking other wrestlers' entrances"
+    }
+   ]
+  },
+  {
+   "id": "jinder",
+   "name": "Jinder Mahal",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2016-07",
+     "end": "2024-04",
+     "align": "heel"
+    }
+   ],
+   "turns": []
+  },
+  {
+   "id": "harper",
+   "name": "Brodie Lee",
+   "alts": [
+    "Luke Harper",
+    "Harper"
+   ],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2016-01",
+     "end": "2019-12",
+     "align": "heel"
+    },
+    {
+     "promo": "AEW",
+     "start": "2020-03",
+     "end": "2020-12",
+     "align": "heel"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2017-01",
+     "to": "face",
+     "note": "Randy Orton takes his place in the Wyatt Family"
+    },
+    {
+     "date": "2017-11",
+     "to": "heel",
+     "note": "The Bludgeon Brothers"
+    }
+   ]
+  },
+  {
+   "id": "club",
+   "name": "Gallows and Anderson",
+   "alts": [
+    "Luke Gallows",
+    "Karl Anderson",
+    "The Good Brothers"
+   ],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2016-04",
+     "end": "2020-04",
+     "align": "heel"
+    },
+    {
+     "promo": "WWE",
+     "start": "2022-10",
+     "end": "2025-02",
+     "align": "face"
+    }
+   ],
+   "turns": []
+  },
+  {
+   "id": "riddle",
+   "name": "Matt Riddle",
+   "alts": [
+    "Riddle"
+   ],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2020-06",
+     "end": "2023-09",
+     "align": "face"
+    }
+   ],
+   "turns": []
+  },
+  {
+   "id": "murphy",
+   "name": "Buddy Matthews",
+   "alts": [
+    "Buddy Murphy",
+    "Murphy"
+   ],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2018-02",
+     "end": "2021-06",
+     "align": "heel"
+    },
+    {
+     "promo": "AEW",
+     "start": "2022-02",
+     "end": null,
+     "align": "heel"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2020-10",
+     "to": "face",
+     "note": "Turns on Seth Rollins"
+    }
+   ]
+  },
+  {
+   "id": "black",
+   "name": "Malakai Black",
+   "alts": [
+    "Aleister Black"
+   ],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2019-02",
+     "end": "2021-06",
+     "align": "face"
+    },
+    {
+     "promo": "AEW",
+     "start": "2021-07",
+     "end": "2025-02",
+     "align": "heel"
+    },
+    {
+     "promo": "WWE",
+     "start": "2025-04",
+     "end": null,
+     "align": "heel"
+    }
+   ],
+   "turns": []
+  },
+  {
+   "id": "lee",
+   "name": "Keith Lee",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2020-08",
+     "end": "2021-11",
+     "align": "face"
+    },
+    {
+     "promo": "AEW",
+     "start": "2022-02",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": []
+  },
+  {
+   "id": "jade",
+   "name": "Jade Cargill",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "AEW",
+     "start": "2020-11",
+     "end": "2023-09",
+     "align": "heel"
+    },
+    {
+     "promo": "WWE",
+     "start": "2023-09",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": []
+  },
+  {
+   "id": "toni",
+   "name": "Toni Storm",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2021-07",
+     "end": "2021-12",
+     "align": "face"
+    },
+    {
+     "promo": "AEW",
+     "start": "2022-03",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2023-01",
+     "to": "heel",
+     "note": "The Outcasts"
+    },
+    {
+     "date": "2025-02",
+     "to": "face",
+     "note": "Crowds turn \"Timeless\" Toni Storm during the feud with Mariah May"
+    }
+   ]
+  },
+  {
+   "id": "saraya",
+   "name": "Saraya",
+   "alts": [
+    "Paige"
+   ],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2016-01",
+     "end": "2018-04",
+     "align": "face"
+    },
+    {
+     "promo": "AEW",
+     "start": "2022-09",
+     "end": "2025-03",
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2023-01",
+     "to": "heel",
+     "note": "The Outcasts"
+    }
+   ]
+  },
+  {
+   "id": "omega",
+   "name": "Kenny Omega",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "AEW",
+     "start": "2019-05",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2020-12",
+     "to": "heel",
+     "note": "Winter Is Coming 2020: wins the title with Don Callis's help"
+    },
+    {
+     "date": "2022-08",
+     "to": "face",
+     "note": "Returns from injury"
+    }
+   ]
+  },
+  {
+   "id": "bucks",
+   "name": "The Young Bucks",
+   "alts": [
+    "Matt Jackson",
+    "Nick Jackson",
+    "Matthew and Nicholas Jackson"
+   ],
+   "stints": [
+    {
+     "promo": "AEW",
+     "start": "2019-05",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2021-04",
+     "to": "heel",
+     "note": "Dynamite, 7 April 2021: superkick Jon Moxley and side with Kenny Omega"
+    },
+    {
+     "date": "2022-08",
+     "to": "face",
+     "note": "The trios title tournament with Kenny Omega"
+    },
+    {
+     "date": "2024-01",
+     "to": "heel",
+     "note": "Return as the corporate executive vice presidents"
+    }
+   ]
+  },
+  {
+   "id": "hangman",
+   "name": "\"Hangman\" Adam Page",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "AEW",
+     "start": "2019-05",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2024-04",
+     "to": "heel",
+     "note": "Returns and attacks Swerve Strickland"
+    },
+    {
+     "date": "2025-04",
+     "to": "face",
+     "note": "The Owen Hart Cup run"
+    }
+   ]
+  },
+  {
+   "id": "mjf",
+   "name": "MJF",
+   "alts": [
+    "Maxwell Jacob Friedman"
+   ],
+   "stints": [
+    {
+     "promo": "AEW",
+     "start": "2019-05",
+     "end": null,
+     "align": "heel"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2023-07",
+     "to": "face",
+     "note": "The partnership with Adam Cole"
+    },
+    {
+     "date": "2024-07",
+     "to": "heel",
+     "note": "Dynamite, 17 July 2024: attacks Daniel Garcia"
+    }
+   ]
+  },
+  {
+   "id": "cole",
+   "name": "Adam Cole",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "AEW",
+     "start": "2021-09",
+     "end": null,
+     "align": "heel"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2023-03",
+     "to": "face",
+     "note": "Returns from a long injury"
+    },
+    {
+     "date": "2023-12",
+     "to": "heel",
+     "note": "Worlds End 2023: revealed as the Devil"
+    },
+    {
+     "date": "2024-10",
+     "to": "face",
+     "note": "Returns to go after MJF"
+    }
+   ]
+  },
+  {
+   "id": "sammy",
+   "name": "Sammy Guevara",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "AEW",
+     "start": "2019-05",
+     "end": null,
+     "align": "heel"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2021-03",
+     "to": "face",
+     "note": "The Inner Circle turns when MJF and the Pinnacle attack it"
+    },
+    {
+     "date": "2022-05",
+     "to": "heel",
+     "note": "The run with Tay Melo"
+    }
+   ]
+  },
+  {
+   "id": "wardlow",
+   "name": "Wardlow",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "AEW",
+     "start": "2019-11",
+     "end": null,
+     "align": "heel"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2022-03",
+     "to": "face",
+     "note": "Revolution 2022: costs MJF the dog collar match"
+    },
+    {
+     "date": "2023-10",
+     "to": "heel",
+     "note": "Returns as a heel, then joins the Undisputed Kingdom"
+    }
+   ]
+  },
+  {
+   "id": "ftr",
+   "name": "FTR",
+   "alts": [
+    "Dax Harwood",
+    "Cash Wheeler",
+    "The Revival"
+   ],
+   "stints": [
+    {
+     "promo": "WWE",
+     "start": "2017-04",
+     "end": "2020-04",
+     "align": "heel"
+    },
+    {
+     "promo": "AEW",
+     "start": "2020-05",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2020-08",
+     "to": "heel",
+     "note": "Take Tully Blanchard as manager"
+    },
+    {
+     "date": "2022-04",
+     "to": "face",
+     "note": "The matches with the Young Bucks and the Briscoes"
+    },
+    {
+     "date": "2025-04",
+     "to": "heel",
+     "note": "Dynasty 2025: attack Adam Copeland"
+    }
+   ]
+  },
+  {
+   "id": "darby",
+   "name": "Darby Allin",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "AEW",
+     "start": "2019-06",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": []
+  },
+  {
+   "id": "sting",
+   "name": "Sting",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "AEW",
+     "start": "2020-12",
+     "end": "2024-03",
+     "align": "face"
+    }
+   ],
+   "turns": []
+  },
+  {
+   "id": "perry",
+   "name": "Jack Perry",
+   "alts": [
+    "Jungle Boy"
+   ],
+   "stints": [
+    {
+     "promo": "AEW",
+     "start": "2019-05",
+     "end": "2023-08",
+     "align": "face"
+    },
+    {
+     "promo": "AEW",
+     "start": "2024-04",
+     "end": null,
+     "align": "heel"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2023-06",
+     "to": "heel",
+     "note": "Forbidden Door 2023: attacks Hook"
+    }
+   ]
+  },
+  {
+   "id": "luchasaurus",
+   "name": "Luchasaurus",
+   "alts": [
+    "Killswitch"
+   ],
+   "stints": [
+    {
+     "promo": "AEW",
+     "start": "2019-05",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2022-06",
+     "to": "heel",
+     "note": "Sides with Christian Cage"
+    }
+   ]
+  },
+  {
+   "id": "christian",
+   "name": "Christian Cage",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "AEW",
+     "start": "2021-03",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2022-06",
+     "to": "heel",
+     "note": "Dynamite, 15 June 2022: attacks Jungle Boy"
+    }
+   ]
+  },
+  {
+   "id": "swerve",
+   "name": "Swerve Strickland",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "AEW",
+     "start": "2022-03",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2022-11",
+     "to": "heel",
+     "note": "Turns on Keith Lee"
+    },
+    {
+     "date": "2024-02",
+     "to": "face",
+     "note": "Crowds turn him on the way to the world title"
+    }
+   ]
+  },
+  {
+   "id": "ospreay",
+   "name": "Will Ospreay",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "AEW",
+     "start": "2023-11",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": []
+  },
+  {
+   "id": "fletcher",
+   "name": "Kyle Fletcher",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "AEW",
+     "start": "2023-10",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2024-10",
+     "to": "heel",
+     "note": "WrestleDream 2024: attacks Will Ospreay"
+    }
+   ]
+  },
+  {
+   "id": "takeshita",
+   "name": "Konosuke Takeshita",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "AEW",
+     "start": "2022-04",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2023-05",
+     "to": "heel",
+     "note": "Double or Nothing 2023: joins Don Callis against the Elite"
+    }
+   ]
+  },
+  {
+   "id": "okada",
+   "name": "Kazuchika Okada",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "AEW",
+     "start": "2024-03",
+     "end": null,
+     "align": "heel"
+    }
+   ],
+   "turns": []
+  },
+  {
+   "id": "kingston",
+   "name": "Eddie Kingston",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "AEW",
+     "start": "2020-07",
+     "end": null,
+     "align": "heel"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2021-03",
+     "to": "face",
+     "note": "Revolution 2021: shields Jon Moxley from the explosion"
+    }
+   ]
+  },
+  {
+   "id": "cassidy",
+   "name": "Orange Cassidy",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "AEW",
+     "start": "2019-05",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": []
+  },
+  {
+   "id": "pac",
+   "name": "PAC",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "AEW",
+     "start": "2019-08",
+     "end": null,
+     "align": "heel"
+    }
+   ],
+   "turns": []
+  },
+  {
+   "id": "yuta",
+   "name": "Wheeler Yuta",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "AEW",
+     "start": "2021-07",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2024-09",
+     "to": "heel",
+     "note": "The Death Riders"
+    }
+   ]
+  },
+  {
+   "id": "britt",
+   "name": "Britt Baker",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "AEW",
+     "start": "2019-05",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2020-01",
+     "to": "heel",
+     "note": "Attacks Yuka Sakazaki and mocks Tony Schiavone"
+    },
+    {
+     "date": "2023-06",
+     "to": "face",
+     "note": "The hometown title challenge in Pittsburgh's region"
+    }
+   ]
+  },
+  {
+   "id": "rosa",
+   "name": "Thunder Rosa",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "AEW",
+     "start": "2020-09",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": []
+  },
+  {
+   "id": "mariah",
+   "name": "Mariah May",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "AEW",
+     "start": "2023-11",
+     "end": "2025-05",
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2024-07",
+     "to": "heel",
+     "note": "Dynamite, 10 July 2024: attacks Toni Storm after winning the Owen Hart Cup"
+    }
+   ]
+  },
+  {
+   "id": "willow",
+   "name": "Willow Nightingale",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "AEW",
+     "start": "2022-10",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": []
+  },
+  {
+   "id": "statlander",
+   "name": "Kris Statlander",
+   "alts": [],
+   "stints": [
+    {
+     "promo": "AEW",
+     "start": "2019-11",
+     "end": null,
+     "align": "face"
+    }
+   ],
+   "turns": [
+    {
+     "date": "2024-05",
+     "to": "heel",
+     "note": "Double or Nothing 2024: attacks Willow Nightingale"
+    }
+   ]
+  }
+ ],
+ "alliances": [
+  {
+   "id": "authority",
+   "type": "stable",
+   "name": "The Authority",
+   "promo": "WWE",
+   "members": [
+    {
+     "w": "hhh",
+     "start": "2016-01",
+     "end": "2016-08"
+    },
+    {
+     "w": "seth",
+     "start": "2016-01",
+     "end": "2016-08"
+    }
+   ],
+   "note": "Triple H's corporate group. It ended when Triple H cost Seth Rollins the Universal title on 29 August 2016."
+  },
+  {
+   "id": "shield",
+   "type": "stable",
+   "name": "The Shield",
+   "promo": "WWE",
+   "members": [
+    {
+     "w": "roman",
+     "start": "2017-10",
+     "end": "2017-12"
+    },
+    {
+     "w": "seth",
+     "start": "2017-10",
+     "end": "2017-12"
+    },
+    {
+     "w": "moxley",
+     "start": "2017-10",
+     "end": "2017-12"
+    },
+    {
+     "w": "roman",
+     "start": "2018-08",
+     "end": "2018-10"
+    },
+    {
+     "w": "seth",
+     "start": "2018-08",
+     "end": "2018-10"
+    },
+    {
+     "w": "moxley",
+     "start": "2018-08",
+     "end": "2018-10"
+    },
+    {
+     "w": "roman",
+     "start": "2019-03",
+     "end": "2019-04"
+    },
+    {
+     "w": "seth",
+     "start": "2019-03",
+     "end": "2019-04"
+    },
+    {
+     "w": "moxley",
+     "start": "2019-03",
+     "end": "2019-04"
+    }
+   ],
+   "note": "Three reunions. The second ended when Roman Reigns announced his leukemia and Dean Ambrose attacked Seth Rollins the same night."
+  },
+  {
+   "id": "seth-ambrose",
+   "type": "tag",
+   "name": "Seth Rollins and Dean Ambrose",
+   "promo": "WWE",
+   "members": [
+    {
+     "w": "seth",
+     "start": "2017-08",
+     "end": "2017-12"
+    },
+    {
+     "w": "moxley",
+     "start": "2017-08",
+     "end": "2017-12"
+    }
+   ],
+   "note": "Raw tag team champions from SummerSlam 2017."
+  },
+  {
+   "id": "theclub",
+   "type": "stable",
+   "name": "The Club",
+   "promo": "WWE",
+   "members": [
+    {
+     "w": "aj",
+     "start": "2016-04",
+     "end": "2016-07"
+    },
+    {
+     "w": "club",
+     "start": "2016-04",
+     "end": "2016-07"
+    },
+    {
+     "w": "aj",
+     "start": "2019-07",
+     "end": "2020-04"
+    },
+    {
+     "w": "club",
+     "start": "2019-07",
+     "end": "2020-04"
+    },
+    {
+     "w": "aj",
+     "start": "2022-10",
+     "end": "2025-02"
+    },
+    {
+     "w": "club",
+     "start": "2022-10",
+     "end": "2025-02"
+    }
+   ],
+   "note": "Called the O.C. from 2019."
+  },
+  {
+   "id": "jeriko",
+   "type": "tag",
+   "name": "Chris Jericho and Kevin Owens",
+   "promo": "WWE",
+   "members": [
+    {
+     "w": "jericho",
+     "start": "2016-07",
+     "end": "2017-02"
+    },
+    {
+     "w": "ko",
+     "start": "2016-07",
+     "end": "2017-02"
+    }
+   ],
+   "note": "Best friends through Owens's Universal title reign. It ended at the Festival of Friendship on 13 February 2017."
+  },
+  {
+   "id": "wyatts",
+   "type": "stable",
+   "name": "The Wyatt Family",
+   "promo": "WWE",
+   "members": [
+    {
+     "w": "wyatt",
+     "start": "2016-01",
+     "end": "2017-04"
+    },
+    {
+     "w": "harper",
+     "start": "2016-01",
+     "end": "2017-01"
+    },
+    {
+     "w": "strowman",
+     "start": "2016-01",
+     "end": "2016-07"
+    },
+    {
+     "w": "orton",
+     "start": "2016-10",
+     "end": "2017-02"
+    }
+   ],
+   "note": "The 2016 draft took Braun Strowman away. Randy Orton joined in October 2016 and burned the compound in February 2017."
+  },
+  {
+   "id": "thebar",
+   "type": "tag",
+   "name": "The Bar",
+   "promo": "WWE",
+   "members": [
+    {
+     "w": "sheamus",
+     "start": "2016-11",
+     "end": "2019-04"
+    },
+    {
+     "w": "claudio",
+     "start": "2016-11",
+     "end": "2019-04"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "newday",
+   "type": "stable",
+   "name": "The New Day",
+   "promo": "WWE",
+   "members": [
+    {
+     "w": "bige",
+     "start": "2016-01",
+     "end": "2022-03"
+    },
+    {
+     "w": "kofi",
+     "start": "2016-01",
+     "end": null
+    },
+    {
+     "w": "woods",
+     "start": "2016-01",
+     "end": null
+    }
+   ],
+   "note": "Big E has not wrestled since his neck injury in March 2022. Kingston and Woods disowned him on 2 December 2024."
+  },
+  {
+   "id": "usos",
+   "type": "tag",
+   "name": "The Usos",
+   "promo": "WWE",
+   "members": [
+    {
+     "w": "jey",
+     "start": "2016-01",
+     "end": "2023-08"
+    },
+    {
+     "w": "jimmy",
+     "start": "2016-01",
+     "end": "2023-08"
+    },
+    {
+     "w": "jey",
+     "start": "2024-10",
+     "end": null
+    },
+    {
+     "w": "jimmy",
+     "start": "2024-10",
+     "end": null
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "miz-shane",
+   "type": "tag",
+   "name": "The Miz and Shane McMahon",
+   "promo": "WWE",
+   "members": [
+    {
+     "w": "miz",
+     "start": "2018-11",
+     "end": "2019-03"
+    },
+    {
+     "w": "shane",
+     "start": "2018-11",
+     "end": "2019-03"
+    }
+   ],
+   "note": "\"The best tag team in the world\". Ended at Fastlane on 10 March 2019."
+  },
+  {
+   "id": "ko-sami",
+   "type": "tag",
+   "name": "Kevin Owens and Sami Zayn",
+   "promo": "WWE",
+   "members": [
+    {
+     "w": "ko",
+     "start": "2017-10",
+     "end": "2018-06"
+    },
+    {
+     "w": "sami",
+     "start": "2017-10",
+     "end": "2018-06"
+    },
+    {
+     "w": "ko",
+     "start": "2023-03",
+     "end": "2023-10"
+    },
+    {
+     "w": "sami",
+     "start": "2023-03",
+     "end": "2023-10"
+    }
+   ],
+   "note": "The second run won the tag titles in the main event of WrestleMania 39, night one."
+  },
+  {
+   "id": "drew-dolph",
+   "type": "tag",
+   "name": "Dolph Ziggler and Drew McIntyre",
+   "promo": "WWE",
+   "members": [
+    {
+     "w": "ziggler",
+     "start": "2018-04",
+     "end": "2018-12"
+    },
+    {
+     "w": "drew",
+     "start": "2018-04",
+     "end": "2018-12"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "becky-charlotte",
+   "type": "tag",
+   "name": "Becky Lynch and Charlotte Flair",
+   "promo": "WWE",
+   "members": [
+    {
+     "w": "becky",
+     "start": "2017-11",
+     "end": "2018-08"
+    },
+    {
+     "w": "charlotte",
+     "start": "2017-11",
+     "end": "2018-08"
+    }
+   ],
+   "note": "Friends and regular partners on SmackDown, never a named team. Ended at SummerSlam 2018."
+  },
+  {
+   "id": "bosshug",
+   "type": "tag",
+   "name": "Sasha Banks and Bayley",
+   "promo": "WWE",
+   "members": [
+    {
+     "w": "mercedes",
+     "start": "2019-01",
+     "end": "2019-04"
+    },
+    {
+     "w": "bayley",
+     "start": "2019-01",
+     "end": "2019-04"
+    },
+    {
+     "w": "mercedes",
+     "start": "2019-09",
+     "end": "2020-09"
+    },
+    {
+     "w": "bayley",
+     "start": "2019-09",
+     "end": "2020-09"
+    }
+   ],
+   "note": "The Boss 'n' Hug Connection, then the Golden Role Models. Bayley ended it on 4 September 2020."
+  },
+  {
+   "id": "messiah",
+   "type": "stable",
+   "name": "Seth Rollins's disciples",
+   "promo": "WWE",
+   "members": [
+    {
+     "w": "seth",
+     "start": "2019-12",
+     "end": "2020-10"
+    },
+    {
+     "w": "murphy",
+     "start": "2020-01",
+     "end": "2020-10"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "hurtbusiness",
+   "type": "stable",
+   "name": "The Hurt Business",
+   "promo": "WWE",
+   "members": [
+    {
+     "w": "mvp",
+     "start": "2020-05",
+     "end": "2022-04"
+    },
+    {
+     "w": "lashley",
+     "start": "2020-05",
+     "end": "2022-04"
+    },
+    {
+     "w": "shelton",
+     "start": "2020-07",
+     "end": "2021-03"
+    }
+   ],
+   "note": "Cedric Alexander was the fourth member. MVP turned on Lashley the night after WrestleMania 38 and took up with Omos."
+  },
+  {
+   "id": "aj-omos",
+   "type": "tag",
+   "name": "AJ Styles and Omos",
+   "promo": "WWE",
+   "members": [
+    {
+     "w": "aj",
+     "start": "2020-10",
+     "end": "2021-12"
+    },
+    {
+     "w": "omos",
+     "start": "2020-10",
+     "end": "2021-12"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "mvp-omos",
+   "type": "tag",
+   "name": "MVP and Omos",
+   "promo": "WWE",
+   "members": [
+    {
+     "w": "mvp",
+     "start": "2022-04",
+     "end": "2023-08"
+    },
+    {
+     "w": "omos",
+     "start": "2022-04",
+     "end": "2023-08"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "rkbro",
+   "type": "tag",
+   "name": "RK-Bro",
+   "promo": "WWE",
+   "members": [
+    {
+     "w": "orton",
+     "start": "2021-04",
+     "end": "2022-05"
+    },
+    {
+     "w": "riddle",
+     "start": "2021-04",
+     "end": "2022-05"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "mysterios",
+   "type": "tag",
+   "name": "Rey and Dominik Mysterio",
+   "promo": "WWE",
+   "members": [
+    {
+     "w": "rey",
+     "start": "2020-08",
+     "end": "2022-09"
+    },
+    {
+     "w": "dominik",
+     "start": "2020-08",
+     "end": "2022-09"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "bloodline",
+   "type": "stable",
+   "name": "The Bloodline",
+   "promo": "WWE",
+   "members": [
+    {
+     "w": "roman",
+     "start": "2020-08",
+     "end": "2024-04"
+    },
+    {
+     "w": "heyman",
+     "start": "2020-08",
+     "end": "2024-04"
+    },
+    {
+     "w": "jey",
+     "start": "2020-10",
+     "end": "2023-06"
+    },
+    {
+     "w": "jimmy",
+     "start": "2021-05",
+     "end": "2023-05"
+    },
+    {
+     "w": "jimmy",
+     "start": "2023-08",
+     "end": "2024-04"
+    },
+    {
+     "w": "solo",
+     "start": "2022-09",
+     "end": "2024-04"
+    },
+    {
+     "w": "sami",
+     "start": "2022-09",
+     "end": "2023-01"
+    },
+    {
+     "w": "rock",
+     "start": "2024-02",
+     "end": "2024-04"
+    }
+   ],
+   "note": "Roman Reigns's family group through his 1,316-day title reign. Sami Zayn was the \"Honorary Uce\"."
+  },
+  {
+   "id": "bloodline2",
+   "type": "stable",
+   "name": "Solo Sikoa's Bloodline",
+   "promo": "WWE",
+   "members": [
+    {
+     "w": "solo",
+     "start": "2024-04",
+     "end": null
+    },
+    {
+     "w": "tama",
+     "start": "2024-04",
+     "end": null
+    },
+    {
+     "w": "fatu",
+     "start": "2024-06",
+     "end": "2025-06"
+    }
+   ],
+   "note": "Solo Sikoa took the group over while Roman Reigns was away. Tonga Loa and JC Mateo were also members."
+  },
+  {
+   "id": "ogbloodline",
+   "type": "stable",
+   "name": "The original Bloodline",
+   "promo": "WWE",
+   "members": [
+    {
+     "w": "roman",
+     "start": "2024-10",
+     "end": "2025-01"
+    },
+    {
+     "w": "jey",
+     "start": "2024-10",
+     "end": "2025-01"
+    },
+    {
+     "w": "jimmy",
+     "start": "2024-10",
+     "end": "2025-01"
+    },
+    {
+     "w": "sami",
+     "start": "2024-11",
+     "end": "2025-01"
+    },
+    {
+     "w": "heyman",
+     "start": "2024-11",
+     "end": "2025-01"
+    },
+    {
+     "w": "punk",
+     "start": "2024-11",
+     "end": "2024-12"
+    }
+   ],
+   "note": "Reunited against Solo Sikoa's group for WarGames 2024, with CM Punk as the fifth man at Paul Heyman's request."
+  },
+  {
+   "id": "roman-heyman",
+   "type": "tag",
+   "name": "Roman Reigns and Paul Heyman",
+   "promo": "WWE",
+   "members": [
+    {
+     "w": "roman",
+     "start": "2020-08",
+     "end": "2025-04"
+    },
+    {
+     "w": "heyman",
+     "start": "2020-08",
+     "end": "2025-04"
+    }
+   ],
+   "note": "Heyman was \"special counsel\" and then \"the Wiseman\". He stayed loyal through Roman Reigns's absence in 2024 and ended it at WrestleMania 41."
+  },
+  {
+   "id": "punk-heyman",
+   "type": "tag",
+   "name": "CM Punk and Paul Heyman",
+   "promo": "WWE",
+   "members": [
+    {
+     "w": "punk",
+     "start": "2024-11",
+     "end": "2025-04"
+    },
+    {
+     "w": "heyman",
+     "start": "2024-11",
+     "end": "2025-04"
+    }
+   ],
+   "note": "Heyman owed Punk a favor for WarGames. Punk used it to have Heyman in his corner at WrestleMania 41."
+  },
+  {
+   "id": "vision",
+   "type": "stable",
+   "name": "The Vision",
+   "promo": "WWE",
+   "members": [
+    {
+     "w": "seth",
+     "start": "2025-04",
+     "end": null
+    },
+    {
+     "w": "heyman",
+     "start": "2025-04",
+     "end": null
+    },
+    {
+     "w": "bron",
+     "start": "2025-04",
+     "end": null
+    },
+    {
+     "w": "reed",
+     "start": "2025-05",
+     "end": null
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "judgmentday",
+   "type": "stable",
+   "name": "The Judgment Day",
+   "promo": "WWE",
+   "members": [
+    {
+     "w": "cope",
+     "start": "2022-04",
+     "end": "2022-06"
+    },
+    {
+     "w": "priest",
+     "start": "2022-04",
+     "end": "2024-08"
+    },
+    {
+     "w": "rhea",
+     "start": "2022-05",
+     "end": "2024-08"
+    },
+    {
+     "w": "balor",
+     "start": "2022-06",
+     "end": null
+    },
+    {
+     "w": "dominik",
+     "start": "2022-09",
+     "end": null
+    },
+    {
+     "w": "liv",
+     "start": "2024-08",
+     "end": null
+    }
+   ],
+   "note": "Edge founded it and was thrown out two months later. JD McDonagh, Carlito, Raquel Rodriguez, and Roxanne Perez joined later."
+  },
+  {
+   "id": "damagectrl",
+   "type": "stable",
+   "name": "Damage CTRL",
+   "promo": "WWE",
+   "members": [
+    {
+     "w": "bayley",
+     "start": "2022-07",
+     "end": "2024-02"
+    },
+    {
+     "w": "iyo",
+     "start": "2022-07",
+     "end": "2025-01"
+    },
+    {
+     "w": "asuka",
+     "start": "2023-11",
+     "end": "2025-01"
+    }
+   ],
+   "note": "Dakota Kai and Kairi Sane were also members."
+  },
+  {
+   "id": "rock-cena",
+   "type": "tag",
+   "name": "The Rock and John Cena",
+   "promo": "WWE",
+   "members": [
+    {
+     "w": "rock",
+     "start": "2025-03",
+     "end": "2025-03"
+    },
+    {
+     "w": "cena",
+     "start": "2025-03",
+     "end": "2025-03"
+    }
+   ],
+   "note": "One night, at Elimination Chamber 2025."
+  },
+  {
+   "id": "elite",
+   "type": "stable",
+   "name": "The Elite",
+   "promo": "AEW",
+   "members": [
+    {
+     "w": "omega",
+     "start": "2019-05",
+     "end": "2023-12"
+    },
+    {
+     "w": "bucks",
+     "start": "2019-05",
+     "end": null
+    },
+    {
+     "w": "hangman",
+     "start": "2019-05",
+     "end": "2020-08"
+    },
+    {
+     "w": "cody",
+     "start": "2019-05",
+     "end": "2020-03"
+    },
+    {
+     "w": "cole",
+     "start": "2021-09",
+     "end": "2022-06"
+    },
+    {
+     "w": "hangman",
+     "start": "2023-04",
+     "end": "2023-12"
+    },
+    {
+     "w": "okada",
+     "start": "2024-03",
+     "end": "2025-08"
+    },
+    {
+     "w": "perry",
+     "start": "2024-04",
+     "end": "2025-04"
+    }
+   ],
+   "note": "The founders of AEW. The Young Bucks removed Hangman Page in August 2020 and Kenny Omega in 2024."
+  },
+  {
+   "id": "hangman-omega",
+   "type": "tag",
+   "name": "Kenny Omega and Hangman Page",
+   "promo": "AEW",
+   "members": [
+    {
+     "w": "omega",
+     "start": "2020-01",
+     "end": "2020-09"
+    },
+    {
+     "w": "hangman",
+     "start": "2020-01",
+     "end": "2020-09"
+    }
+   ],
+   "note": "World tag team champions for 228 days."
+  },
+  {
+   "id": "cody-mjf",
+   "type": "tag",
+   "name": "Cody Rhodes and MJF",
+   "promo": "AEW",
+   "members": [
+    {
+     "w": "cody",
+     "start": "2019-06",
+     "end": "2019-11"
+    },
+    {
+     "w": "mjf",
+     "start": "2019-06",
+     "end": "2019-11"
+    }
+   ],
+   "note": "MJF threw in the towel at Full Gear on 9 November 2019 and then kicked Cody low."
+  },
+  {
+   "id": "mjf-wardlow",
+   "type": "tag",
+   "name": "MJF and Wardlow",
+   "promo": "AEW",
+   "members": [
+    {
+     "w": "mjf",
+     "start": "2019-11",
+     "end": "2022-03"
+    },
+    {
+     "w": "wardlow",
+     "start": "2019-11",
+     "end": "2022-03"
+    }
+   ],
+   "note": "Wardlow was MJF's paid bodyguard."
+  },
+  {
+   "id": "innercircle",
+   "type": "stable",
+   "name": "The Inner Circle",
+   "promo": "AEW",
+   "members": [
+    {
+     "w": "jericho",
+     "start": "2019-10",
+     "end": "2022-02"
+    },
+    {
+     "w": "sammy",
+     "start": "2019-10",
+     "end": "2022-02"
+    },
+    {
+     "w": "mjf",
+     "start": "2020-11",
+     "end": "2021-03"
+    },
+    {
+     "w": "wardlow",
+     "start": "2020-11",
+     "end": "2021-03"
+    }
+   ],
+   "note": "Jake Hager, Santana, and Ortiz were the other members."
+  },
+  {
+   "id": "pinnacle",
+   "type": "stable",
+   "name": "The Pinnacle",
+   "promo": "AEW",
+   "members": [
+    {
+     "w": "mjf",
+     "start": "2021-03",
+     "end": "2022-03"
+    },
+    {
+     "w": "wardlow",
+     "start": "2021-03",
+     "end": "2022-03"
+    },
+    {
+     "w": "ftr",
+     "start": "2021-03",
+     "end": "2022-04"
+    }
+   ],
+   "note": "With Shawn Spears and Tully Blanchard."
+  },
+  {
+   "id": "jas",
+   "type": "stable",
+   "name": "The Jericho Appreciation Society",
+   "promo": "AEW",
+   "members": [
+    {
+     "w": "jericho",
+     "start": "2022-03",
+     "end": "2023-08"
+    },
+    {
+     "w": "sammy",
+     "start": "2022-05",
+     "end": "2023-08"
+    }
+   ],
+   "note": "With Daniel Garcia, Jake Hager, Matt Menard, and Angelo Parker."
+  },
+  {
+   "id": "jurassic",
+   "type": "tag",
+   "name": "Jurassic Express",
+   "promo": "AEW",
+   "members": [
+    {
+     "w": "perry",
+     "start": "2019-05",
+     "end": "2022-06"
+    },
+    {
+     "w": "luchasaurus",
+     "start": "2019-05",
+     "end": "2022-06"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "christian-jb",
+   "type": "tag",
+   "name": "Christian Cage and Jungle Boy",
+   "promo": "AEW",
+   "members": [
+    {
+     "w": "christian",
+     "start": "2021-08",
+     "end": "2022-06"
+    },
+    {
+     "w": "perry",
+     "start": "2021-08",
+     "end": "2022-06"
+    }
+   ],
+   "note": "Christian mentored Jurassic Express to the tag titles."
+  },
+  {
+   "id": "patriarchy",
+   "type": "stable",
+   "name": "The Patriarchy",
+   "promo": "AEW",
+   "members": [
+    {
+     "w": "christian",
+     "start": "2022-06",
+     "end": "2025-07"
+    },
+    {
+     "w": "luchasaurus",
+     "start": "2022-06",
+     "end": "2025-07"
+    }
+   ],
+   "note": "With Nick Wayne from late 2023. The group turned on Christian at All In 2025."
+  },
+  {
+   "id": "darby-sting",
+   "type": "tag",
+   "name": "Darby Allin and Sting",
+   "promo": "AEW",
+   "members": [
+    {
+     "w": "darby",
+     "start": "2020-12",
+     "end": "2024-03"
+    },
+    {
+     "w": "sting",
+     "start": "2020-12",
+     "end": "2024-03"
+    }
+   ],
+   "note": "Undefeated as a team. Sting retired as tag team champion at Revolution 2024."
+  },
+  {
+   "id": "mox-kingston",
+   "type": "tag",
+   "name": "Jon Moxley and Eddie Kingston",
+   "promo": "AEW",
+   "members": [
+    {
+     "w": "moxley",
+     "start": "2021-03",
+     "end": "2022-03"
+    },
+    {
+     "w": "kingston",
+     "start": "2021-03",
+     "end": "2022-03"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "bcc",
+   "type": "stable",
+   "name": "Blackpool Combat Club",
+   "promo": "AEW",
+   "members": [
+    {
+     "w": "moxley",
+     "start": "2022-03",
+     "end": "2024-09"
+    },
+    {
+     "w": "danielson",
+     "start": "2022-03",
+     "end": "2024-09"
+    },
+    {
+     "w": "yuta",
+     "start": "2022-04",
+     "end": "2024-09"
+    },
+    {
+     "w": "claudio",
+     "start": "2022-06",
+     "end": "2024-09"
+    }
+   ],
+   "note": "Formed by William Regal after Moxley and Danielson fought at Revolution 2022."
+  },
+  {
+   "id": "deathriders",
+   "type": "stable",
+   "name": "The Death Riders",
+   "promo": "AEW",
+   "members": [
+    {
+     "w": "moxley",
+     "start": "2024-09",
+     "end": null
+    },
+    {
+     "w": "claudio",
+     "start": "2024-09",
+     "end": null
+    },
+    {
+     "w": "pac",
+     "start": "2024-09",
+     "end": null
+    },
+    {
+     "w": "yuta",
+     "start": "2024-09",
+     "end": null
+    }
+   ],
+   "note": "With Marina Shafir."
+  },
+  {
+   "id": "cmftr",
+   "type": "stable",
+   "name": "CM Punk and FTR",
+   "promo": "AEW",
+   "members": [
+    {
+     "w": "punk",
+     "start": "2022-04",
+     "end": "2023-08"
+    },
+    {
+     "w": "ftr",
+     "start": "2022-04",
+     "end": "2023-08"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "swerve-lee",
+   "type": "tag",
+   "name": "Swerve in Our Glory",
+   "promo": "AEW",
+   "members": [
+    {
+     "w": "swerve",
+     "start": "2022-05",
+     "end": "2022-11"
+    },
+    {
+     "w": "lee",
+     "start": "2022-05",
+     "end": "2022-11"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "mjf-cole",
+   "type": "tag",
+   "name": "Better Than You Bay Bay",
+   "promo": "AEW",
+   "members": [
+    {
+     "w": "mjf",
+     "start": "2023-06",
+     "end": "2023-12"
+    },
+    {
+     "w": "cole",
+     "start": "2023-06",
+     "end": "2023-12"
+    }
+   ],
+   "note": "Ended at Worlds End on 30 December 2023, when Adam Cole was revealed as the Devil."
+  },
+  {
+   "id": "goldenjets",
+   "type": "tag",
+   "name": "The Golden Jets",
+   "promo": "AEW",
+   "members": [
+    {
+     "w": "omega",
+     "start": "2023-10",
+     "end": "2023-12"
+    },
+    {
+     "w": "jericho",
+     "start": "2023-10",
+     "end": "2023-12"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "houseofblack",
+   "type": "stable",
+   "name": "The House of Black",
+   "promo": "AEW",
+   "members": [
+    {
+     "w": "black",
+     "start": "2022-01",
+     "end": "2025-02"
+    },
+    {
+     "w": "murphy",
+     "start": "2022-02",
+     "end": "2025-02"
+    }
+   ],
+   "note": "With Brody King and Julia Hart."
+  },
+  {
+   "id": "callis",
+   "type": "stable",
+   "name": "The Don Callis Family",
+   "promo": "AEW",
+   "members": [
+    {
+     "w": "takeshita",
+     "start": "2023-05",
+     "end": null
+    },
+    {
+     "w": "ospreay",
+     "start": "2023-11",
+     "end": "2024-10"
+    },
+    {
+     "w": "fletcher",
+     "start": "2023-11",
+     "end": null
+    },
+    {
+     "w": "okada",
+     "start": "2025-08",
+     "end": null
+    }
+   ],
+   "note": "Don Callis manages. Will Ospreay walked away from Callis in 2024, and Kyle Fletcher chose Callis over him."
+  },
+  {
+   "id": "hurtsyndicate",
+   "type": "stable",
+   "name": "The Hurt Syndicate",
+   "promo": "AEW",
+   "members": [
+    {
+     "w": "lashley",
+     "start": "2024-10",
+     "end": null
+    },
+    {
+     "w": "mvp",
+     "start": "2024-10",
+     "end": null
+    },
+    {
+     "w": "shelton",
+     "start": "2024-10",
+     "end": null
+    },
+    {
+     "w": "mjf",
+     "start": "2025-03",
+     "end": "2025-06"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "ratedftr",
+   "type": "stable",
+   "name": "Rated FTR",
+   "promo": "AEW",
+   "members": [
+    {
+     "w": "cope",
+     "start": "2024-12",
+     "end": "2025-04"
+    },
+    {
+     "w": "ftr",
+     "start": "2024-12",
+     "end": "2025-04"
+    }
+   ],
+   "note": "Ended at Dynasty on 6 April 2025."
+  },
+  {
+   "id": "toni-mariah",
+   "type": "tag",
+   "name": "Toni Storm and Mariah May",
+   "promo": "AEW",
+   "members": [
+    {
+     "w": "toni",
+     "start": "2023-11",
+     "end": "2024-07"
+    },
+    {
+     "w": "mariah",
+     "start": "2023-11",
+     "end": "2024-07"
+    }
+   ],
+   "note": "Mariah May arrived as \"Timeless\" Toni Storm's understudy."
+  },
+  {
+   "id": "willow-stat",
+   "type": "tag",
+   "name": "Willow Nightingale and Kris Statlander",
+   "promo": "AEW",
+   "members": [
+    {
+     "w": "willow",
+     "start": "2023-10",
+     "end": "2024-05"
+    },
+    {
+     "w": "statlander",
+     "start": "2023-10",
+     "end": "2024-05"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "outcasts",
+   "type": "stable",
+   "name": "The Outcasts",
+   "promo": "AEW",
+   "members": [
+    {
+     "w": "saraya",
+     "start": "2023-01",
+     "end": "2023-12"
+    },
+    {
+     "w": "toni",
+     "start": "2023-01",
+     "end": "2023-09"
+    }
+   ],
+   "note": "With Ruby Soho."
+  }
+ ],
+ "feuds": [
+  {
+   "id": "f0",
+   "sides": [
+    [
+     "roman"
+    ],
+    [
+     "aj"
+    ]
+   ],
+   "start": "2016-04",
+   "end": "2016-05",
+   "closing": "Extreme Rules 2016",
+   "summary": "AJ Styles's first WWE title program, with the Club at his side."
+  },
+  {
+   "id": "f1",
+   "sides": [
+    [
+     "shane"
+    ],
+    [
+     "taker"
+    ]
+   ],
+   "start": "2016-02",
+   "end": "2016-04",
+   "closing": "WrestleMania 32, Hell in a Cell",
+   "summary": "Shane McMahon returns to fight for control of Raw."
+  },
+  {
+   "id": "f2",
+   "sides": [
+    [
+     "ko"
+    ],
+    [
+     "sami"
+    ]
+   ],
+   "start": "2016-03",
+   "end": "2016-07",
+   "closing": "Battleground 2016",
+   "summary": "The old partners settle it, for the time being."
+  },
+  {
+   "id": "f3",
+   "sides": [
+    [
+     "roman"
+    ],
+    [
+     "seth"
+    ],
+    [
+     "moxley"
+    ]
+   ],
+   "start": "2016-06",
+   "end": "2016-07",
+   "closing": "Battleground 2016",
+   "summary": "The three former Shield members fight over the WWE title."
+  },
+  {
+   "id": "f4",
+   "sides": [
+    [
+     "aj"
+    ],
+    [
+     "cena"
+    ]
+   ],
+   "start": "2016-05",
+   "end": "2017-01",
+   "closing": "Royal Rumble 2017",
+   "summary": "\"Beat up John Cena\": three matches, the last for Cena's sixteenth title."
+  },
+  {
+   "id": "f5",
+   "sides": [
+    [
+     "charlotte"
+    ],
+    [
+     "mercedes"
+    ]
+   ],
+   "start": "2016-07",
+   "end": "2016-12",
+   "closing": "Roadblock: End of the Line, Iron Man match",
+   "summary": "They trade the Raw women's title six times, including the first women's Hell in a Cell."
+  },
+  {
+   "id": "f6",
+   "sides": [
+    [
+     "seth"
+    ],
+    [
+     "ko"
+    ]
+   ],
+   "start": "2016-08",
+   "end": "2016-11",
+   "closing": "Hell in a Cell 2016",
+   "summary": "Triple H hands Owens the Universal title at Rollins's expense."
+  },
+  {
+   "id": "f7",
+   "sides": [
+    [
+     "aj"
+    ],
+    [
+     "moxley"
+    ]
+   ],
+   "start": "2016-09",
+   "end": "2016-12",
+   "closing": "TLC 2016",
+   "summary": "Styles takes the WWE title from Ambrose, and James Ellsworth gets involved."
+  },
+  {
+   "id": "f8",
+   "sides": [
+    [
+     "roman"
+    ],
+    [
+     "ko",
+     "jericho"
+    ]
+   ],
+   "start": "2016-09",
+   "end": "2017-01",
+   "closing": "Royal Rumble 2017",
+   "summary": "Reigns chases the Universal title with Jericho locked in a shark cage."
+  },
+  {
+   "id": "f9",
+   "sides": [
+    [
+     "brock"
+    ],
+    [
+     "goldberg"
+    ]
+   ],
+   "start": "2016-10",
+   "end": "2017-04",
+   "closing": "WrestleMania 33",
+   "summary": "Goldberg beats Lesnar in 86 seconds at Survivor Series, and Lesnar gets it back in April."
+  },
+  {
+   "id": "f10",
+   "sides": [
+    [
+     "moxley"
+    ],
+    [
+     "miz"
+    ]
+   ],
+   "start": "2016-12",
+   "end": "2017-06",
+   "closing": "Extreme Rules 2017",
+   "summary": "Six months over the Intercontinental title."
+  },
+  {
+   "id": "f11",
+   "sides": [
+    [
+     "seth"
+    ],
+    [
+     "hhh"
+    ]
+   ],
+   "start": "2016-08",
+   "end": "2017-04",
+   "closing": "WrestleMania 33",
+   "summary": "Rollins against the man who made him and dropped him."
+  },
+  {
+   "id": "f12",
+   "sides": [
+    [
+     "ko"
+    ],
+    [
+     "jericho"
+    ]
+   ],
+   "start": "2017-02",
+   "end": "2017-05",
+   "closing": "Payback 2017",
+   "summary": "The Festival of Friendship ends with Jericho through the screen."
+  },
+  {
+   "id": "f13",
+   "sides": [
+    [
+     "orton"
+    ],
+    [
+     "wyatt"
+    ]
+   ],
+   "start": "2017-02",
+   "end": "2017-06",
+   "closing": "Payback 2017, House of Horrors",
+   "summary": "Orton joins the family in order to destroy it."
+  },
+  {
+   "id": "f14",
+   "sides": [
+    [
+     "harper"
+    ],
+    [
+     "wyatt",
+     "orton"
+    ]
+   ],
+   "start": "2017-01",
+   "end": "2017-03",
+   "closing": "Elimination Chamber 2017",
+   "summary": "Harper is pushed out as Orton takes his place."
+  },
+  {
+   "id": "f15",
+   "sides": [
+    [
+     "roman"
+    ],
+    [
+     "taker"
+    ]
+   ],
+   "start": "2017-03",
+   "end": "2017-04",
+   "closing": "WrestleMania 33",
+   "summary": "\"This is my yard now.\""
+  },
+  {
+   "id": "f16",
+   "sides": [
+    [
+     "roman"
+    ],
+    [
+     "strowman"
+    ]
+   ],
+   "start": "2017-01",
+   "end": "2017-08",
+   "closing": "SummerSlam 2017",
+   "summary": "The ambulance, the tipped truck, and the collapsing ring."
+  },
+  {
+   "id": "f17",
+   "sides": [
+    [
+     "bayley"
+    ],
+    [
+     "alexa"
+    ]
+   ],
+   "start": "2017-04",
+   "end": "2017-06",
+   "closing": "Extreme Rules 2017, kendo stick on a pole",
+   "summary": "Bliss takes the Raw women's title."
+  },
+  {
+   "id": "f18",
+   "sides": [
+    [
+     "jinder"
+    ],
+    [
+     "orton"
+    ]
+   ],
+   "start": "2017-04",
+   "end": "2017-07",
+   "closing": "Battleground 2017, Punjabi Prison",
+   "summary": "Jinder Mahal's surprise WWE title win."
+  },
+  {
+   "id": "f19",
+   "sides": [
+    [
+     "aj"
+    ],
+    [
+     "ko"
+    ]
+   ],
+   "start": "2017-06",
+   "end": "2017-08",
+   "closing": "SummerSlam 2017",
+   "summary": "The United States title, with Shane McMahon as referee."
+  },
+  {
+   "id": "f20",
+   "sides": [
+    [
+     "shane"
+    ],
+    [
+     "ko"
+    ]
+   ],
+   "start": "2017-08",
+   "end": "2017-10",
+   "closing": "Hell in a Cell 2017",
+   "summary": "Owens headbutts Vince McMahon, and Sami Zayn saves him in the cell."
+  },
+  {
+   "id": "f21",
+   "sides": [
+    [
+     "brock"
+    ],
+    [
+     "strowman"
+    ]
+   ],
+   "start": "2017-08",
+   "end": "2017-09",
+   "closing": "No Mercy 2017",
+   "summary": "Strowman's first Universal title match."
+  },
+  {
+   "id": "f22",
+   "sides": [
+    [
+     "roman"
+    ],
+    [
+     "cena"
+    ]
+   ],
+   "start": "2017-08",
+   "end": "2017-09",
+   "closing": "No Mercy 2017",
+   "summary": "The promo battle and the passing of the torch."
+  },
+  {
+   "id": "f23",
+   "sides": [
+    [
+     "jinder"
+    ],
+    [
+     "nakamura"
+    ]
+   ],
+   "start": "2017-08",
+   "end": "2017-10",
+   "closing": "Hell in a Cell 2017",
+   "summary": "Nakamura fails twice to take the WWE title."
+  },
+  {
+   "id": "f24",
+   "sides": [
+    [
+     "aj"
+    ],
+    [
+     "jinder"
+    ]
+   ],
+   "start": "2017-11",
+   "end": "2017-12",
+   "closing": "Clash of Champions 2017",
+   "summary": "Styles wins the WWE title in Manchester."
+  },
+  {
+   "id": "f25",
+   "sides": [
+    [
+     "aj"
+    ],
+    [
+     "ko",
+     "sami"
+    ]
+   ],
+   "start": "2017-12",
+   "end": "2018-03",
+   "closing": "Fastlane 2018",
+   "summary": "Handicap matches for the WWE title while Shane McMahon and Daniel Bryan argue."
+  },
+  {
+   "id": "f26",
+   "sides": [
+    [
+     "asuka"
+    ],
+    [
+     "charlotte"
+    ]
+   ],
+   "start": "2018-02",
+   "end": "2018-04",
+   "closing": "WrestleMania 34",
+   "summary": "Charlotte ends Asuka's undefeated streak."
+  },
+  {
+   "id": "f27",
+   "sides": [
+    [
+     "aj"
+    ],
+    [
+     "nakamura"
+    ]
+   ],
+   "start": "2018-01",
+   "end": "2018-06",
+   "closing": "Money in the Bank 2018, Last Man Standing",
+   "summary": "The dream match, then the low blows."
+  },
+  {
+   "id": "f28",
+   "sides": [
+    [
+     "roman"
+    ],
+    [
+     "brock"
+    ]
+   ],
+   "start": "2018-03",
+   "end": "2018-08",
+   "closing": "SummerSlam 2018",
+   "summary": "Reigns loses at WrestleMania 34 and in Saudi Arabia, and wins the Universal title at the third try."
+  },
+  {
+   "id": "f29",
+   "sides": [
+    [
+     "cena"
+    ],
+    [
+     "taker"
+    ]
+   ],
+   "start": "2018-02",
+   "end": "2018-04",
+   "closing": "WrestleMania 34",
+   "summary": "Cena calls out the Undertaker for weeks and loses in three minutes."
+  },
+  {
+   "id": "f30",
+   "sides": [
+    [
+     "ronda"
+    ],
+    [
+     "hhh"
+    ]
+   ],
+   "start": "2018-02",
+   "end": "2018-04",
+   "closing": "WrestleMania 34, mixed tag",
+   "summary": "Rousey's debut match."
+  },
+  {
+   "id": "f31",
+   "sides": [
+    [
+     "aj"
+    ],
+    [
+     "joe"
+    ]
+   ],
+   "start": "2018-07",
+   "end": "2018-10",
+   "closing": "Crown Jewel 2018",
+   "summary": "Samoa Joe talks about AJ Styles's family."
+  },
+  {
+   "id": "f32",
+   "sides": [
+    [
+     "danielson"
+    ],
+    [
+     "miz"
+    ]
+   ],
+   "start": "2018-07",
+   "end": "2018-10",
+   "closing": "Super Show-Down 2018",
+   "summary": "The Talking Smack argument, paid off two years later."
+  },
+  {
+   "id": "f33",
+   "sides": [
+    [
+     "becky"
+    ],
+    [
+     "charlotte"
+    ]
+   ],
+   "start": "2018-08",
+   "end": "2018-10",
+   "closing": "Evolution 2018, Last Woman Standing",
+   "summary": "Becky Lynch stops being the friend who loses."
+  },
+  {
+   "id": "f34",
+   "sides": [
+    [
+     "hhh"
+    ],
+    [
+     "taker"
+    ]
+   ],
+   "start": "2018-08",
+   "end": "2018-11",
+   "closing": "Crown Jewel 2018, tag with Shawn Michaels and Kane",
+   "summary": "\"Last time ever\" at Super Show-Down."
+  },
+  {
+   "id": "f35",
+   "sides": [
+    [
+     "seth"
+    ],
+    [
+     "moxley"
+    ]
+   ],
+   "start": "2018-10",
+   "end": "2019-01",
+   "closing": "TLC 2018",
+   "summary": "Ambrose turns the night Roman Reigns leaves, and takes the Intercontinental title."
+  },
+  {
+   "id": "f36",
+   "sides": [
+    [
+     "drew"
+    ],
+    [
+     "ziggler"
+    ]
+   ],
+   "start": "2018-12",
+   "end": "2019-01",
+   "closing": "Raw cage match, 31 December 2018",
+   "summary": "McIntyre is finished with his partner."
+  },
+  {
+   "id": "f37",
+   "sides": [
+    [
+     "danielson"
+    ],
+    [
+     "aj"
+    ]
+   ],
+   "start": "2018-11",
+   "end": "2019-01",
+   "closing": "Royal Rumble 2019",
+   "summary": "The \"new\" Daniel Bryan."
+  },
+  {
+   "id": "f38",
+   "sides": [
+    [
+     "becky"
+    ],
+    [
+     "ronda",
+     "charlotte"
+    ]
+   ],
+   "start": "2018-11",
+   "end": "2019-04",
+   "closing": "WrestleMania 35 main event",
+   "summary": "The first women's main event of WrestleMania."
+  },
+  {
+   "id": "f39",
+   "sides": [
+    [
+     "danielson"
+    ],
+    [
+     "kofi"
+    ]
+   ],
+   "start": "2019-02",
+   "end": "2019-04",
+   "closing": "WrestleMania 35",
+   "summary": "KofiMania."
+  },
+  {
+   "id": "f40",
+   "sides": [
+    [
+     "miz"
+    ],
+    [
+     "shane"
+    ]
+   ],
+   "start": "2019-03",
+   "end": "2019-06",
+   "closing": "Money in the Bank 2019, cage",
+   "summary": "Shane McMahon turns on his partner in front of the Miz's father."
+  },
+  {
+   "id": "f41",
+   "sides": [
+    [
+     "seth"
+    ],
+    [
+     "brock"
+    ]
+   ],
+   "start": "2019-01",
+   "end": "2019-08",
+   "closing": "SummerSlam 2019",
+   "summary": "Rollins wins the Rumble and beats Lesnar twice."
+  },
+  {
+   "id": "f42",
+   "sides": [
+    [
+     "roman"
+    ],
+    [
+     "drew"
+    ]
+   ],
+   "start": "2019-04",
+   "end": "2019-06",
+   "closing": "Stomping Grounds 2019",
+   "summary": "McIntyre works as Shane McMahon's muscle."
+  },
+  {
+   "id": "f43",
+   "sides": [
+    [
+     "ko"
+    ],
+    [
+     "shane"
+    ]
+   ],
+   "start": "2019-07",
+   "end": "2019-11",
+   "closing": "SmackDown ladder match, 4 October 2019",
+   "summary": "Owens wins a career-against-career match."
+  },
+  {
+   "id": "f44",
+   "sides": [
+    [
+     "becky"
+    ],
+    [
+     "mercedes"
+    ]
+   ],
+   "start": "2019-08",
+   "end": "2019-10",
+   "closing": "Hell in a Cell 2019",
+   "summary": "Sasha Banks returns with blue hair and a chair."
+  },
+  {
+   "id": "f45",
+   "sides": [
+    [
+     "seth"
+    ],
+    [
+     "wyatt"
+    ]
+   ],
+   "start": "2019-08",
+   "end": "2019-10",
+   "closing": "Crown Jewel 2019",
+   "summary": "The Fiend takes the Universal title after the Hell in a Cell stoppage."
+  },
+  {
+   "id": "f46",
+   "sides": [
+    [
+     "kofi"
+    ],
+    [
+     "brock"
+    ]
+   ],
+   "start": "2019-09",
+   "end": "2019-10",
+   "closing": "SmackDown on Fox, 4 October 2019",
+   "summary": "Lesnar wins the WWE title in seconds."
+  },
+  {
+   "id": "f47",
+   "sides": [
+    [
+     "danielson"
+    ],
+    [
+     "wyatt"
+    ]
+   ],
+   "start": "2019-11",
+   "end": "2020-01",
+   "closing": "Royal Rumble 2020, strap match",
+   "summary": "The Fiend pulls Bryan under the ring."
+  },
+  {
+   "id": "f48",
+   "sides": [
+    [
+     "drew"
+    ],
+    [
+     "brock"
+    ]
+   ],
+   "start": "2020-01",
+   "end": "2020-04",
+   "closing": "WrestleMania 36",
+   "summary": "McIntyre wins the WWE title in an empty arena."
+  },
+  {
+   "id": "f49",
+   "sides": [
+    [
+     "aj"
+    ],
+    [
+     "taker"
+    ]
+   ],
+   "start": "2020-03",
+   "end": "2020-04",
+   "closing": "WrestleMania 36, Boneyard match",
+   "summary": "The Undertaker's last match."
+  },
+  {
+   "id": "f50",
+   "sides": [
+    [
+     "cope"
+    ],
+    [
+     "orton"
+    ]
+   ],
+   "start": "2020-01",
+   "end": "2020-06",
+   "closing": "Backlash 2020",
+   "summary": "Orton attacks Edge the night after the Royal Rumble return."
+  },
+  {
+   "id": "f51",
+   "sides": [
+    [
+     "strowman"
+    ],
+    [
+     "wyatt"
+    ]
+   ],
+   "start": "2020-04",
+   "end": "2020-08",
+   "closing": "SummerSlam 2020",
+   "summary": "Wyatt goes back for the member who left the family."
+  },
+  {
+   "id": "f52",
+   "sides": [
+    [
+     "seth"
+    ],
+    [
+     "rey",
+     "dominik"
+    ]
+   ],
+   "start": "2020-05",
+   "end": "2020-11",
+   "closing": "SmackDown, 13 November 2020",
+   "summary": "\"An eye for an eye.\""
+  },
+  {
+   "id": "f53",
+   "sides": [
+    [
+     "seth"
+    ],
+    [
+     "murphy"
+    ]
+   ],
+   "start": "2020-10",
+   "end": "2020-11",
+   "closing": "SmackDown, 20 November 2020",
+   "summary": "The disciple sides with the Mysterio family."
+  },
+  {
+   "id": "f54",
+   "sides": [
+    [
+     "bayley"
+    ],
+    [
+     "mercedes"
+    ]
+   ],
+   "start": "2020-09",
+   "end": "2020-10",
+   "closing": "Hell in a Cell 2020",
+   "summary": "Bayley attacks her partner and ends the Golden Role Models."
+  },
+  {
+   "id": "f55",
+   "sides": [
+    [
+     "roman"
+    ],
+    [
+     "jey"
+    ]
+   ],
+   "start": "2020-09",
+   "end": "2020-10",
+   "closing": "Hell in a Cell 2020, I Quit",
+   "summary": "Reigns makes his cousin acknowledge him."
+  },
+  {
+   "id": "f56",
+   "sides": [
+    [
+     "roman"
+    ],
+    [
+     "ko"
+    ]
+   ],
+   "start": "2020-11",
+   "end": "2021-01",
+   "closing": "Royal Rumble 2021, Last Man Standing",
+   "summary": "Owens fights the whole family alone."
+  },
+  {
+   "id": "f57",
+   "sides": [
+    [
+     "orton"
+    ],
+    [
+     "wyatt",
+     "alexa"
+    ]
+   ],
+   "start": "2020-11",
+   "end": "2021-04",
+   "closing": "WrestleMania 37",
+   "summary": "Orton sets the Fiend on fire, and Alexa Bliss answers for him."
+  },
+  {
+   "id": "f58",
+   "sides": [
+    [
+     "drew"
+    ],
+    [
+     "lashley"
+    ]
+   ],
+   "start": "2021-02",
+   "end": "2021-06",
+   "closing": "Hell in a Cell 2021",
+   "summary": "The Hurt Business softens McIntyre up for the Miz's cash-in."
+  },
+  {
+   "id": "f59",
+   "sides": [
+    [
+     "roman"
+    ],
+    [
+     "danielson"
+    ]
+   ],
+   "start": "2021-01",
+   "end": "2021-04",
+   "closing": "SmackDown, 30 April 2021",
+   "summary": "Daniel Bryan loses and has to leave SmackDown."
+  },
+  {
+   "id": "f60",
+   "sides": [
+    [
+     "mercedes"
+    ],
+    [
+     "bianca"
+    ]
+   ],
+   "start": "2021-02",
+   "end": "2021-04",
+   "closing": "WrestleMania 37, night one main event",
+   "summary": "Belair wins the title in the main event."
+  },
+  {
+   "id": "f61",
+   "sides": [
+    [
+     "ko"
+    ],
+    [
+     "sami"
+    ]
+   ],
+   "start": "2021-03",
+   "end": "2021-07",
+   "closing": "Hell in a Cell 2021",
+   "summary": "Zayn's conspiracy theories, with Logan Paul at ringside."
+  },
+  {
+   "id": "f62",
+   "sides": [
+    [
+     "bayley"
+    ],
+    [
+     "bianca"
+    ]
+   ],
+   "start": "2021-04",
+   "end": "2021-07",
+   "closing": "Hell in a Cell 2021",
+   "summary": "Bayley's laugh."
+  },
+  {
+   "id": "f63",
+   "sides": [
+    [
+     "roman"
+    ],
+    [
+     "cena"
+    ]
+   ],
+   "start": "2021-07",
+   "end": "2021-08",
+   "closing": "SummerSlam 2021",
+   "summary": "Cena comes back to stop the title reign and fails."
+  },
+  {
+   "id": "f64",
+   "sides": [
+    [
+     "seth"
+    ],
+    [
+     "cope"
+    ]
+   ],
+   "start": "2021-07",
+   "end": "2021-10",
+   "closing": "Crown Jewel 2021, Hell in a Cell",
+   "summary": "Rollins goes to Edge's house."
+  },
+  {
+   "id": "f65",
+   "sides": [
+    [
+     "becky"
+    ],
+    [
+     "bianca"
+    ]
+   ],
+   "start": "2021-08",
+   "end": "2022-04",
+   "closing": "WrestleMania 38",
+   "summary": "Lynch beats Belair in 26 seconds, and Belair needs eight months to answer."
+  },
+  {
+   "id": "f66",
+   "sides": [
+    [
+     "roman"
+    ],
+    [
+     "brock"
+    ]
+   ],
+   "start": "2021-08",
+   "end": "2022-07",
+   "closing": "SummerSlam 2022, Last Man Standing",
+   "summary": "Paul Heyman between two clients, a title unification, and a tractor."
+  },
+  {
+   "id": "f67",
+   "sides": [
+    [
+     "aj"
+    ],
+    [
+     "omos"
+    ]
+   ],
+   "start": "2021-12",
+   "end": "2022-01",
+   "closing": "Raw, 3 January 2022",
+   "summary": "Omos walks out on the team."
+  },
+  {
+   "id": "f68",
+   "sides": [
+    [
+     "lashley"
+    ],
+    [
+     "brock"
+    ]
+   ],
+   "start": "2022-01",
+   "end": "2022-02",
+   "closing": "Royal Rumble 2022",
+   "summary": "Reigns and Heyman cost Lesnar the title."
+  },
+  {
+   "id": "f69",
+   "sides": [
+    [
+     "cope"
+    ],
+    [
+     "aj"
+    ]
+   ],
+   "start": "2022-02",
+   "end": "2022-05",
+   "closing": "WrestleMania Backlash 2022",
+   "summary": "Edge turns and collects followers."
+  },
+  {
+   "id": "f70",
+   "sides": [
+    [
+     "lashley"
+    ],
+    [
+     "mvp",
+     "omos"
+    ]
+   ],
+   "start": "2022-04",
+   "end": "2022-06",
+   "closing": "Hell in a Cell 2022, handicap match",
+   "summary": "MVP swaps Lashley for a bigger client."
+  },
+  {
+   "id": "f71",
+   "sides": [
+    [
+     "cody"
+    ],
+    [
+     "seth"
+    ]
+   ],
+   "start": "2022-04",
+   "end": "2022-06",
+   "closing": "Hell in a Cell 2022",
+   "summary": "Three matches, the last with a torn pectoral muscle."
+  },
+  {
+   "id": "f72",
+   "sides": [
+    [
+     "rhea"
+    ],
+    [
+     "liv"
+    ]
+   ],
+   "start": "2022-04",
+   "end": "2022-05",
+   "closing": "Raw",
+   "summary": "Ripley drops her partner for the Judgment Day."
+  },
+  {
+   "id": "f73",
+   "sides": [
+    [
+     "cope"
+    ],
+    [
+     "balor",
+     "priest",
+     "rhea",
+     "dominik"
+    ]
+   ],
+   "start": "2022-06",
+   "end": "2023-04",
+   "closing": "WrestleMania 39, Hell in a Cell",
+   "summary": "Edge against the group that he founded."
+  },
+  {
+   "id": "f74",
+   "sides": [
+    [
+     "roman"
+    ],
+    [
+     "drew"
+    ]
+   ],
+   "start": "2022-08",
+   "end": "2022-09",
+   "closing": "Clash at the Castle 2022",
+   "summary": "Solo Sikoa arrives to save the title."
+  },
+  {
+   "id": "f75",
+   "sides": [
+    [
+     "rey"
+    ],
+    [
+     "dominik"
+    ]
+   ],
+   "start": "2022-09",
+   "end": "2023-04",
+   "closing": "WrestleMania 39",
+   "summary": "The son attacks the father, who refuses to fight for six months."
+  },
+  {
+   "id": "f76",
+   "sides": [
+    [
+     "gunther"
+    ],
+    [
+     "sheamus"
+    ]
+   ],
+   "start": "2022-08",
+   "end": "2023-04",
+   "closing": "WrestleMania 39, with Drew McIntyre",
+   "summary": "The Intercontinental title means something again."
+  },
+  {
+   "id": "f77",
+   "sides": [
+    [
+     "roman"
+    ],
+    [
+     "sami"
+    ]
+   ],
+   "start": "2023-01",
+   "end": "2023-02",
+   "closing": "Elimination Chamber 2023, Montreal",
+   "summary": "The Honorary Uce picks Kevin Owens over the Tribal Chief."
+  },
+  {
+   "id": "f78",
+   "sides": [
+    [
+     "jey",
+     "jimmy"
+    ],
+    [
+     "sami",
+     "ko"
+    ]
+   ],
+   "start": "2023-02",
+   "end": "2023-04",
+   "closing": "WrestleMania 39, night one main event",
+   "summary": "Zayn and Owens end the Usos' 622-day reign."
+  },
+  {
+   "id": "f79",
+   "sides": [
+    [
+     "roman"
+    ],
+    [
+     "cody"
+    ]
+   ],
+   "start": "2023-02",
+   "end": "2023-04",
+   "closing": "WrestleMania 39",
+   "summary": "Cody Rhodes fails to finish the story."
+  },
+  {
+   "id": "f80",
+   "sides": [
+    [
+     "cody"
+    ],
+    [
+     "brock"
+    ]
+   ],
+   "start": "2023-04",
+   "end": "2023-08",
+   "closing": "SummerSlam 2023",
+   "summary": "Three matches, and Lesnar raises Rhodes's hand."
+  },
+  {
+   "id": "f81",
+   "sides": [
+    [
+     "rhea"
+    ],
+    [
+     "charlotte"
+    ]
+   ],
+   "start": "2023-02",
+   "end": "2023-04",
+   "closing": "WrestleMania 39",
+   "summary": "Ripley wins the rematch from WrestleMania 36."
+  },
+  {
+   "id": "f82",
+   "sides": [
+    [
+     "roman",
+     "solo"
+    ],
+    [
+     "jey",
+     "jimmy"
+    ]
+   ],
+   "start": "2023-05",
+   "end": "2023-07",
+   "closing": "Money in the Bank 2023, Bloodline Civil War",
+   "summary": "Jey Uso pins Roman Reigns."
+  },
+  {
+   "id": "f83",
+   "sides": [
+    [
+     "roman"
+    ],
+    [
+     "jey"
+    ]
+   ],
+   "start": "2023-06",
+   "end": "2023-08",
+   "closing": "SummerSlam 2023, Tribal Combat",
+   "summary": "Jimmy Uso costs his brother the match."
+  },
+  {
+   "id": "f84",
+   "sides": [
+    [
+     "jey"
+    ],
+    [
+     "jimmy"
+    ]
+   ],
+   "start": "2023-08",
+   "end": "2024-04",
+   "closing": "WrestleMania 40",
+   "summary": "Brother against brother."
+  },
+  {
+   "id": "f85",
+   "sides": [
+    [
+     "seth"
+    ],
+    [
+     "nakamura"
+    ]
+   ],
+   "start": "2023-08",
+   "end": "2023-10",
+   "closing": "Fastlane 2023, Last Man Standing",
+   "summary": "Nakamura goes after Rollins's injured back."
+  },
+  {
+   "id": "f86",
+   "sides": [
+    [
+     "bianca"
+    ],
+    [
+     "bayley",
+     "iyo"
+    ]
+   ],
+   "start": "2022-08",
+   "end": "2023-10",
+   "closing": "Crown Jewel 2023",
+   "summary": "Damage CTRL forms to take down Bianca Belair."
+  },
+  {
+   "id": "f87",
+   "sides": [
+    [
+     "punk"
+    ],
+    [
+     "drew"
+    ]
+   ],
+   "start": "2024-01",
+   "end": "2024-10",
+   "closing": "Bad Blood 2024, Hell in a Cell",
+   "summary": "McIntyre mocks Punk's injury, Punk costs him the title, and they bleed for three matches."
+  },
+  {
+   "id": "f88",
+   "sides": [
+    [
+     "seth"
+    ],
+    [
+     "drew"
+    ]
+   ],
+   "start": "2024-01",
+   "end": "2024-04",
+   "closing": "WrestleMania 40",
+   "summary": "McIntyre wins the title and loses it to Priest five minutes later."
+  },
+  {
+   "id": "f89",
+   "sides": [
+    [
+     "roman",
+     "rock"
+    ],
+    [
+     "cody",
+     "seth"
+    ]
+   ],
+   "start": "2024-02",
+   "end": "2024-04",
+   "closing": "WrestleMania 40, both nights",
+   "summary": "Cody Rhodes finishes the story."
+  },
+  {
+   "id": "f90",
+   "sides": [
+    [
+     "bayley"
+    ],
+    [
+     "iyo"
+    ]
+   ],
+   "start": "2024-02",
+   "end": "2024-04",
+   "closing": "WrestleMania 40",
+   "summary": "Bayley hears Damage CTRL laughing at her, and wins the Rumble and the title."
+  },
+  {
+   "id": "f91",
+   "sides": [
+    [
+     "rhea"
+    ],
+    [
+     "becky"
+    ]
+   ],
+   "start": "2024-02",
+   "end": "2024-04",
+   "closing": "WrestleMania 40",
+   "summary": "Mami against the Man."
+  },
+  {
+   "id": "f92",
+   "sides": [
+    [
+     "cody"
+    ],
+    [
+     "aj"
+    ]
+   ],
+   "start": "2024-04",
+   "end": "2024-06",
+   "closing": "Clash at the Castle 2024, I Quit",
+   "summary": "Styles fakes a retirement speech."
+  },
+  {
+   "id": "f93",
+   "sides": [
+    [
+     "liv"
+    ],
+    [
+     "rhea"
+    ]
+   ],
+   "start": "2024-04",
+   "end": "2025-01",
+   "closing": "Raw on Netflix, 6 January 2025",
+   "summary": "Morgan injures Ripley, takes her title, and takes Dominik."
+  },
+  {
+   "id": "f94",
+   "sides": [
+    [
+     "priest"
+    ],
+    [
+     "balor"
+    ]
+   ],
+   "start": "2024-08",
+   "end": "2024-10",
+   "closing": "Bad Blood 2024",
+   "summary": "Balor costs Priest the world title."
+  },
+  {
+   "id": "f95",
+   "sides": [
+    [
+     "rhea"
+    ],
+    [
+     "dominik"
+    ]
+   ],
+   "start": "2024-08",
+   "end": "2024-11",
+   "closing": "Survivor Series 2024, WarGames",
+   "summary": "Dominik chooses Liv Morgan at SummerSlam."
+  },
+  {
+   "id": "f96",
+   "sides": [
+    [
+     "cody"
+    ],
+    [
+     "solo"
+    ]
+   ],
+   "start": "2024-06",
+   "end": "2024-08",
+   "closing": "SummerSlam 2024, Bloodline Rules",
+   "summary": "Roman Reigns returns at the end."
+  },
+  {
+   "id": "f97",
+   "sides": [
+    [
+     "roman"
+    ],
+    [
+     "solo"
+    ]
+   ],
+   "start": "2024-08",
+   "end": "2025-01",
+   "closing": "Raw on Netflix, 6 January 2025, Tribal Combat",
+   "summary": "Two Bloodlines and one ula fala."
+  },
+  {
+   "id": "f98",
+   "sides": [
+    [
+     "roman",
+     "jey",
+     "jimmy",
+     "sami",
+     "punk"
+    ],
+    [
+     "solo",
+     "tama",
+     "fatu",
+     "reed"
+    ]
+   ],
+   "start": "2024-10",
+   "end": "2024-11",
+   "closing": "Survivor Series 2024, WarGames",
+   "summary": "Heyman brings CM Punk as the fifth man."
+  },
+  {
+   "id": "f99",
+   "sides": [
+    [
+     "cody"
+    ],
+    [
+     "ko"
+    ]
+   ],
+   "start": "2024-10",
+   "end": "2025-02",
+   "closing": "Royal Rumble 2025, ladder match",
+   "summary": "Owens says Rhodes sold out by standing with Roman Reigns."
+  },
+  {
+   "id": "f100",
+   "sides": [
+    [
+     "seth"
+    ],
+    [
+     "punk"
+    ]
+   ],
+   "start": "2024-12",
+   "end": "2025-03",
+   "closing": "Raw, 10 March 2025, cage match",
+   "summary": "The grudge from 2014 and 2023."
+  },
+  {
+   "id": "f101",
+   "sides": [
+    [
+     "gunther"
+    ],
+    [
+     "jey"
+    ]
+   ],
+   "start": "2025-01",
+   "end": "2025-04",
+   "closing": "WrestleMania 41",
+   "summary": "Jey Uso wins the Royal Rumble and the world title."
+  },
+  {
+   "id": "f102",
+   "sides": [
+    [
+     "cena"
+    ],
+    [
+     "cody"
+    ]
+   ],
+   "start": "2025-03",
+   "end": "2025-08",
+   "closing": "SummerSlam 2025, street fight",
+   "summary": "Cena turns heel for a seventeenth title, and Rhodes wins it back."
+  },
+  {
+   "id": "f103",
+   "sides": [
+    [
+     "bianca"
+    ],
+    [
+     "rhea"
+    ],
+    [
+     "iyo"
+    ]
+   ],
+   "start": "2025-03",
+   "end": "2025-04",
+   "closing": "WrestleMania 41",
+   "summary": "Iyo Sky retains in a three-way match."
+  },
+  {
+   "id": "f104",
+   "sides": [
+    [
+     "becky"
+    ],
+    [
+     "bayley"
+    ]
+   ],
+   "start": "2025-04",
+   "end": "2025-06",
+   "closing": "Raw",
+   "summary": "Lynch took Bayley out to get to WrestleMania."
+  },
+  {
+   "id": "f105",
+   "sides": [
+    [
+     "seth",
+     "heyman",
+     "bron",
+     "reed"
+    ],
+    [
+     "punk",
+     "roman",
+     "jey"
+    ]
+   ],
+   "start": "2025-04",
+   "end": "2025-09",
+   "closing": "Clash in Paris 2025",
+   "summary": "Heyman sells out two clients for a third, and the Vision grows around him."
+  },
+  {
+   "id": "f106",
+   "sides": [
+    [
+     "cena"
+    ],
+    [
+     "orton"
+    ]
+   ],
+   "start": "2025-04",
+   "end": "2025-05",
+   "closing": "Backlash 2025",
+   "summary": "One more match in St. Louis."
+  },
+  {
+   "id": "f107",
+   "sides": [
+    [
+     "cena"
+    ],
+    [
+     "punk"
+    ]
+   ],
+   "start": "2025-06",
+   "end": "2025-06",
+   "closing": "Night of Champions 2025",
+   "summary": "Cena delivers his own pipe bomb."
+  },
+  {
+   "id": "f108",
+   "sides": [
+    [
+     "fatu"
+    ],
+    [
+     "solo"
+    ]
+   ],
+   "start": "2025-06",
+   "end": "2025-08",
+   "closing": "SummerSlam 2025, cage match",
+   "summary": "\"I love you, Solo. But I'm not doing this any more.\""
+  },
+  {
+   "id": "f109",
+   "sides": [
+    [
+     "goldberg"
+    ],
+    [
+     "gunther"
+    ]
+   ],
+   "start": "2025-06",
+   "end": "2025-07",
+   "closing": "Saturday Night's Main Event, July 2025",
+   "summary": "Goldberg's retirement match."
+  },
+  {
+   "id": "f110",
+   "sides": [
+    [
+     "cody"
+    ],
+    [
+     "jericho"
+    ]
+   ],
+   "start": "2019-10",
+   "end": "2019-11",
+   "closing": "Full Gear 2019",
+   "summary": "Cody Rhodes may never challenge for the title again after MJF throws in the towel."
+  },
+  {
+   "id": "f111",
+   "sides": [
+    [
+     "omega"
+    ],
+    [
+     "moxley"
+    ]
+   ],
+   "start": "2019-06",
+   "end": "2019-11",
+   "closing": "Full Gear 2019, Lights Out",
+   "summary": "Moxley attacks Omega at the first Double or Nothing."
+  },
+  {
+   "id": "f112",
+   "sides": [
+    [
+     "cody"
+    ],
+    [
+     "mjf"
+    ]
+   ],
+   "start": "2019-11",
+   "end": "2020-02",
+   "closing": "Revolution 2020",
+   "summary": "Ten lashes, a cage match with Wardlow, and a loss."
+  },
+  {
+   "id": "f113",
+   "sides": [
+    [
+     "jericho"
+    ],
+    [
+     "moxley"
+    ]
+   ],
+   "start": "2019-12",
+   "end": "2020-02",
+   "closing": "Revolution 2020",
+   "summary": "Moxley refuses the Inner Circle and wins the title with one eye."
+  },
+  {
+   "id": "f114",
+   "sides": [
+    [
+     "moxley"
+    ],
+    [
+     "harper"
+    ]
+   ],
+   "start": "2020-04",
+   "end": "2020-05",
+   "closing": "Double or Nothing 2020",
+   "summary": "The Exalted One steals the belt."
+  },
+  {
+   "id": "f115",
+   "sides": [
+    [
+     "cody"
+    ],
+    [
+     "harper"
+    ]
+   ],
+   "start": "2020-08",
+   "end": "2020-10",
+   "closing": "Dynamite dog collar match, 7 October 2020",
+   "summary": "Brodie Lee wins the TNT title in three minutes, and loses it in his last match."
+  },
+  {
+   "id": "f116",
+   "sides": [
+    [
+     "jericho"
+    ],
+    [
+     "cassidy"
+    ]
+   ],
+   "start": "2020-06",
+   "end": "2020-09",
+   "closing": "All Out 2020, Mimosa Mayhem",
+   "summary": "The feud that made Orange Cassidy."
+  },
+  {
+   "id": "f117",
+   "sides": [
+    [
+     "moxley"
+    ],
+    [
+     "mjf"
+    ]
+   ],
+   "start": "2020-08",
+   "end": "2020-09",
+   "closing": "All Out 2020",
+   "summary": "MJF runs a campaign."
+  },
+  {
+   "id": "f118",
+   "sides": [
+    [
+     "moxley"
+    ],
+    [
+     "kingston"
+    ]
+   ],
+   "start": "2020-09",
+   "end": "2020-11",
+   "closing": "Full Gear 2020, I Quit",
+   "summary": "Old friends from the independents."
+  },
+  {
+   "id": "f119",
+   "sides": [
+    [
+     "bucks"
+    ],
+    [
+     "ftr"
+    ]
+   ],
+   "start": "2020-09",
+   "end": "2020-11",
+   "closing": "Full Gear 2020",
+   "summary": "The tag team dream match."
+  },
+  {
+   "id": "f120",
+   "sides": [
+    [
+     "omega"
+    ],
+    [
+     "hangman"
+    ]
+   ],
+   "start": "2020-09",
+   "end": "2020-11",
+   "closing": "Full Gear 2020",
+   "summary": "The eliminator final between the former tag champions."
+  },
+  {
+   "id": "f121",
+   "sides": [
+    [
+     "omega"
+    ],
+    [
+     "moxley"
+    ]
+   ],
+   "start": "2020-12",
+   "end": "2021-03",
+   "closing": "Revolution 2021, exploding barbed wire deathmatch",
+   "summary": "Omega takes the title with Don Callis and the belt collector act."
+  },
+  {
+   "id": "f122",
+   "sides": [
+    [
+     "cody"
+    ],
+    [
+     "darby"
+    ]
+   ],
+   "start": "2020-10",
+   "end": "2020-11",
+   "closing": "Full Gear 2020",
+   "summary": "Darby Allin wins the TNT title."
+  },
+  {
+   "id": "f123",
+   "sides": [
+    [
+     "britt"
+    ],
+    [
+     "rosa"
+    ]
+   ],
+   "start": "2021-02",
+   "end": "2021-03",
+   "closing": "Dynamite, 17 March 2021, Lights Out",
+   "summary": "The first women's main event of Dynamite."
+  },
+  {
+   "id": "f124",
+   "sides": [
+    [
+     "jericho",
+     "sammy"
+    ],
+    [
+     "mjf",
+     "wardlow",
+     "ftr"
+    ]
+   ],
+   "start": "2021-03",
+   "end": "2021-09",
+   "closing": "All Out 2021",
+   "summary": "MJF builds the Pinnacle inside the Inner Circle, then Blood and Guts and Stadium Stampede."
+  },
+  {
+   "id": "f125",
+   "sides": [
+    [
+     "bucks",
+     "omega"
+    ],
+    [
+     "moxley",
+     "kingston"
+    ]
+   ],
+   "start": "2021-04",
+   "end": "2021-06",
+   "closing": "Double or Nothing 2021",
+   "summary": "The Bucks choose Omega."
+  },
+  {
+   "id": "f126",
+   "sides": [
+    [
+     "omega"
+    ],
+    [
+     "christian"
+    ]
+   ],
+   "start": "2021-08",
+   "end": "2021-09",
+   "closing": "All Out 2021",
+   "summary": "Christian Cage wins the Impact title on the first Rampage."
+  },
+  {
+   "id": "f127",
+   "sides": [
+    [
+     "punk"
+    ],
+    [
+     "darby"
+    ]
+   ],
+   "start": "2021-08",
+   "end": "2021-09",
+   "closing": "All Out 2021",
+   "summary": "Punk's first match in seven years."
+  },
+  {
+   "id": "f128",
+   "sides": [
+    [
+     "omega"
+    ],
+    [
+     "danielson"
+    ]
+   ],
+   "start": "2021-09",
+   "end": "2021-09",
+   "closing": "Dynamite Grand Slam 2021",
+   "summary": "A thirty-minute draw at Arthur Ashe Stadium."
+  },
+  {
+   "id": "f129",
+   "sides": [
+    [
+     "cody"
+    ],
+    [
+     "black"
+    ]
+   ],
+   "start": "2021-07",
+   "end": "2021-10",
+   "closing": "Dynamite, 23 October 2021",
+   "summary": "Malakai Black beats Rhodes twice."
+  },
+  {
+   "id": "f130",
+   "sides": [
+    [
+     "omega"
+    ],
+    [
+     "hangman"
+    ]
+   ],
+   "start": "2021-08",
+   "end": "2021-11",
+   "closing": "Full Gear 2021",
+   "summary": "Two years of story, and the Young Bucks let it happen."
+  },
+  {
+   "id": "f131",
+   "sides": [
+    [
+     "punk"
+    ],
+    [
+     "kingston"
+    ]
+   ],
+   "start": "2021-10",
+   "end": "2021-11",
+   "closing": "Full Gear 2021",
+   "summary": "The face-to-face on Rampage."
+  },
+  {
+   "id": "f132",
+   "sides": [
+    [
+     "hangman"
+    ],
+    [
+     "danielson"
+    ]
+   ],
+   "start": "2021-11",
+   "end": "2022-01",
+   "closing": "Dynamite, 5 January 2022",
+   "summary": "A sixty-minute draw, then a winner."
+  },
+  {
+   "id": "f133",
+   "sides": [
+    [
+     "punk"
+    ],
+    [
+     "mjf"
+    ]
+   ],
+   "start": "2021-11",
+   "end": "2022-03",
+   "closing": "Revolution 2022, dog collar match",
+   "summary": "The best promo series of the company's first years."
+  },
+  {
+   "id": "f134",
+   "sides": [
+    [
+     "cody"
+    ],
+    [
+     "sammy"
+    ]
+   ],
+   "start": "2021-12",
+   "end": "2022-01",
+   "closing": "Beach Break 2022, ladder match",
+   "summary": "Cody Rhodes's last AEW match."
+  },
+  {
+   "id": "f135",
+   "sides": [
+    [
+     "moxley"
+    ],
+    [
+     "danielson"
+    ]
+   ],
+   "start": "2022-02",
+   "end": "2022-03",
+   "closing": "Revolution 2022",
+   "summary": "William Regal slaps both of them and forms the Blackpool Combat Club."
+  },
+  {
+   "id": "f136",
+   "sides": [
+    [
+     "mjf"
+    ],
+    [
+     "wardlow"
+    ]
+   ],
+   "start": "2022-03",
+   "end": "2022-05",
+   "closing": "Double or Nothing 2022",
+   "summary": "The bodyguard earns his release with ten powerbombs."
+  },
+  {
+   "id": "f137",
+   "sides": [
+    [
+     "britt"
+    ],
+    [
+     "rosa"
+    ]
+   ],
+   "start": "2022-02",
+   "end": "2022-03",
+   "closing": "St. Patrick's Day Slam 2022, cage match",
+   "summary": "Thunder Rosa wins the title in San Antonio."
+  },
+  {
+   "id": "f138",
+   "sides": [
+    [
+     "jericho"
+    ],
+    [
+     "kingston"
+    ]
+   ],
+   "start": "2022-03",
+   "end": "2022-08",
+   "closing": "Fyter Fest 2022, barbed wire everywhere",
+   "summary": "The Jericho Appreciation Society against Kingston, Santana, and Ortiz, through Anarchy in the Arena and Blood and Guts."
+  },
+  {
+   "id": "f139",
+   "sides": [
+    [
+     "hangman"
+    ],
+    [
+     "punk"
+    ]
+   ],
+   "start": "2022-04",
+   "end": "2022-05",
+   "closing": "Double or Nothing 2022",
+   "summary": "Punk wins the title, and the promo starts something backstage."
+  },
+  {
+   "id": "f140",
+   "sides": [
+    [
+     "bucks"
+    ],
+    [
+     "ftr"
+    ]
+   ],
+   "start": "2022-04",
+   "end": "2022-04",
+   "closing": "Dynamite, 6 April 2022",
+   "summary": "FTR win the rematch."
+  },
+  {
+   "id": "f141",
+   "sides": [
+    [
+     "christian",
+     "luchasaurus"
+    ],
+    [
+     "perry"
+    ]
+   ],
+   "start": "2022-06",
+   "end": "2022-10",
+   "closing": "Rampage, October 2022, cage match with Luchasaurus",
+   "summary": "Christian attacks his student and takes Luchasaurus with him."
+  },
+  {
+   "id": "f142",
+   "sides": [
+    [
+     "moxley"
+    ],
+    [
+     "punk"
+    ]
+   ],
+   "start": "2022-08",
+   "end": "2022-09",
+   "closing": "All Out 2022",
+   "summary": "Moxley wins in three minutes, Punk wins the rematch, and then the press conference."
+  },
+  {
+   "id": "f143",
+   "sides": [
+    [
+     "mjf"
+    ],
+    [
+     "moxley"
+    ]
+   ],
+   "start": "2022-10",
+   "end": "2022-11",
+   "closing": "Full Gear 2022",
+   "summary": "William Regal hands MJF the brass knuckles."
+  },
+  {
+   "id": "f144",
+   "sides": [
+    [
+     "hangman"
+    ],
+    [
+     "moxley"
+    ]
+   ],
+   "start": "2022-10",
+   "end": "2023-03",
+   "closing": "Revolution 2023, Texas Death match",
+   "summary": "A concussion and three matches."
+  },
+  {
+   "id": "f145",
+   "sides": [
+    [
+     "omega",
+     "bucks"
+    ],
+    [
+     "pac"
+    ]
+   ],
+   "start": "2022-11",
+   "end": "2023-01",
+   "closing": "Dynamite, 11 January 2023, ladder match",
+   "summary": "A best-of-seven series with Death Triangle for the trios titles."
+  },
+  {
+   "id": "f146",
+   "sides": [
+    [
+     "swerve"
+    ],
+    [
+     "lee"
+    ]
+   ],
+   "start": "2022-11",
+   "end": "2023-03",
+   "closing": "Dynamite",
+   "summary": "Swerve turns on Keith Lee and forms the Mogul Affiliates."
+  },
+  {
+   "id": "f147",
+   "sides": [
+    [
+     "joe"
+    ],
+    [
+     "wardlow"
+    ]
+   ],
+   "start": "2022-11",
+   "end": "2023-03",
+   "closing": "Dynamite, ladder match",
+   "summary": "Samoa Joe takes the TNT title from his partner."
+  },
+  {
+   "id": "f148",
+   "sides": [
+    [
+     "mjf"
+    ],
+    [
+     "danielson"
+    ]
+   ],
+   "start": "2023-01",
+   "end": "2023-03",
+   "closing": "Revolution 2023, sixty-minute Iron Man match",
+   "summary": "MJF wins in overtime."
+  },
+  {
+   "id": "f149",
+   "sides": [
+    [
+     "toni",
+     "saraya"
+    ],
+    [
+     "britt"
+    ]
+   ],
+   "start": "2023-01",
+   "end": "2023-05",
+   "closing": "Double or Nothing 2023",
+   "summary": "The Outcasts against the \"AEW originals\"."
+  },
+  {
+   "id": "f150",
+   "sides": [
+    [
+     "omega",
+     "bucks",
+     "hangman"
+    ],
+    [
+     "moxley",
+     "danielson",
+     "claudio",
+     "yuta"
+    ]
+   ],
+   "start": "2023-03",
+   "end": "2023-07",
+   "closing": "Blood and Guts 2023",
+   "summary": "The Elite against the Blackpool Combat Club, with Takeshita's turn in the middle."
+  },
+  {
+   "id": "f151",
+   "sides": [
+    [
+     "mjf"
+    ],
+    [
+     "darby"
+    ],
+    [
+     "sammy"
+    ],
+    [
+     "perry"
+    ]
+   ],
+   "start": "2023-04",
+   "end": "2023-05",
+   "closing": "Double or Nothing 2023",
+   "summary": "The four pillars match."
+  },
+  {
+   "id": "f152",
+   "sides": [
+    [
+     "omega"
+    ],
+    [
+     "ospreay"
+    ]
+   ],
+   "start": "2023-05",
+   "end": "2023-06",
+   "closing": "Forbidden Door 2023",
+   "summary": "Ospreay wins the rematch from Wrestle Kingdom 17."
+  },
+  {
+   "id": "f153",
+   "sides": [
+    [
+     "punk"
+    ],
+    [
+     "joe"
+    ]
+   ],
+   "start": "2023-07",
+   "end": "2023-08",
+   "closing": "All In 2023",
+   "summary": "Punk's last AEW match."
+  },
+  {
+   "id": "f154",
+   "sides": [
+    [
+     "omega"
+    ],
+    [
+     "takeshita"
+    ]
+   ],
+   "start": "2023-07",
+   "end": "2023-09",
+   "closing": "All Out 2023",
+   "summary": "Takeshita pins Omega three times in two months."
+  },
+  {
+   "id": "f155",
+   "sides": [
+    [
+     "mjf",
+     "cole"
+    ],
+    [
+     "ftr"
+    ]
+   ],
+   "start": "2023-07",
+   "end": "2023-08",
+   "closing": "All In 2023, pre-show",
+   "summary": "The double clothesline."
+  },
+  {
+   "id": "f156",
+   "sides": [
+    [
+     "mjf"
+    ],
+    [
+     "cole"
+    ]
+   ],
+   "start": "2023-08",
+   "end": "2023-08",
+   "closing": "All In 2023, Wembley Stadium",
+   "summary": "Friends in the main event."
+  },
+  {
+   "id": "f157",
+   "sides": [
+    [
+     "swerve"
+    ],
+    [
+     "hangman"
+    ]
+   ],
+   "start": "2023-08",
+   "end": "2023-11",
+   "closing": "Full Gear 2023, Texas Death match",
+   "summary": "Swerve breaks into Page's house."
+  },
+  {
+   "id": "f158",
+   "sides": [
+    [
+     "christian"
+    ],
+    [
+     "darby",
+     "sting"
+    ]
+   ],
+   "start": "2023-09",
+   "end": "2023-12",
+   "closing": "Full Gear 2023",
+   "summary": "Christian Cage and \"the Patriarchy\"."
+  },
+  {
+   "id": "f159",
+   "sides": [
+    [
+     "christian"
+    ],
+    [
+     "cope"
+    ]
+   ],
+   "start": "2023-10",
+   "end": "2024-03",
+   "closing": "Dynamite, 20 March 2024, I Quit",
+   "summary": "Adam Copeland arrives, and his best friend tells him to go away."
+  },
+  {
+   "id": "f160",
+   "sides": [
+    [
+     "mjf"
+    ],
+    [
+     "joe"
+    ]
+   ],
+   "start": "2023-11",
+   "end": "2023-12",
+   "closing": "Worlds End 2023",
+   "summary": "Samoa Joe ends the 406-day reign."
+  },
+  {
+   "id": "f161",
+   "sides": [
+    [
+     "cole"
+    ],
+    [
+     "mjf"
+    ]
+   ],
+   "start": "2023-12",
+   "end": "2024-12",
+   "closing": "Worlds End 2024",
+   "summary": "Cole is revealed as the Devil. Both were then injured, and the match waited a year."
+  },
+  {
+   "id": "f162",
+   "sides": [
+    [
+     "bucks"
+    ],
+    [
+     "darby",
+     "sting"
+    ]
+   ],
+   "start": "2024-01",
+   "end": "2024-03",
+   "closing": "Revolution 2024",
+   "summary": "Sting's retirement match."
+  },
+  {
+   "id": "f163",
+   "sides": [
+    [
+     "joe"
+    ],
+    [
+     "swerve"
+    ]
+   ],
+   "start": "2024-02",
+   "end": "2024-04",
+   "closing": "Dynasty 2024",
+   "summary": "Swerve Strickland wins the world title."
+  },
+  {
+   "id": "f164",
+   "sides": [
+    [
+     "ospreay"
+    ],
+    [
+     "danielson"
+    ]
+   ],
+   "start": "2024-03",
+   "end": "2024-04",
+   "closing": "Dynasty 2024",
+   "summary": "The match of the year."
+  },
+  {
+   "id": "f165",
+   "sides": [
+    [
+     "bucks",
+     "okada",
+     "perry"
+    ],
+    [
+     "ftr",
+     "danielson",
+     "darby",
+     "kingston"
+    ]
+   ],
+   "start": "2024-04",
+   "end": "2024-05",
+   "closing": "Double or Nothing 2024, Anarchy in the Arena",
+   "summary": "The Elite take the company from Tony Khan."
+  },
+  {
+   "id": "f166",
+   "sides": [
+    [
+     "swerve"
+    ],
+    [
+     "ospreay"
+    ]
+   ],
+   "start": "2024-06",
+   "end": "2024-06",
+   "closing": "Forbidden Door 2024",
+   "summary": "The champion against the International champion."
+  },
+  {
+   "id": "f167",
+   "sides": [
+    [
+     "mercedes"
+    ],
+    [
+     "willow"
+    ]
+   ],
+   "start": "2024-03",
+   "end": "2024-05",
+   "closing": "Double or Nothing 2024",
+   "summary": "Mercedes Mone's first AEW match and first title."
+  },
+  {
+   "id": "f168",
+   "sides": [
+    [
+     "willow"
+    ],
+    [
+     "statlander"
+    ]
+   ],
+   "start": "2024-05",
+   "end": "2024-09",
+   "closing": "All Out 2024, Chicago street fight",
+   "summary": "Statlander turns after Willow loses the title."
+  },
+  {
+   "id": "f169",
+   "sides": [
+    [
+     "toni"
+    ],
+    [
+     "mariah"
+    ]
+   ],
+   "start": "2024-07",
+   "end": "2025-03",
+   "closing": "Revolution 2025, Hollywood Ending",
+   "summary": "The understudy attacks the star with her own shoe."
+  },
+  {
+   "id": "f170",
+   "sides": [
+    [
+     "mjf"
+    ],
+    [
+     "ospreay"
+    ]
+   ],
+   "start": "2024-07",
+   "end": "2024-08",
+   "closing": "All In 2024",
+   "summary": "A sixty-minute match on Dynamite, then Wembley."
+  },
+  {
+   "id": "f171",
+   "sides": [
+    [
+     "mercedes"
+    ],
+    [
+     "britt"
+    ]
+   ],
+   "start": "2024-06",
+   "end": "2024-08",
+   "closing": "All In 2024",
+   "summary": "Britt Baker returns at Forbidden Door."
+  },
+  {
+   "id": "f172",
+   "sides": [
+    [
+     "swerve"
+    ],
+    [
+     "danielson"
+    ]
+   ],
+   "start": "2024-07",
+   "end": "2024-08",
+   "closing": "All In 2024",
+   "summary": "Danielson puts his career up and wins the title."
+  },
+  {
+   "id": "f173",
+   "sides": [
+    [
+     "swerve"
+    ],
+    [
+     "hangman"
+    ]
+   ],
+   "start": "2024-08",
+   "end": "2024-10",
+   "closing": "All Out 2024, cage match",
+   "summary": "Page burns down Swerve's childhood home."
+  },
+  {
+   "id": "f174",
+   "sides": [
+    [
+     "jericho"
+    ],
+    [
+     "joe"
+    ]
+   ],
+   "start": "2024-06",
+   "end": "2024-07",
+   "closing": "Dynamite, Stampede street fight",
+   "summary": "The Learning Tree against Joe, Hook, and Shibata."
+  },
+  {
+   "id": "f175",
+   "sides": [
+    [
+     "mjf"
+    ],
+    [
+     "joe"
+    ]
+   ],
+   "start": "2023-09",
+   "end": "2023-09",
+   "closing": "Dynamite Grand Slam 2023",
+   "summary": "An earlier defense at Arthur Ashe Stadium."
+  },
+  {
+   "id": "f176",
+   "sides": [
+    [
+     "moxley",
+     "claudio",
+     "pac"
+    ],
+    [
+     "danielson"
+    ]
+   ],
+   "start": "2024-09",
+   "end": "2024-10",
+   "closing": "WrestleDream 2024",
+   "summary": "The Blackpool Combat Club puts a bag over Danielson's head, and Moxley ends his full-time career."
+  },
+  {
+   "id": "f177",
+   "sides": [
+    [
+     "ospreay"
+    ],
+    [
+     "fletcher"
+    ]
+   ],
+   "start": "2024-10",
+   "end": "2025-03",
+   "closing": "Revolution 2025, cage match",
+   "summary": "Fletcher picks Don Callis over his friend."
+  },
+  {
+   "id": "f178",
+   "sides": [
+    [
+     "ospreay"
+    ],
+    [
+     "takeshita"
+    ]
+   ],
+   "start": "2024-10",
+   "end": "2024-11",
+   "closing": "Full Gear 2024",
+   "summary": "The International title changes hands at WrestleDream."
+  },
+  {
+   "id": "f179",
+   "sides": [
+    [
+     "moxley"
+    ],
+    [
+     "cassidy"
+    ]
+   ],
+   "start": "2024-10",
+   "end": "2024-11",
+   "closing": "Full Gear 2024",
+   "summary": "The first challenger to the Death Riders."
+  },
+  {
+   "id": "f180",
+   "sides": [
+    [
+     "swerve"
+    ],
+    [
+     "lashley"
+    ]
+   ],
+   "start": "2024-10",
+   "end": "2024-11",
+   "closing": "Full Gear 2024",
+   "summary": "The Hurt Syndicate arrives."
+  },
+  {
+   "id": "f181",
+   "sides": [
+    [
+     "moxley",
+     "claudio",
+     "pac",
+     "yuta"
+    ],
+    [
+     "darby",
+     "cassidy",
+     "hangman"
+    ]
+   ],
+   "start": "2024-10",
+   "end": "2024-12",
+   "closing": "Worlds End 2024",
+   "summary": "The locker room against the Death Riders."
+  },
+  {
+   "id": "f182",
+   "sides": [
+    [
+     "moxley"
+    ],
+    [
+     "cope"
+    ]
+   ],
+   "start": "2025-01",
+   "end": "2025-03",
+   "closing": "Revolution 2025",
+   "summary": "Rated FTR against the Death Riders."
+  },
+  {
+   "id": "f183",
+   "sides": [
+    [
+     "cope"
+    ],
+    [
+     "ftr"
+    ]
+   ],
+   "start": "2025-04",
+   "end": "2025-09",
+   "closing": "All Out 2025, with Christian Cage",
+   "summary": "FTR attack Copeland at Dynasty, and he comes back at All In."
+  },
+  {
+   "id": "f184",
+   "sides": [
+    [
+     "moxley"
+    ],
+    [
+     "swerve"
+    ]
+   ],
+   "start": "2025-03",
+   "end": "2025-04",
+   "closing": "Dynasty 2025",
+   "summary": "The Young Bucks return to save Moxley's title."
+  },
+  {
+   "id": "f185",
+   "sides": [
+    [
+     "omega"
+    ],
+    [
+     "okada"
+    ]
+   ],
+   "start": "2025-05",
+   "end": "2025-07",
+   "closing": "All In 2025",
+   "summary": "The fifth match, to unify the International and Continental titles."
+  },
+  {
+   "id": "f186",
+   "sides": [
+    [
+     "ospreay"
+    ],
+    [
+     "hangman"
+    ]
+   ],
+   "start": "2025-04",
+   "end": "2025-05",
+   "closing": "Double or Nothing 2025",
+   "summary": "The Owen Hart Cup final."
+  },
+  {
+   "id": "f187",
+   "sides": [
+    [
+     "moxley"
+    ],
+    [
+     "joe"
+    ]
+   ],
+   "start": "2025-04",
+   "end": "2025-05",
+   "closing": "Dynamite: Beach Break 2025, cage match",
+   "summary": "The Opps against the Death Riders."
+  },
+  {
+   "id": "f188",
+   "sides": [
+    [
+     "moxley"
+    ],
+    [
+     "hangman"
+    ]
+   ],
+   "start": "2025-05",
+   "end": "2025-07",
+   "closing": "All In 2025, Texas Death match",
+   "summary": "Hangman Page wins the world title back."
+  },
+  {
+   "id": "f189",
+   "sides": [
+    [
+     "mercedes"
+    ],
+    [
+     "toni"
+    ]
+   ],
+   "start": "2025-05",
+   "end": "2025-07",
+   "closing": "All In 2025",
+   "summary": "Toni Storm hands Mercedes Mone her first AEW loss."
+  },
+  {
+   "id": "f190",
+   "sides": [
+    [
+     "mjf"
+    ],
+    [
+     "lashley",
+     "mvp",
+     "shelton"
+    ]
+   ],
+   "start": "2025-06",
+   "end": "2025-07",
+   "closing": "Dynamite",
+   "summary": "The Hurt Syndicate votes MJF out."
+  }
+ ],
+ "betrayals": [
+  {
+   "a": "jey",
+   "b": "jimmy",
+   "date": "2023-08",
+   "months": 92,
+   "alliance": "The Usos",
+   "allianceId": "usos",
+   "feud": "f84",
+   "event": "Brother against brother.",
+   "fromStart": true
+  },
+  {
+   "a": "heyman",
+   "b": "roman",
+   "date": "2025-04",
+   "months": 57,
+   "alliance": "Roman Reigns and Paul Heyman",
+   "allianceId": "roman-heyman",
+   "feud": "f105",
+   "event": "Heyman sells out two clients for a third, and the Vision grows around him.",
+   "fromStart": false
+  },
+  {
+   "a": "luchasaurus",
+   "b": "perry",
+   "date": "2022-06",
+   "months": 38,
+   "alliance": "Jurassic Express",
+   "allianceId": "jurassic",
+   "feud": "f141",
+   "event": "Christian attacks his student and takes Luchasaurus with him.",
+   "fromStart": false
+  },
+  {
+   "a": "jey",
+   "b": "roman",
+   "date": "2023-05",
+   "months": 33,
+   "alliance": "The Bloodline",
+   "allianceId": "bloodline",
+   "feud": "f82",
+   "event": "Jey Uso pins Roman Reigns.",
+   "fromStart": false
+  },
+  {
+   "a": "danielson",
+   "b": "moxley",
+   "date": "2024-09",
+   "months": 31,
+   "alliance": "Blackpool Combat Club",
+   "allianceId": "bcc",
+   "feud": "f176",
+   "event": "The Blackpool Combat Club puts a bag over Danielson's head, and Moxley ends his full-time career.",
+   "fromStart": false
+  },
+  {
+   "a": "mjf",
+   "b": "wardlow",
+   "date": "2022-03",
+   "months": 29,
+   "alliance": "MJF and Wardlow",
+   "allianceId": "mjf-wardlow",
+   "feud": "f136",
+   "event": "The bodyguard earns his release with ten powerbombs.",
+   "fromStart": false
+  },
+  {
+   "a": "claudio",
+   "b": "danielson",
+   "date": "2024-09",
+   "months": 28,
+   "alliance": "Blackpool Combat Club",
+   "allianceId": "bcc",
+   "feud": "f176",
+   "event": "The Blackpool Combat Club puts a bag over Danielson's head, and Moxley ends his full-time career.",
+   "fromStart": false
+  },
+  {
+   "a": "balor",
+   "b": "priest",
+   "date": "2024-08",
+   "months": 27,
+   "alliance": "The Judgment Day",
+   "allianceId": "judgmentday",
+   "feud": "f94",
+   "event": "Balor costs Priest the world title.",
+   "fromStart": false
+  },
+  {
+   "a": "dominik",
+   "b": "rey",
+   "date": "2022-09",
+   "months": 26,
+   "alliance": "Rey and Dominik Mysterio",
+   "allianceId": "mysterios",
+   "feud": "f75",
+   "event": "The son attacks the father, who refuses to fight for six months.",
+   "fromStart": false
+  },
+  {
+   "a": "jimmy",
+   "b": "roman",
+   "date": "2023-05",
+   "months": 25,
+   "alliance": "The Bloodline",
+   "allianceId": "bloodline",
+   "feud": "f82",
+   "event": "Jey Uso pins Roman Reigns.",
+   "fromStart": false
+  },
+  {
+   "a": "lashley",
+   "b": "mvp",
+   "date": "2022-04",
+   "months": 24,
+   "alliance": "The Hurt Business",
+   "allianceId": "hurtbusiness",
+   "feud": "f70",
+   "event": "MVP swaps Lashley for a bigger client.",
+   "fromStart": false
+  },
+  {
+   "a": "dominik",
+   "b": "rhea",
+   "date": "2024-08",
+   "months": 24,
+   "alliance": "The Judgment Day",
+   "allianceId": "judgmentday",
+   "feud": "f95",
+   "event": "Dominik chooses Liv Morgan at SummerSlam.",
+   "fromStart": false
+  },
+  {
+   "a": "bayley",
+   "b": "iyo",
+   "date": "2024-02",
+   "months": 20,
+   "alliance": "Damage CTRL",
+   "allianceId": "damagectrl",
+   "feud": "f90",
+   "event": "Bayley hears Damage CTRL laughing at her, and wins the Rumble and the title.",
+   "fromStart": false
+  },
+  {
+   "a": "hangman",
+   "b": "omega",
+   "date": "2020-09",
+   "months": 17,
+   "alliance": "Kenny Omega and Hangman Page",
+   "allianceId": "hangman-omega",
+   "feud": "f120",
+   "event": "The eliminator final between the former tag champions.",
+   "fromStart": false
+  },
+  {
+   "a": "aj",
+   "b": "omos",
+   "date": "2021-12",
+   "months": 15,
+   "alliance": "AJ Styles and Omos",
+   "allianceId": "aj-omos",
+   "feud": "f67",
+   "event": "Omos walks out on the team.",
+   "fromStart": false
+  },
+  {
+   "a": "harper",
+   "b": "wyatt",
+   "date": "2017-01",
+   "months": 13,
+   "alliance": "The Wyatt Family",
+   "allianceId": "wyatts",
+   "feud": "f14",
+   "event": "Harper is pushed out as Orton takes his place.",
+   "fromStart": true
+  },
+  {
+   "a": "bayley",
+   "b": "mercedes",
+   "date": "2020-09",
+   "months": 13,
+   "alliance": "Sasha Banks and Bayley",
+   "allianceId": "bosshug",
+   "feud": "f54",
+   "event": "Bayley attacks her partner and ends the Golden Role Models.",
+   "fromStart": false
+  },
+  {
+   "a": "fatu",
+   "b": "solo",
+   "date": "2025-06",
+   "months": 13,
+   "alliance": "Solo Sikoa's Bloodline",
+   "allianceId": "bloodline2",
+   "feud": "f108",
+   "event": "\"I love you, Solo. But I'm not doing this any more.\"",
+   "fromStart": false
+  },
+  {
+   "a": "ospreay",
+   "b": "takeshita",
+   "date": "2024-10",
+   "months": 12,
+   "alliance": "The Don Callis Family",
+   "allianceId": "callis",
+   "feud": "f178",
+   "event": "The International title changes hands at WrestleDream.",
+   "fromStart": false
+  },
+  {
+   "a": "fletcher",
+   "b": "ospreay",
+   "date": "2024-10",
+   "months": 12,
+   "alliance": "The Don Callis Family",
+   "allianceId": "callis",
+   "feud": "f177",
+   "event": "Fletcher picks Don Callis over his friend.",
+   "fromStart": false
+  },
+  {
+   "a": "christian",
+   "b": "perry",
+   "date": "2022-06",
+   "months": 11,
+   "alliance": "Christian Cage and Jungle Boy",
+   "allianceId": "christian-jb",
+   "feud": "f141",
+   "event": "Christian attacks his student and takes Luchasaurus with him.",
+   "fromStart": false
+  },
+  {
+   "a": "becky",
+   "b": "charlotte",
+   "date": "2018-08",
+   "months": 10,
+   "alliance": "Becky Lynch and Charlotte Flair",
+   "allianceId": "becky-charlotte",
+   "feud": "f33",
+   "event": "Becky Lynch stops being the friend who loses.",
+   "fromStart": false
+  },
+  {
+   "a": "murphy",
+   "b": "seth",
+   "date": "2020-10",
+   "months": 10,
+   "alliance": "Seth Rollins's disciples",
+   "allianceId": "messiah",
+   "feud": "f53",
+   "event": "The disciple sides with the Mysterio family.",
+   "fromStart": false
+  },
+  {
+   "a": "jey",
+   "b": "solo",
+   "date": "2023-05",
+   "months": 10,
+   "alliance": "The Bloodline",
+   "allianceId": "bloodline",
+   "feud": "f82",
+   "event": "Jey Uso pins Roman Reigns.",
+   "fromStart": false
+  },
+  {
+   "a": "drew",
+   "b": "ziggler",
+   "date": "2018-12",
+   "months": 9,
+   "alliance": "Dolph Ziggler and Drew McIntyre",
+   "allianceId": "drew-dolph",
+   "feud": "f36",
+   "event": "McIntyre is finished with his partner.",
+   "fromStart": false
+  },
+  {
+   "a": "jimmy",
+   "b": "solo",
+   "date": "2023-05",
+   "months": 9,
+   "alliance": "The Bloodline",
+   "allianceId": "bloodline",
+   "feud": "f82",
+   "event": "Jey Uso pins Roman Reigns.",
+   "fromStart": false
+  },
+  {
+   "a": "mariah",
+   "b": "toni",
+   "date": "2024-07",
+   "months": 9,
+   "alliance": "Toni Storm and Mariah May",
+   "allianceId": "toni-mariah",
+   "feud": "f169",
+   "event": "The understudy attacks the star with her own shoe.",
+   "fromStart": false
+  },
+  {
+   "a": "hhh",
+   "b": "seth",
+   "date": "2016-08",
+   "months": 8,
+   "alliance": "The Authority",
+   "allianceId": "authority",
+   "feud": "f11",
+   "event": "Rollins against the man who made him and dropped him.",
+   "fromStart": true
+  },
+  {
+   "a": "jericho",
+   "b": "ko",
+   "date": "2017-02",
+   "months": 8,
+   "alliance": "Chris Jericho and Kevin Owens",
+   "allianceId": "jeriko",
+   "feud": "f12",
+   "event": "The Festival of Friendship ends with Jericho through the screen.",
+   "fromStart": false
+  },
+  {
+   "a": "statlander",
+   "b": "willow",
+   "date": "2024-05",
+   "months": 8,
+   "alliance": "Willow Nightingale and Kris Statlander",
+   "allianceId": "willow-stat",
+   "feud": "f168",
+   "event": "Statlander turns after Willow loses the title.",
+   "fromStart": false
+  },
+  {
+   "a": "lee",
+   "b": "swerve",
+   "date": "2022-11",
+   "months": 7,
+   "alliance": "Swerve in Our Glory",
+   "allianceId": "swerve-lee",
+   "feud": "f146",
+   "event": "Swerve turns on Keith Lee and forms the Mogul Affiliates.",
+   "fromStart": false
+  },
+  {
+   "a": "cole",
+   "b": "mjf",
+   "date": "2023-12",
+   "months": 7,
+   "alliance": "Better Than You Bay Bay",
+   "allianceId": "mjf-cole",
+   "feud": "f161",
+   "event": "Cole is revealed as the Devil. Both were then injured, and the match waited a year.",
+   "fromStart": false
+  },
+  {
+   "a": "cody",
+   "b": "mjf",
+   "date": "2019-11",
+   "months": 6,
+   "alliance": "Cody Rhodes and MJF",
+   "allianceId": "cody-mjf",
+   "feud": "f112",
+   "event": "Ten lashes, a cage match with Wardlow, and a loss.",
+   "fromStart": false
+  },
+  {
+   "a": "heyman",
+   "b": "punk",
+   "date": "2025-04",
+   "months": 6,
+   "alliance": "CM Punk and Paul Heyman",
+   "allianceId": "punk-heyman",
+   "feud": "f105",
+   "event": "Heyman sells out two clients for a third, and the Vision grows around him.",
+   "fromStart": false
+  },
+  {
+   "a": "orton",
+   "b": "wyatt",
+   "date": "2017-02",
+   "months": 5,
+   "alliance": "The Wyatt Family",
+   "allianceId": "wyatts",
+   "feud": "f13",
+   "event": "Orton joins the family in order to destroy it.",
+   "fromStart": false
+  },
+  {
+   "a": "miz",
+   "b": "shane",
+   "date": "2019-03",
+   "months": 5,
+   "alliance": "The Miz and Shane McMahon",
+   "allianceId": "miz-shane",
+   "feud": "f40",
+   "event": "Shane McMahon turns on his partner in front of the Miz's father.",
+   "fromStart": false
+  },
+  {
+   "a": "jericho",
+   "b": "mjf",
+   "date": "2021-03",
+   "months": 5,
+   "alliance": "The Inner Circle",
+   "allianceId": "innercircle",
+   "feud": "f124",
+   "event": "MJF builds the Pinnacle inside the Inner Circle, then Blood and Guts and Stadium Stampede.",
+   "fromStart": false
+  },
+  {
+   "a": "jericho",
+   "b": "wardlow",
+   "date": "2021-03",
+   "months": 5,
+   "alliance": "The Inner Circle",
+   "allianceId": "innercircle",
+   "feud": "f124",
+   "event": "MJF builds the Pinnacle inside the Inner Circle, then Blood and Guts and Stadium Stampede.",
+   "fromStart": false
+  },
+  {
+   "a": "mjf",
+   "b": "sammy",
+   "date": "2021-03",
+   "months": 5,
+   "alliance": "The Inner Circle",
+   "allianceId": "innercircle",
+   "feud": "f124",
+   "event": "MJF builds the Pinnacle inside the Inner Circle, then Blood and Guts and Stadium Stampede.",
+   "fromStart": false
+  },
+  {
+   "a": "sammy",
+   "b": "wardlow",
+   "date": "2021-03",
+   "months": 5,
+   "alliance": "The Inner Circle",
+   "allianceId": "innercircle",
+   "feud": "f124",
+   "event": "MJF builds the Pinnacle inside the Inner Circle, then Blood and Guts and Stadium Stampede.",
+   "fromStart": false
+  },
+  {
+   "a": "roman",
+   "b": "sami",
+   "date": "2023-01",
+   "months": 5,
+   "alliance": "The Bloodline",
+   "allianceId": "bloodline",
+   "feud": "f77",
+   "event": "The Honorary Uce picks Kevin Owens over the Tribal Chief.",
+   "fromStart": false
+  },
+  {
+   "a": "jey",
+   "b": "sami",
+   "date": "2023-02",
+   "months": 5,
+   "alliance": "The Bloodline",
+   "allianceId": "bloodline",
+   "feud": "f78",
+   "event": "Zayn and Owens end the Usos' 622-day reign.",
+   "fromStart": false
+  },
+  {
+   "a": "jimmy",
+   "b": "sami",
+   "date": "2023-02",
+   "months": 5,
+   "alliance": "The Bloodline",
+   "allianceId": "bloodline",
+   "feud": "f78",
+   "event": "Zayn and Owens end the Usos' 622-day reign.",
+   "fromStart": false
+  },
+  {
+   "a": "cope",
+   "b": "ftr",
+   "date": "2025-04",
+   "months": 5,
+   "alliance": "Rated FTR",
+   "allianceId": "ratedftr",
+   "feud": "f183",
+   "event": "FTR attack Copeland at Dynasty, and he comes back at All In.",
+   "fromStart": false
+  },
+  {
+   "a": "harper",
+   "b": "orton",
+   "date": "2017-01",
+   "months": 4,
+   "alliance": "The Wyatt Family",
+   "allianceId": "wyatts",
+   "feud": "f14",
+   "event": "Harper is pushed out as Orton takes his place.",
+   "fromStart": false
+  },
+  {
+   "a": "lashley",
+   "b": "mjf",
+   "date": "2025-06",
+   "months": 4,
+   "alliance": "The Hurt Syndicate",
+   "allianceId": "hurtsyndicate",
+   "feud": "f190",
+   "event": "The Hurt Syndicate votes MJF out.",
+   "fromStart": false
+  },
+  {
+   "a": "mjf",
+   "b": "mvp",
+   "date": "2025-06",
+   "months": 4,
+   "alliance": "The Hurt Syndicate",
+   "allianceId": "hurtsyndicate",
+   "feud": "f190",
+   "event": "The Hurt Syndicate votes MJF out.",
+   "fromStart": false
+  },
+  {
+   "a": "mjf",
+   "b": "shelton",
+   "date": "2025-06",
+   "months": 4,
+   "alliance": "The Hurt Syndicate",
+   "allianceId": "hurtsyndicate",
+   "feud": "f190",
+   "event": "The Hurt Syndicate votes MJF out.",
+   "fromStart": false
+  },
+  {
+   "a": "moxley",
+   "b": "seth",
+   "date": "2018-10",
+   "months": 3,
+   "alliance": "The Shield",
+   "allianceId": "shield",
+   "feud": "f35",
+   "event": "Ambrose turns the night Roman Reigns leaves, and takes the Intercontinental title.",
+   "fromStart": false
+  },
+  {
+   "a": "cope",
+   "b": "priest",
+   "date": "2022-06",
+   "months": 3,
+   "alliance": "The Judgment Day",
+   "allianceId": "judgmentday",
+   "feud": "f73",
+   "event": "Edge against the group that he founded.",
+   "fromStart": false
+  },
+  {
+   "a": "heyman",
+   "b": "jey",
+   "date": "2025-04",
+   "months": 3,
+   "alliance": "The original Bloodline",
+   "allianceId": "ogbloodline",
+   "feud": "f105",
+   "event": "Heyman sells out two clients for a third, and the Vision grows around him.",
+   "fromStart": false
+  },
+  {
+   "a": "cope",
+   "b": "rhea",
+   "date": "2022-06",
+   "months": 2,
+   "alliance": "The Judgment Day",
+   "allianceId": "judgmentday",
+   "feud": "f73",
+   "event": "Edge against the group that he founded.",
+   "fromStart": false
+  },
+  {
+   "a": "balor",
+   "b": "cope",
+   "date": "2022-06",
+   "months": 1,
+   "alliance": "The Judgment Day",
+   "allianceId": "judgmentday",
+   "feud": "f73",
+   "event": "Edge against the group that he founded.",
+   "fromStart": false
+  }
+ ]
+}

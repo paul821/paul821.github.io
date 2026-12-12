@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thinkers</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1>Thinkers</h1>
+    <p class="sub">Philosophers and psychologists, who shaped whom, and whose positions match yours</p>
+  </div>
+  <div class="controls">
+    <div class="seg" role="group" aria-label="Screen">
+      <button type="button" data-view="network" class="on">Network</button>
+      <button type="button" data-view="tree">Decision tree</button>
+    </div>
+    <label class="search">
+      <span class="vh">Find a thinker</span>
+      <input id="search" list="thinker-list" placeholder="Find a thinker" autocomplete="off">
+      <datalist id="thinker-list"></datalist>
+    </label>
+  </div>
+</header>
+
+<main class="layout">
+  <section class="stage" id="network">
+    <p class="note" id="mark-note" hidden></p>
+    <svg id="net" role="img" aria-label="Thinkers by birth year and school, joined by lines for teaching, influence, and argument"></svg>
+    <div class="legend" id="legend"></div>
+    <p class="note">Birth year runs left to right, and the scale is compressed before 1560. Click a thinker to see their
+    positions and links. The card gives the basis for each line.</p>
+  </section>
+
+  <section class="stage tree" id="tree" hidden>
+    <div class="path">
+      <h3>Your path</h3>
+      <ol id="path-list"></ol>
+      <button type="button" id="restart" class="plain">Start over</button>
+    </div>
+    <div class="ask" id="ask"></div>
+  </section>
+
+  <aside class="card" id="card" aria-live="polite"></aside>
+</main>
+
+<footer class="foot">
+  <p>Each position is one reading of the thinker and names the work it rests on. The table was written from memory of
+  those works and has not yet been checked against them page by page, so treat a surprising cell as a prompt to open
+  the source. A thinker with no recorded position on a question stays in every branch of it.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+<script src="app.js"></script>
+</body>
+</html>

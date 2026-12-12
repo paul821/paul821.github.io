@@ -1,0 +1,1316 @@
+{
+ "schools": [
+  {
+   "id": "greek",
+   "label": "Greek and Roman"
+  },
+  {
+   "id": "east",
+   "label": "Indian and Chinese"
+  },
+  {
+   "id": "christian",
+   "label": "Christian"
+  },
+  {
+   "id": "rational",
+   "label": "Rationalism"
+  },
+  {
+   "id": "empirical",
+   "label": "Empiricism"
+  },
+  {
+   "id": "critique",
+   "label": "Critics of society"
+  },
+  {
+   "id": "idealism",
+   "label": "German idealism"
+  },
+  {
+   "id": "utilitarian",
+   "label": "Utilitarianism"
+  },
+  {
+   "id": "existential",
+   "label": "Existentialism and phenomenology"
+  },
+  {
+   "id": "pragmatism",
+   "label": "Pragmatism"
+  },
+  {
+   "id": "analytic",
+   "label": "Analytic philosophy"
+  },
+  {
+   "id": "cogpsy",
+   "label": "Experimental and cognitive psychology"
+  },
+  {
+   "id": "psychoanalysis",
+   "label": "Psychoanalysis"
+  },
+  {
+   "id": "behaviorism",
+   "label": "Behaviorism"
+  },
+  {
+   "id": "humanistic",
+   "label": "Humanistic psychology"
+  }
+ ],
+ "thinkers": [
+  {
+   "id": "plato",
+   "name": "Plato",
+   "short": "Plato",
+   "born": -428,
+   "died": -348,
+   "approx": true,
+   "school": "greek",
+   "field": "phil",
+   "summary": "He held that the changing world we see is a copy of unchanging Forms, which only reason can grasp.",
+   "works": [
+    {
+     "title": "Apology",
+     "entry": true
+    },
+    {
+     "title": "Republic",
+     "entry": false
+    },
+    {
+     "title": "Phaedo",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "aristotle",
+   "name": "Aristotle",
+   "short": "Aristotle",
+   "born": -384,
+   "died": -322,
+   "approx": false,
+   "school": "greek",
+   "field": "phil",
+   "summary": "He founded logic and biology as disciplines and held that a good life is the exercise of the virtues.",
+   "works": [
+    {
+     "title": "Nicomachean Ethics, Books I-II",
+     "entry": true
+    },
+    {
+     "title": "Politics",
+     "entry": false
+    },
+    {
+     "title": "Metaphysics",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "epicurus",
+   "name": "Epicurus",
+   "short": "Epicurus",
+   "born": -341,
+   "died": -270,
+   "approx": false,
+   "school": "greek",
+   "field": "phil",
+   "summary": "He taught that the world is atoms and void, and that the goal of life is freedom from pain and fear.",
+   "works": [
+    {
+     "title": "Letter to Menoeceus",
+     "entry": true
+    },
+    {
+     "title": "Principal Doctrines",
+     "entry": false
+    },
+    {
+     "title": "Letter to Herodotus",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "epictetus",
+   "name": "Epictetus",
+   "short": "Epictetus",
+   "born": 50,
+   "died": 135,
+   "approx": true,
+   "school": "greek",
+   "field": "phil",
+   "summary": "A freed slave and Stoic teacher who divided things into those that are up to us and those that are not.",
+   "works": [
+    {
+     "title": "Enchiridion",
+     "entry": true
+    },
+    {
+     "title": "Discourses",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "buddha",
+   "name": "The Buddha",
+   "short": "Buddha",
+   "born": -480,
+   "died": -400,
+   "approx": true,
+   "school": "east",
+   "field": "phil",
+   "summary": "He taught that suffering comes from craving and ends when craving ends.",
+   "works": [
+    {
+     "title": "Dhammapada",
+     "entry": true
+    },
+    {
+     "title": "Setting in Motion the Wheel of the Dhamma (Samyutta Nikaya 56.11)",
+     "entry": false
+    },
+    {
+     "title": "Discourse on the Not-Self Characteristic (Samyutta Nikaya 22.59)",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "confucius",
+   "name": "Confucius",
+   "short": "Confucius",
+   "born": -551,
+   "died": -479,
+   "approx": false,
+   "school": "east",
+   "field": "phil",
+   "summary": "He taught that social order rests on cultivated character and on the proper conduct of family and ritual roles.",
+   "works": [
+    {
+     "title": "Analects",
+     "entry": true
+    }
+   ]
+  },
+  {
+   "id": "mencius",
+   "name": "Mencius",
+   "short": "Mencius",
+   "born": -372,
+   "died": -289,
+   "approx": true,
+   "school": "east",
+   "field": "phil",
+   "summary": "He argued that human nature is good and that a ruler's first duty is the people's livelihood.",
+   "works": [
+    {
+     "title": "Mencius, 2A6 and 6A",
+     "entry": true
+    }
+   ]
+  },
+  {
+   "id": "augustine",
+   "name": "Augustine",
+   "short": "Augustine",
+   "born": 354,
+   "died": 430,
+   "approx": false,
+   "school": "christian",
+   "field": "phil",
+   "summary": "He joined Platonism to Christian doctrine and wrote the first autobiography of an inner life.",
+   "works": [
+    {
+     "title": "Confessions",
+     "entry": true
+    },
+    {
+     "title": "City of God",
+     "entry": false
+    },
+    {
+     "title": "On Free Choice of the Will",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "aquinas",
+   "name": "Thomas Aquinas",
+   "short": "Aquinas",
+   "born": 1225,
+   "died": 1274,
+   "approx": true,
+   "school": "christian",
+   "field": "phil",
+   "summary": "He joined Aristotle's philosophy to Christian theology in a single system.",
+   "works": [
+    {
+     "title": "Summa Theologiae I, question 2 (the five ways)",
+     "entry": true
+    },
+    {
+     "title": "Summa Theologiae I-II, questions 90-97 (on law)",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "hobbes",
+   "name": "Thomas Hobbes",
+   "short": "Hobbes",
+   "born": 1588,
+   "died": 1679,
+   "approx": false,
+   "school": "empirical",
+   "field": "phil",
+   "summary": "He argued that people escape a war of all against all by handing power to a sovereign.",
+   "works": [
+    {
+     "title": "Leviathan, chapters 13-17",
+     "entry": true
+    },
+    {
+     "title": "Leviathan",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "descartes",
+   "name": "Rene Descartes",
+   "short": "Descartes",
+   "born": 1596,
+   "died": 1650,
+   "approx": false,
+   "school": "rational",
+   "field": "phil",
+   "summary": "He doubted everything he could, found his own thinking certain, and separated mind from body.",
+   "works": [
+    {
+     "title": "Meditations on First Philosophy",
+     "entry": true
+    },
+    {
+     "title": "Discourse on Method",
+     "entry": false
+    },
+    {
+     "title": "The Passions of the Soul",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "spinoza",
+   "name": "Baruch Spinoza",
+   "short": "Spinoza",
+   "born": 1632,
+   "died": 1677,
+   "approx": false,
+   "school": "rational",
+   "field": "phil",
+   "summary": "He identified God with nature and derived an ethics from that in geometric order.",
+   "works": [
+    {
+     "title": "Ethics, Appendix to Part I",
+     "entry": true
+    },
+    {
+     "title": "Ethics",
+     "entry": false
+    },
+    {
+     "title": "Theological-Political Treatise",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "locke",
+   "name": "John Locke",
+   "short": "Locke",
+   "born": 1632,
+   "died": 1704,
+   "approx": false,
+   "school": "empirical",
+   "field": "phil",
+   "summary": "He traced every idea to experience and argued that government rests on consent.",
+   "works": [
+    {
+     "title": "Second Treatise of Government",
+     "entry": true
+    },
+    {
+     "title": "An Essay Concerning Human Understanding",
+     "entry": false
+    },
+    {
+     "title": "Some Thoughts Concerning Education",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "leibniz",
+   "name": "Gottfried Wilhelm Leibniz",
+   "short": "Leibniz",
+   "born": 1646,
+   "died": 1716,
+   "approx": false,
+   "school": "rational",
+   "field": "phil",
+   "summary": "He co-invented the calculus and held that the world is made of mind-like units in pre-established harmony.",
+   "works": [
+    {
+     "title": "Monadology",
+     "entry": true
+    },
+    {
+     "title": "Discourse on Metaphysics",
+     "entry": false
+    },
+    {
+     "title": "New Essays on Human Understanding",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "berkeley",
+   "name": "George Berkeley",
+   "short": "Berkeley",
+   "born": 1685,
+   "died": 1753,
+   "approx": false,
+   "school": "empirical",
+   "field": "phil",
+   "summary": "He denied that matter exists apart from being perceived.",
+   "works": [
+    {
+     "title": "Three Dialogues between Hylas and Philonous",
+     "entry": true
+    },
+    {
+     "title": "A Treatise Concerning the Principles of Human Knowledge",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "hume",
+   "name": "David Hume",
+   "short": "Hume",
+   "born": 1711,
+   "died": 1776,
+   "approx": false,
+   "school": "empirical",
+   "field": "phil",
+   "summary": "He argued that our beliefs about cause, self, and morality rest on habit and feeling.",
+   "works": [
+    {
+     "title": "An Enquiry Concerning Human Understanding",
+     "entry": true
+    },
+    {
+     "title": "A Treatise of Human Nature",
+     "entry": false
+    },
+    {
+     "title": "Dialogues Concerning Natural Religion",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "rousseau",
+   "name": "Jean-Jacques Rousseau",
+   "short": "Rousseau",
+   "born": 1712,
+   "died": 1778,
+   "approx": false,
+   "school": "critique",
+   "field": "phil",
+   "summary": "He argued that society corrupts naturally good people and that legitimate law expresses a general will.",
+   "works": [
+    {
+     "title": "Discourse on the Origin of Inequality",
+     "entry": true
+    },
+    {
+     "title": "The Social Contract",
+     "entry": false
+    },
+    {
+     "title": "Emile",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "kant",
+   "name": "Immanuel Kant",
+   "short": "Kant",
+   "born": 1724,
+   "died": 1804,
+   "approx": false,
+   "school": "idealism",
+   "field": "phil",
+   "summary": "He argued that the mind gives experience its structure and that morality is a law reason gives itself.",
+   "works": [
+    {
+     "title": "Groundwork of the Metaphysics of Morals",
+     "entry": true
+    },
+    {
+     "title": "Prolegomena to Any Future Metaphysics",
+     "entry": false
+    },
+    {
+     "title": "Critique of Pure Reason",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "bentham",
+   "name": "Jeremy Bentham",
+   "short": "Bentham",
+   "born": 1748,
+   "died": 1832,
+   "approx": false,
+   "school": "utilitarian",
+   "field": "phil",
+   "summary": "He founded utilitarianism, which judges every act and law by the happiness it produces.",
+   "works": [
+    {
+     "title": "An Introduction to the Principles of Morals and Legislation, chapters 1-4",
+     "entry": true
+    },
+    {
+     "title": "A Fragment on Government",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "hegel",
+   "name": "Georg Wilhelm Friedrich Hegel",
+   "short": "Hegel",
+   "born": 1770,
+   "died": 1831,
+   "approx": false,
+   "school": "idealism",
+   "field": "phil",
+   "summary": "He described reality and history as one process in which mind comes to know itself.",
+   "works": [
+    {
+     "title": "Lectures on the Philosophy of History, Introduction",
+     "entry": true
+    },
+    {
+     "title": "Phenomenology of Spirit",
+     "entry": false
+    },
+    {
+     "title": "Elements of the Philosophy of Right",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "schopenhauer",
+   "name": "Arthur Schopenhauer",
+   "short": "Schopenhauer",
+   "born": 1788,
+   "died": 1860,
+   "approx": false,
+   "school": "idealism",
+   "field": "phil",
+   "summary": "He held that a blind will underlies the world, and that life is therefore mostly suffering.",
+   "works": [
+    {
+     "title": "On the Suffering of the World (Parerga and Paralipomena II)",
+     "entry": true
+    },
+    {
+     "title": "The World as Will and Representation",
+     "entry": false
+    },
+    {
+     "title": "On the Freedom of the Will",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "mill",
+   "name": "John Stuart Mill",
+   "short": "Mill",
+   "born": 1806,
+   "died": 1873,
+   "approx": false,
+   "school": "utilitarian",
+   "field": "phil",
+   "summary": "He refined utilitarianism and gave the standard defense of individual liberty.",
+   "works": [
+    {
+     "title": "On Liberty",
+     "entry": true
+    },
+    {
+     "title": "Utilitarianism",
+     "entry": false
+    },
+    {
+     "title": "The Subjection of Women",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "kierkegaard",
+   "name": "Soren Kierkegaard",
+   "short": "Kierkegaard",
+   "born": 1813,
+   "died": 1855,
+   "approx": false,
+   "school": "existential",
+   "field": "phil",
+   "summary": "He put the single person and the choice of how to live at the center of philosophy.",
+   "works": [
+    {
+     "title": "Fear and Trembling",
+     "entry": true
+    },
+    {
+     "title": "Either/Or",
+     "entry": false
+    },
+    {
+     "title": "The Sickness unto Death",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "marx",
+   "name": "Karl Marx",
+   "short": "Marx",
+   "born": 1818,
+   "died": 1883,
+   "approx": false,
+   "school": "critique",
+   "field": "phil",
+   "summary": "He explained history as a sequence of class struggles driven by how a society produces.",
+   "works": [
+    {
+     "title": "The Communist Manifesto",
+     "entry": true
+    },
+    {
+     "title": "Theses on Feuerbach",
+     "entry": false
+    },
+    {
+     "title": "Capital, volume 1",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "nietzsche",
+   "name": "Friedrich Nietzsche",
+   "short": "Nietzsche",
+   "born": 1844,
+   "died": 1900,
+   "approx": false,
+   "school": "existential",
+   "field": "phil",
+   "summary": "He attacked Christian morality as a morality of resentment and asked what values could replace it.",
+   "works": [
+    {
+     "title": "On the Genealogy of Morality",
+     "entry": true
+    },
+    {
+     "title": "Beyond Good and Evil",
+     "entry": false
+    },
+    {
+     "title": "The Gay Science",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "peirce",
+   "name": "Charles Sanders Peirce",
+   "short": "Peirce",
+   "born": 1839,
+   "died": 1914,
+   "approx": false,
+   "school": "pragmatism",
+   "field": "phil",
+   "summary": "He founded pragmatism and the modern theory of signs.",
+   "works": [
+    {
+     "title": "How to Make Our Ideas Clear (1878)",
+     "entry": true
+    },
+    {
+     "title": "The Fixation of Belief (1877)",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "james",
+   "name": "William James",
+   "short": "James",
+   "born": 1842,
+   "died": 1910,
+   "approx": false,
+   "school": "pragmatism",
+   "field": "both",
+   "summary": "He wrote the founding American textbook of psychology and made pragmatism a public philosophy.",
+   "works": [
+    {
+     "title": "The Will to Believe (1896)",
+     "entry": true
+    },
+    {
+     "title": "The Principles of Psychology",
+     "entry": false
+    },
+    {
+     "title": "Pragmatism",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "wundt",
+   "name": "Wilhelm Wundt",
+   "short": "Wundt",
+   "born": 1832,
+   "died": 1920,
+   "approx": false,
+   "school": "cogpsy",
+   "field": "psych",
+   "summary": "He opened the first psychology laboratory, in Leipzig in 1879.",
+   "works": [
+    {
+     "title": "Outlines of Psychology (1896)",
+     "entry": true
+    },
+    {
+     "title": "Principles of Physiological Psychology",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "pavlov",
+   "name": "Ivan Pavlov",
+   "short": "Pavlov",
+   "born": 1849,
+   "died": 1936,
+   "approx": false,
+   "school": "behaviorism",
+   "field": "psych",
+   "summary": "He discovered the conditioned reflex while studying digestion in dogs.",
+   "works": [
+    {
+     "title": "Conditioned Reflexes (1927), Lecture I",
+     "entry": true
+    }
+   ]
+  },
+  {
+   "id": "freud",
+   "name": "Sigmund Freud",
+   "short": "Freud",
+   "born": 1856,
+   "died": 1939,
+   "approx": false,
+   "school": "psychoanalysis",
+   "field": "psych",
+   "summary": "He founded psychoanalysis on the claim that repressed wishes shape thought and behavior.",
+   "works": [
+    {
+     "title": "Five Lectures on Psycho-Analysis (1910)",
+     "entry": true
+    },
+    {
+     "title": "The Interpretation of Dreams",
+     "entry": false
+    },
+    {
+     "title": "Civilization and Its Discontents",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "jung",
+   "name": "Carl Jung",
+   "short": "Jung",
+   "born": 1875,
+   "died": 1961,
+   "approx": false,
+   "school": "psychoanalysis",
+   "field": "psych",
+   "summary": "He proposed a collective unconscious of inherited patterns and described life as a process of individuation.",
+   "works": [
+    {
+     "title": "Modern Man in Search of a Soul",
+     "entry": true
+    },
+    {
+     "title": "The Archetypes and the Collective Unconscious",
+     "entry": false
+    },
+    {
+     "title": "Memories, Dreams, Reflections",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "watson",
+   "name": "John B. Watson",
+   "short": "Watson",
+   "born": 1878,
+   "died": 1958,
+   "approx": false,
+   "school": "behaviorism",
+   "field": "psych",
+   "summary": "He founded behaviorism with a 1913 manifesto against the study of consciousness.",
+   "works": [
+    {
+     "title": "Psychology as the Behaviorist Views It (1913)",
+     "entry": true
+    },
+    {
+     "title": "Behaviorism (1924)",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "skinner",
+   "name": "B. F. Skinner",
+   "short": "Skinner",
+   "born": 1904,
+   "died": 1990,
+   "approx": false,
+   "school": "behaviorism",
+   "field": "psych",
+   "summary": "He showed how consequences shape behavior and argued that the same holds for all human conduct.",
+   "works": [
+    {
+     "title": "Beyond Freedom and Dignity",
+     "entry": true
+    },
+    {
+     "title": "Science and Human Behavior",
+     "entry": false
+    },
+    {
+     "title": "Walden Two",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "piaget",
+   "name": "Jean Piaget",
+   "short": "Piaget",
+   "born": 1896,
+   "died": 1980,
+   "approx": false,
+   "school": "cogpsy",
+   "field": "psych",
+   "summary": "He described how children's thinking develops through a fixed order of stages.",
+   "works": [
+    {
+     "title": "Six Psychological Studies",
+     "entry": true
+    },
+    {
+     "title": "The Child's Conception of the World",
+     "entry": false
+    },
+    {
+     "title": "Genetic Epistemology",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "vygotsky",
+   "name": "Lev Vygotsky",
+   "short": "Vygotsky",
+   "born": 1896,
+   "died": 1934,
+   "approx": false,
+   "school": "cogpsy",
+   "field": "psych",
+   "summary": "He argued that higher mental functions start as social interaction and are then taken inside.",
+   "works": [
+    {
+     "title": "Mind in Society, chapters 4 and 6",
+     "entry": true
+    },
+    {
+     "title": "Thought and Language",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "rogers",
+   "name": "Carl Rogers",
+   "short": "Rogers",
+   "born": 1902,
+   "died": 1987,
+   "approx": false,
+   "school": "humanistic",
+   "field": "psych",
+   "summary": "He founded client-centered therapy on the claim that people grow when they are accepted without conditions.",
+   "works": [
+    {
+     "title": "On Becoming a Person",
+     "entry": true
+    },
+    {
+     "title": "Client-Centered Therapy",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "maslow",
+   "name": "Abraham Maslow",
+   "short": "Maslow",
+   "born": 1908,
+   "died": 1970,
+   "approx": false,
+   "school": "humanistic",
+   "field": "psych",
+   "summary": "He proposed that human needs form a hierarchy with self-actualization at the top.",
+   "works": [
+    {
+     "title": "Toward a Psychology of Being",
+     "entry": true
+    },
+    {
+     "title": "Motivation and Personality",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "frankl",
+   "name": "Viktor Frankl",
+   "short": "Frankl",
+   "born": 1905,
+   "died": 1997,
+   "approx": false,
+   "school": "humanistic",
+   "field": "psych",
+   "summary": "A survivor of the camps who founded a therapy on the search for meaning.",
+   "works": [
+    {
+     "title": "Man's Search for Meaning",
+     "entry": true
+    },
+    {
+     "title": "The Doctor and the Soul",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "chomsky",
+   "name": "Noam Chomsky",
+   "short": "Chomsky",
+   "born": 1928,
+   "died": null,
+   "approx": false,
+   "school": "cogpsy",
+   "field": "both",
+   "summary": "He argued that children are born with the structure of grammar, and started the cognitive turn against behaviorism.",
+   "works": [
+    {
+     "title": "Review of B. F. Skinner's Verbal Behavior (1959)",
+     "entry": true
+    },
+    {
+     "title": "Aspects of the Theory of Syntax, chapter 1",
+     "entry": false
+    },
+    {
+     "title": "Language and Mind",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "kahneman",
+   "name": "Daniel Kahneman",
+   "short": "Kahneman",
+   "born": 1934,
+   "died": 2024,
+   "approx": false,
+   "school": "cogpsy",
+   "field": "psych",
+   "summary": "With Amos Tversky he showed that human judgment departs from the rules of probability in systematic ways.",
+   "works": [
+    {
+     "title": "Judgment under Uncertainty: Heuristics and Biases (Science, 1974)",
+     "entry": true
+    },
+    {
+     "title": "Thinking, Fast and Slow",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "husserl",
+   "name": "Edmund Husserl",
+   "short": "Husserl",
+   "born": 1859,
+   "died": 1938,
+   "approx": false,
+   "school": "existential",
+   "field": "phil",
+   "summary": "He founded phenomenology, the description of experience as it is lived.",
+   "works": [
+    {
+     "title": "Cartesian Meditations",
+     "entry": true
+    },
+    {
+     "title": "Ideas I",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "heidegger",
+   "name": "Martin Heidegger",
+   "short": "Heidegger",
+   "born": 1889,
+   "died": 1976,
+   "approx": false,
+   "school": "existential",
+   "field": "phil",
+   "summary": "He reopened the question of what it means to be, starting from human existence.",
+   "works": [
+    {
+     "title": "What Is Metaphysics? (1929)",
+     "entry": true
+    },
+    {
+     "title": "Being and Time",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "sartre",
+   "name": "Jean-Paul Sartre",
+   "short": "Sartre",
+   "born": 1905,
+   "died": 1980,
+   "approx": false,
+   "school": "existential",
+   "field": "phil",
+   "summary": "He argued that humans have no fixed nature and are responsible for what they make of themselves.",
+   "works": [
+    {
+     "title": "Existentialism Is a Humanism",
+     "entry": true
+    },
+    {
+     "title": "Being and Nothingness",
+     "entry": false
+    },
+    {
+     "title": "The Transcendence of the Ego",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "beauvoir",
+   "name": "Simone de Beauvoir",
+   "short": "Beauvoir",
+   "born": 1908,
+   "died": 1986,
+   "approx": false,
+   "school": "existential",
+   "field": "phil",
+   "summary": "She applied existentialism to the situation of women and to ethics.",
+   "works": [
+    {
+     "title": "The Ethics of Ambiguity",
+     "entry": true
+    },
+    {
+     "title": "The Second Sex",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "camus",
+   "name": "Albert Camus",
+   "short": "Camus",
+   "born": 1913,
+   "died": 1960,
+   "approx": false,
+   "school": "existential",
+   "field": "phil",
+   "summary": "He described the absurd, the gap between the human demand for meaning and a silent world.",
+   "works": [
+    {
+     "title": "The Myth of Sisyphus",
+     "entry": true
+    },
+    {
+     "title": "The Rebel",
+     "entry": false
+    },
+    {
+     "title": "The Stranger",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "dewey",
+   "name": "John Dewey",
+   "short": "Dewey",
+   "born": 1859,
+   "died": 1952,
+   "approx": false,
+   "school": "pragmatism",
+   "field": "both",
+   "summary": "He treated thinking as a tool for solving problems and built a philosophy of education and democracy on that.",
+   "works": [
+    {
+     "title": "Experience and Education",
+     "entry": true
+    },
+    {
+     "title": "Democracy and Education",
+     "entry": false
+    },
+    {
+     "title": "The Quest for Certainty",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "russell",
+   "name": "Bertrand Russell",
+   "short": "Russell",
+   "born": 1872,
+   "died": 1970,
+   "approx": false,
+   "school": "analytic",
+   "field": "phil",
+   "summary": "He helped found analytic philosophy and modern logic, and wrote for the public for seventy years.",
+   "works": [
+    {
+     "title": "The Problems of Philosophy",
+     "entry": true
+    },
+    {
+     "title": "The Analysis of Mind",
+     "entry": false
+    },
+    {
+     "title": "A History of Western Philosophy",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "wittgenstein",
+   "name": "Ludwig Wittgenstein",
+   "short": "Wittgenstein",
+   "born": 1889,
+   "died": 1951,
+   "approx": false,
+   "school": "analytic",
+   "field": "phil",
+   "summary": "He wrote two opposed philosophies of language, each of which started a school.",
+   "works": [
+    {
+     "title": "Philosophical Investigations, sections 1-133",
+     "entry": true
+    },
+    {
+     "title": "Tractatus Logico-Philosophicus",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "popper",
+   "name": "Karl Popper",
+   "short": "Popper",
+   "born": 1902,
+   "died": 1994,
+   "approx": false,
+   "school": "analytic",
+   "field": "phil",
+   "summary": "He held that science advances by trying to refute its theories and that open societies advance in the same way.",
+   "works": [
+    {
+     "title": "Conjectures and Refutations, chapter 1",
+     "entry": true
+    },
+    {
+     "title": "The Open Society and Its Enemies",
+     "entry": false
+    },
+    {
+     "title": "The Logic of Scientific Discovery",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "rawls",
+   "name": "John Rawls",
+   "short": "Rawls",
+   "born": 1921,
+   "died": 2002,
+   "approx": false,
+   "school": "analytic",
+   "field": "phil",
+   "summary": "He defined justice as the principles that people would choose without knowing their own place in society.",
+   "works": [
+    {
+     "title": "Justice as Fairness (1958)",
+     "entry": true
+    },
+    {
+     "title": "A Theory of Justice",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "nozick",
+   "name": "Robert Nozick",
+   "short": "Nozick",
+   "born": 1938,
+   "died": 2002,
+   "approx": false,
+   "school": "analytic",
+   "field": "phil",
+   "summary": "He gave the standard defense of the minimal state.",
+   "works": [
+    {
+     "title": "Anarchy, State, and Utopia, chapter 7",
+     "entry": true
+    },
+    {
+     "title": "Philosophical Explanations",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "foucault",
+   "name": "Michel Foucault",
+   "short": "Foucault",
+   "born": 1926,
+   "died": 1984,
+   "approx": false,
+   "school": "critique",
+   "field": "phil",
+   "summary": "He wrote histories of madness, punishment, and sexuality to show how power and knowledge shape people.",
+   "works": [
+    {
+     "title": "Discipline and Punish, Part 3",
+     "entry": true
+    },
+    {
+     "title": "The History of Sexuality, volume 1",
+     "entry": false
+    },
+    {
+     "title": "Nietzsche, Genealogy, History (1971)",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "parfit",
+   "name": "Derek Parfit",
+   "short": "Parfit",
+   "born": 1942,
+   "died": 2017,
+   "approx": false,
+   "school": "analytic",
+   "field": "phil",
+   "summary": "He argued that personal identity matters less than we think and that ethics has objective answers.",
+   "works": [
+    {
+     "title": "Personal Identity (1971)",
+     "entry": true
+    },
+    {
+     "title": "Reasons and Persons, Part III",
+     "entry": false
+    },
+    {
+     "title": "On What Matters",
+     "entry": false
+    }
+   ]
+  },
+  {
+   "id": "dennett",
+   "name": "Daniel Dennett",
+   "short": "Dennett",
+   "born": 1942,
+   "died": 2024,
+   "approx": false,
+   "school": "analytic",
+   "field": "phil",
+   "summary": "He explained consciousness, free will, and religion as products of evolution.",
+   "works": [
+    {
+     "title": "Where Am I? (in Brainstorms)",
+     "entry": true
+    },
+    {
+     "title": "Consciousness Explained",
+     "entry": false
+    },
+    {
+     "title": "Freedom Evolves",
+     "entry": false
+    }
+   ]
+  }
+ ]
+}

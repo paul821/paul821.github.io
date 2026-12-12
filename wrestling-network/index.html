@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wrestling network</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1>Wrestling network</h1>
+    <p class="sub">Alliances, feuds, betrayals, and titles in WWE and AEW, 2016 to 2026</p>
+  </div>
+  <div class="controls">
+    <div class="seg" id="views" role="group" aria-label="Screen">
+      <button type="button" data-view="network" class="on">Network</button>
+      <button type="button" data-view="betrayals">Betrayals</button>
+      <button type="button" data-view="titles">Titles</button>
+    </div>
+    <div class="seg" id="promos" role="group" aria-label="Promotion">
+      <button type="button" data-promo="both" class="on">Both</button>
+      <button type="button" data-promo="WWE">WWE</button>
+      <button type="button" data-promo="AEW">AEW</button>
+    </div>
+    <label class="search">
+      <span class="vh">Find a wrestler</span>
+      <input id="search" list="wrestler-list" placeholder="Find a wrestler" autocomplete="off">
+      <datalist id="wrestler-list"></datalist>
+    </label>
+  </div>
+</header>
+
+<main class="layout">
+  <section class="stage" id="network">
+    <svg id="net" role="img" aria-label="Wrestlers joined by alliances and feuds in the selected quarter"></svg>
+    <div class="legend" id="legend"></div>
+    <div class="timebar">
+      <button type="button" id="play" class="plain">Play</button>
+      <input type="range" id="quarter" min="0" max="43" step="1" value="0" aria-label="Quarter">
+      <output id="quarter-out" for="quarter"></output>
+    </div>
+    <p class="note" id="net-note"></p>
+  </section>
+
+  <section class="stage" id="betrayals" hidden>
+    <p class="note lead">A betrayal is recorded when two wrestlers stop being allies and a feud between them opens within
+    three months. The list ranks them by how long the alliance had lasted. Alliances that began before 2016 are
+    counted from January 2016. Click a row to see the network at that date.</p>
+    <div id="betrayal-table"></div>
+  </section>
+
+  <section class="stage" id="titles" hidden>
+    <p class="note lead">Each bar is one reign. Click a reign to see the network when it began.</p>
+    <div id="title-rows"></div>
+  </section>
+
+  <aside class="card" id="card" aria-live="polite"></aside>
+</main>
+
+<footer class="foot">
+  <p>Title reigns come from Wikipedia's championship lists (Creative Commons Attribution-ShareAlike) and run to the day
+  the data was built. The roster, alliances, feuds, and turns are a draft that was entered from memory, with dates to
+  the month, and they stop at September 2025. They are waiting for correction in the text files under
+  <code>content/</code>.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+<script src="app.js"></script>
+</body>
+</html>

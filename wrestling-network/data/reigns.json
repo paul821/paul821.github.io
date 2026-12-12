@@ -1,0 +1,4883 @@
+{
+ "built": "2026-12-07",
+ "titles": [
+  {
+   "slug": "wwe-championship",
+   "promo": "WWE",
+   "name": "WWE Championship",
+   "page": "List of WWE Champions",
+   "was": "also the WWE World Heavyweight Championship (2016)",
+   "reigns": [
+    {
+     "holder": "Roman Reigns",
+     "ids": [
+      "roman"
+     ],
+     "start": "2015-12-14",
+     "end": "2016-01-24",
+     "days": 41,
+     "event": "Raw"
+    },
+    {
+     "holder": "Triple H",
+     "ids": [
+      "hhh"
+     ],
+     "start": "2016-01-24",
+     "end": "2016-04-03",
+     "days": 70,
+     "event": "Royal Rumble"
+    },
+    {
+     "holder": "Roman Reigns",
+     "ids": [
+      "roman"
+     ],
+     "start": "2016-04-03",
+     "end": "2016-06-19",
+     "days": 77,
+     "event": "WrestleMania 32"
+    },
+    {
+     "holder": "Seth Rollins",
+     "ids": [
+      "seth"
+     ],
+     "start": "2016-06-19",
+     "end": "2016-06-19",
+     "days": 0,
+     "event": "Money in the Bank"
+    },
+    {
+     "holder": "Dean Ambrose",
+     "ids": [
+      "moxley"
+     ],
+     "start": "2016-06-19",
+     "end": "2016-09-11",
+     "days": 84,
+     "event": "Money in the Bank"
+    },
+    {
+     "holder": "AJ Styles",
+     "ids": [
+      "aj"
+     ],
+     "start": "2016-09-11",
+     "end": "2017-01-29",
+     "days": 140,
+     "event": "Backlash"
+    },
+    {
+     "holder": "John Cena",
+     "ids": [
+      "cena"
+     ],
+     "start": "2017-01-29",
+     "end": "2017-02-12",
+     "days": 14,
+     "event": "Royal Rumble"
+    },
+    {
+     "holder": "Bray Wyatt",
+     "ids": [
+      "wyatt"
+     ],
+     "start": "2017-02-12",
+     "end": "2017-04-02",
+     "days": 49,
+     "event": "Elimination Chamber"
+    },
+    {
+     "holder": "Randy Orton",
+     "ids": [
+      "orton"
+     ],
+     "start": "2017-04-02",
+     "end": "2017-05-21",
+     "days": 49,
+     "event": "WrestleMania 33"
+    },
+    {
+     "holder": "Jinder Mahal",
+     "ids": [
+      "jinder"
+     ],
+     "start": "2017-05-21",
+     "end": "2017-11-07",
+     "days": 170,
+     "event": "Backlash"
+    },
+    {
+     "holder": "AJ Styles",
+     "ids": [
+      "aj"
+     ],
+     "start": "2017-11-07",
+     "end": "2018-11-13",
+     "days": 371,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Daniel Bryan",
+     "ids": [
+      "danielson"
+     ],
+     "start": "2018-11-13",
+     "end": "2019-04-07",
+     "days": 145,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Kofi Kingston",
+     "ids": [
+      "kofi"
+     ],
+     "start": "2019-04-07",
+     "end": "2019-10-04",
+     "days": 180,
+     "event": "WrestleMania 35"
+    },
+    {
+     "holder": "Brock Lesnar",
+     "ids": [
+      "brock"
+     ],
+     "start": "2019-10-04",
+     "end": "2020-03-25",
+     "days": 173,
+     "event": "SmackDown's 20th Anniversary"
+    },
+    {
+     "holder": "Drew McIntyre",
+     "ids": [
+      "drew"
+     ],
+     "start": "2020-03-25",
+     "end": "2020-10-25",
+     "days": 214,
+     "event": "WrestleMania 36 Part 2"
+    },
+    {
+     "holder": "Randy Orton",
+     "ids": [
+      "orton"
+     ],
+     "start": "2020-10-25",
+     "end": "2020-11-16",
+     "days": 22,
+     "event": "Hell in a Cell"
+    },
+    {
+     "holder": "Drew McIntyre",
+     "ids": [
+      "drew"
+     ],
+     "start": "2020-11-16",
+     "end": "2021-02-21",
+     "days": 97,
+     "event": "Raw"
+    },
+    {
+     "holder": "The Miz",
+     "ids": [
+      "miz"
+     ],
+     "start": "2021-02-21",
+     "end": "2021-03-01",
+     "days": 8,
+     "event": "Elimination Chamber"
+    },
+    {
+     "holder": "Bobby Lashley",
+     "ids": [
+      "lashley"
+     ],
+     "start": "2021-03-01",
+     "end": "2021-09-13",
+     "days": 196,
+     "event": "Raw"
+    },
+    {
+     "holder": "Big E",
+     "ids": [
+      "bige"
+     ],
+     "start": "2021-09-13",
+     "end": "2022-01-01",
+     "days": 110,
+     "event": "Raw"
+    },
+    {
+     "holder": "Brock Lesnar",
+     "ids": [
+      "brock"
+     ],
+     "start": "2022-01-01",
+     "end": "2022-01-29",
+     "days": 28,
+     "event": "Day 1"
+    },
+    {
+     "holder": "Bobby Lashley",
+     "ids": [
+      "lashley"
+     ],
+     "start": "2022-01-29",
+     "end": "2022-02-19",
+     "days": 21,
+     "event": "Royal Rumble"
+    },
+    {
+     "holder": "Brock Lesnar",
+     "ids": [
+      "brock"
+     ],
+     "start": "2022-02-19",
+     "end": "2022-04-03",
+     "days": 43,
+     "event": "Elimination Chamber"
+    },
+    {
+     "holder": "Roman Reigns",
+     "ids": [
+      "roman"
+     ],
+     "start": "2022-04-03",
+     "end": "2024-04-07",
+     "days": 735,
+     "event": "WrestleMania 38 Night 2"
+    },
+    {
+     "holder": "Cody Rhodes",
+     "ids": [
+      "cody"
+     ],
+     "start": "2024-04-07",
+     "end": "2025-04-20",
+     "days": 378,
+     "event": "WrestleMania XL Night 2"
+    },
+    {
+     "holder": "John Cena",
+     "ids": [
+      "cena"
+     ],
+     "start": "2025-04-20",
+     "end": "2025-08-03",
+     "days": 105,
+     "event": "WrestleMania 41 Night 2"
+    },
+    {
+     "holder": "Cody Rhodes",
+     "ids": [
+      "cody"
+     ],
+     "start": "2025-08-03",
+     "end": "2026-01-09",
+     "days": 159,
+     "event": "SummerSlam Night 2"
+    },
+    {
+     "holder": "Drew McIntyre",
+     "ids": [
+      "drew"
+     ],
+     "start": "2026-01-09",
+     "end": "2026-03-06",
+     "days": 56,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Cody Rhodes",
+     "ids": [
+      "cody"
+     ],
+     "start": "2026-03-06",
+     "end": "2026-06-27",
+     "days": 113,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Sami Zayn",
+     "ids": [
+      "sami"
+     ],
+     "start": "2026-06-27",
+     "end": "2026-07-06",
+     "days": 9,
+     "event": "Night of Champions"
+    },
+    {
+     "holder": "CM Punk",
+     "ids": [
+      "punk"
+     ],
+     "start": "2026-07-06",
+     "end": "2026-09-11",
+     "days": 67,
+     "event": "Raw"
+    },
+    {
+     "holder": "Sami Zayn",
+     "ids": [
+      "sami"
+     ],
+     "start": "2026-09-11",
+     "end": null,
+     "days": 87,
+     "event": "SmackDown"
+    }
+   ]
+  },
+  {
+   "slug": "wwe-universal",
+   "promo": "WWE",
+   "name": "Universal Championship",
+   "page": "WWE Universal Championship",
+   "was": "",
+   "reigns": [
+    {
+     "holder": "Finn Bálor",
+     "ids": [
+      "balor"
+     ],
+     "start": "2016-08-21",
+     "end": "2016-08-22",
+     "days": 1,
+     "event": "SummerSlam"
+    },
+    {
+     "holder": "Kevin Owens",
+     "ids": [
+      "ko"
+     ],
+     "start": "2016-08-29",
+     "end": "2017-03-05",
+     "days": 188,
+     "event": "Raw"
+    },
+    {
+     "holder": "Goldberg",
+     "ids": [
+      "goldberg"
+     ],
+     "start": "2017-03-05",
+     "end": "2017-04-02",
+     "days": 28,
+     "event": "Fastlane"
+    },
+    {
+     "holder": "Brock Lesnar",
+     "ids": [
+      "brock"
+     ],
+     "start": "2017-04-02",
+     "end": "2018-08-19",
+     "days": 504,
+     "event": "WrestleMania 33"
+    },
+    {
+     "holder": "Roman Reigns",
+     "ids": [
+      "roman"
+     ],
+     "start": "2018-08-19",
+     "end": "2018-10-22",
+     "days": 64,
+     "event": "SummerSlam"
+    },
+    {
+     "holder": "Brock Lesnar",
+     "ids": [
+      "brock"
+     ],
+     "start": "2018-11-02",
+     "end": "2019-04-07",
+     "days": 156,
+     "event": "Crown Jewel"
+    },
+    {
+     "holder": "Seth Rollins",
+     "ids": [
+      "seth"
+     ],
+     "start": "2019-04-07",
+     "end": "2019-07-14",
+     "days": 98,
+     "event": "WrestleMania 35"
+    },
+    {
+     "holder": "Brock Lesnar",
+     "ids": [
+      "brock"
+     ],
+     "start": "2019-07-14",
+     "end": "2019-08-11",
+     "days": 28,
+     "event": "Extreme Rules"
+    },
+    {
+     "holder": "Seth Rollins",
+     "ids": [
+      "seth"
+     ],
+     "start": "2019-08-11",
+     "end": "2019-10-31",
+     "days": 81,
+     "event": "SummerSlam"
+    },
+    {
+     "holder": "\"The Fiend\" Bray Wyatt",
+     "ids": [
+      "wyatt"
+     ],
+     "start": "2019-10-31",
+     "end": "2020-02-27",
+     "days": 119,
+     "event": "Crown Jewel"
+    },
+    {
+     "holder": "Goldberg",
+     "ids": [
+      "goldberg"
+     ],
+     "start": "2020-02-27",
+     "end": "2020-08-23",
+     "days": 178,
+     "event": "Super ShowDown"
+    },
+    {
+     "holder": "\"The Fiend\" Bray Wyatt",
+     "ids": [
+      "wyatt"
+     ],
+     "start": "2020-08-23",
+     "end": "2020-08-30",
+     "days": 7,
+     "event": "SummerSlam"
+    },
+    {
+     "holder": "Roman Reigns",
+     "ids": [
+      "roman"
+     ],
+     "start": "2020-08-30",
+     "end": "2024-04-07",
+     "days": 1316,
+     "event": "Payback"
+    },
+    {
+     "holder": "Cody Rhodes",
+     "ids": [
+      "cody"
+     ],
+     "start": "2024-04-07",
+     "end": "2024-04-07",
+     "days": 0,
+     "event": "WrestleMania XL Night 2"
+    }
+   ]
+  },
+  {
+   "slug": "wwe-world-heavyweight",
+   "promo": "WWE",
+   "name": "World Heavyweight Championship",
+   "page": "World Heavyweight Championship (WWE)",
+   "was": "",
+   "reigns": [
+    {
+     "holder": "Seth Rollins",
+     "ids": [
+      "seth"
+     ],
+     "start": "2023-05-27",
+     "end": "2024-04-07",
+     "days": 316,
+     "event": "Night of Champions"
+    },
+    {
+     "holder": "Drew McIntyre",
+     "ids": [
+      "drew"
+     ],
+     "start": "2024-04-07",
+     "end": "2024-04-07",
+     "days": 0,
+     "event": "WrestleMania XL Night 2"
+    },
+    {
+     "holder": "Damian Priest",
+     "ids": [
+      "priest"
+     ],
+     "start": "2024-04-07",
+     "end": "2024-08-03",
+     "days": 118,
+     "event": "WrestleMania XL Night 2"
+    },
+    {
+     "holder": "Gunther",
+     "ids": [
+      "gunther"
+     ],
+     "start": "2024-08-03",
+     "end": "2025-04-19",
+     "days": 259,
+     "event": "SummerSlam"
+    },
+    {
+     "holder": "Jey Uso",
+     "ids": [
+      "jey"
+     ],
+     "start": "2025-04-19",
+     "end": "2025-06-09",
+     "days": 51,
+     "event": "WrestleMania 41 Night 1"
+    },
+    {
+     "holder": "Gunther",
+     "ids": [
+      "gunther"
+     ],
+     "start": "2025-06-09",
+     "end": "2025-08-02",
+     "days": 54,
+     "event": "Raw"
+    },
+    {
+     "holder": "CM Punk",
+     "ids": [
+      "punk"
+     ],
+     "start": "2025-08-02",
+     "end": "2025-08-02",
+     "days": 0,
+     "event": "SummerSlam Night 1"
+    },
+    {
+     "holder": "Seth Rollins",
+     "ids": [
+      "seth"
+     ],
+     "start": "2025-08-02",
+     "end": "2025-10-20",
+     "days": 79,
+     "event": "SummerSlam Night 1"
+    },
+    {
+     "holder": "CM Punk",
+     "ids": [
+      "punk"
+     ],
+     "start": "2025-11-01",
+     "end": "2026-04-19",
+     "days": 169,
+     "event": "Saturday Night's Main Event XLI"
+    },
+    {
+     "holder": "Roman Reigns",
+     "ids": [
+      "roman"
+     ],
+     "start": "2026-04-19",
+     "end": null,
+     "days": 232,
+     "event": "WrestleMania 42 Night 2"
+    }
+   ]
+  },
+  {
+   "slug": "wwe-intercontinental",
+   "promo": "WWE",
+   "name": "Intercontinental Championship",
+   "page": "List of WWE Intercontinental Champions",
+   "was": "",
+   "reigns": [
+    {
+     "holder": "Dean Ambrose",
+     "ids": [
+      "moxley"
+     ],
+     "start": "2015-12-13",
+     "end": "2016-02-15",
+     "days": 64,
+     "event": "TLC: Tables, Ladders & Chairs"
+    },
+    {
+     "holder": "Kevin Owens",
+     "ids": [
+      "ko"
+     ],
+     "start": "2016-02-15",
+     "end": "2016-04-03",
+     "days": 48,
+     "event": "Raw"
+    },
+    {
+     "holder": "Zack Ryder",
+     "ids": [],
+     "start": "2016-04-03",
+     "end": "2016-04-04",
+     "days": 1,
+     "event": "WrestleMania 32"
+    },
+    {
+     "holder": "The Miz",
+     "ids": [
+      "miz"
+     ],
+     "start": "2016-04-04",
+     "end": "2016-10-09",
+     "days": 188,
+     "event": "Raw"
+    },
+    {
+     "holder": "Dolph Ziggler",
+     "ids": [
+      "ziggler"
+     ],
+     "start": "2016-10-09",
+     "end": "2016-11-15",
+     "days": 37,
+     "event": "No Mercy"
+    },
+    {
+     "holder": "The Miz",
+     "ids": [
+      "miz"
+     ],
+     "start": "2016-11-15",
+     "end": "2017-01-03",
+     "days": 49,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Dean Ambrose",
+     "ids": [
+      "moxley"
+     ],
+     "start": "2017-01-03",
+     "end": "2017-06-04",
+     "days": 152,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "The Miz",
+     "ids": [
+      "miz"
+     ],
+     "start": "2017-06-04",
+     "end": "2017-11-20",
+     "days": 169,
+     "event": "Extreme Rules"
+    },
+    {
+     "holder": "Roman Reigns",
+     "ids": [
+      "roman"
+     ],
+     "start": "2017-11-20",
+     "end": "2018-01-22",
+     "days": 63,
+     "event": "Raw"
+    },
+    {
+     "holder": "The Miz",
+     "ids": [
+      "miz"
+     ],
+     "start": "2018-01-22",
+     "end": "2018-04-08",
+     "days": 76,
+     "event": "Raw 25 Years"
+    },
+    {
+     "holder": "Seth Rollins",
+     "ids": [
+      "seth"
+     ],
+     "start": "2018-04-08",
+     "end": "2018-06-18",
+     "days": 71,
+     "event": "WrestleMania 34"
+    },
+    {
+     "holder": "Dolph Ziggler",
+     "ids": [
+      "ziggler"
+     ],
+     "start": "2018-06-18",
+     "end": "2018-08-19",
+     "days": 62,
+     "event": "Raw"
+    },
+    {
+     "holder": "Seth Rollins",
+     "ids": [
+      "seth"
+     ],
+     "start": "2018-08-19",
+     "end": "2018-12-16",
+     "days": 119,
+     "event": "SummerSlam"
+    },
+    {
+     "holder": "Dean Ambrose",
+     "ids": [
+      "moxley"
+     ],
+     "start": "2018-12-16",
+     "end": "2019-01-14",
+     "days": 29,
+     "event": "TLC: Tables, Ladders & Chairs"
+    },
+    {
+     "holder": "Bobby Lashley",
+     "ids": [
+      "lashley"
+     ],
+     "start": "2019-01-14",
+     "end": "2019-02-17",
+     "days": 34,
+     "event": "Raw"
+    },
+    {
+     "holder": "Finn Bálor",
+     "ids": [
+      "balor"
+     ],
+     "start": "2019-02-17",
+     "end": "2019-03-11",
+     "days": 22,
+     "event": "Elimination Chamber"
+    },
+    {
+     "holder": "Bobby Lashley",
+     "ids": [
+      "lashley"
+     ],
+     "start": "2019-03-11",
+     "end": "2019-04-07",
+     "days": 27,
+     "event": "Raw"
+    },
+    {
+     "holder": "Finn Bálor",
+     "ids": [
+      "balor"
+     ],
+     "start": "2019-04-07",
+     "end": "2019-07-14",
+     "days": 98,
+     "event": "WrestleMania 35"
+    },
+    {
+     "holder": "Shinsuke Nakamura",
+     "ids": [
+      "nakamura"
+     ],
+     "start": "2019-07-14",
+     "end": "2020-01-31",
+     "days": 201,
+     "event": "Extreme Rules Kickoff"
+    },
+    {
+     "holder": "Braun Strowman",
+     "ids": [
+      "strowman"
+     ],
+     "start": "2020-01-31",
+     "end": "2020-03-08",
+     "days": 37,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Sami Zayn",
+     "ids": [
+      "sami"
+     ],
+     "start": "2020-03-08",
+     "end": "2020-05-12",
+     "days": 65,
+     "event": "Elimination Chamber"
+    },
+    {
+     "holder": "AJ Styles",
+     "ids": [
+      "aj"
+     ],
+     "start": "2020-06-08",
+     "end": "2020-08-21",
+     "days": 74,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Jeff Hardy",
+     "ids": [],
+     "start": "2020-08-21",
+     "end": "2020-09-27",
+     "days": 37,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Sami Zayn",
+     "ids": [
+      "sami"
+     ],
+     "start": "2020-09-27",
+     "end": "2020-12-22",
+     "days": 86,
+     "event": "Clash of Champions"
+    },
+    {
+     "holder": "Big E",
+     "ids": [
+      "bige"
+     ],
+     "start": "2020-12-22",
+     "end": "2021-04-11",
+     "days": 110,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Apollo Crews",
+     "ids": [],
+     "start": "2021-04-11",
+     "end": "2021-08-13",
+     "days": 124,
+     "event": "WrestleMania 37 Night 2"
+    },
+    {
+     "holder": "King Nakamura",
+     "ids": [
+      "nakamura"
+     ],
+     "start": "2021-08-13",
+     "end": "2022-02-11",
+     "days": 182,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Sami Zayn",
+     "ids": [
+      "sami"
+     ],
+     "start": "2022-02-11",
+     "end": "2022-03-04",
+     "days": 21,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Ricochet",
+     "ids": [],
+     "start": "2022-03-04",
+     "end": "2022-06-10",
+     "days": 98,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Gunther",
+     "ids": [
+      "gunther"
+     ],
+     "start": "2022-06-10",
+     "end": "2024-04-06",
+     "days": 666,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Sami Zayn",
+     "ids": [
+      "sami"
+     ],
+     "start": "2024-04-06",
+     "end": "2024-08-03",
+     "days": 119,
+     "event": "WrestleMania XL Night 1"
+    },
+    {
+     "holder": "Bron Breakker",
+     "ids": [
+      "bron"
+     ],
+     "start": "2024-08-03",
+     "end": "2024-09-23",
+     "days": 51,
+     "event": "SummerSlam"
+    },
+    {
+     "holder": "Jey Uso",
+     "ids": [
+      "jey"
+     ],
+     "start": "2024-09-23",
+     "end": "2024-10-21",
+     "days": 28,
+     "event": "Raw"
+    },
+    {
+     "holder": "Bron Breakker",
+     "ids": [
+      "bron"
+     ],
+     "start": "2024-10-21",
+     "end": "2025-04-20",
+     "days": 181,
+     "event": "Raw"
+    },
+    {
+     "holder": "Dominik Mysterio",
+     "ids": [
+      "dominik"
+     ],
+     "start": "2025-04-20",
+     "end": "2025-11-10",
+     "days": 204,
+     "event": "WrestleMania 41 Night 2"
+    },
+    {
+     "holder": "John Cena",
+     "ids": [
+      "cena"
+     ],
+     "start": "2025-11-10",
+     "end": "2025-11-29",
+     "days": 19,
+     "event": "Raw"
+    },
+    {
+     "holder": "Dominik Mysterio",
+     "ids": [
+      "dominik"
+     ],
+     "start": "2025-11-29",
+     "end": "2026-03-02",
+     "days": 93,
+     "event": "Survivor Series: WarGames"
+    },
+    {
+     "holder": "Penta",
+     "ids": [],
+     "start": "2026-03-02",
+     "end": "2026-08-02",
+     "days": 153,
+     "event": "Raw"
+    },
+    {
+     "holder": "Chad Gable",
+     "ids": [],
+     "start": "2026-08-02",
+     "end": "2026-11-02",
+     "days": 92,
+     "event": "SummerSlam Night 2"
+    },
+    {
+     "holder": "Ethan Page",
+     "ids": [],
+     "start": "2026-11-02",
+     "end": null,
+     "days": 35,
+     "event": "Raw"
+    }
+   ]
+  },
+  {
+   "slug": "wwe-united-states",
+   "promo": "WWE",
+   "name": "United States Championship",
+   "page": "List of WWE United States Champions",
+   "was": "",
+   "reigns": [
+    {
+     "holder": "Alberto Del Rio",
+     "ids": [],
+     "start": "2015-10-25",
+     "end": "2016-01-11",
+     "days": 78,
+     "event": "Hell in a Cell"
+    },
+    {
+     "holder": "Kalisto",
+     "ids": [],
+     "start": "2016-01-11",
+     "end": "2016-01-12",
+     "days": 1,
+     "event": "Raw"
+    },
+    {
+     "holder": "Alberto Del Rio",
+     "ids": [],
+     "start": "2016-01-12",
+     "end": "2016-01-24",
+     "days": 12,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Kalisto",
+     "ids": [],
+     "start": "2016-01-24",
+     "end": "2016-05-22",
+     "days": 119,
+     "event": "Royal Rumble"
+    },
+    {
+     "holder": "Rusev",
+     "ids": [
+      "miro"
+     ],
+     "start": "2016-05-22",
+     "end": "2016-09-25",
+     "days": 126,
+     "event": "Extreme Rules"
+    },
+    {
+     "holder": "Roman Reigns",
+     "ids": [
+      "roman"
+     ],
+     "start": "2016-09-25",
+     "end": "2017-01-09",
+     "days": 106,
+     "event": "Clash of Champions"
+    },
+    {
+     "holder": "Chris Jericho",
+     "ids": [
+      "jericho"
+     ],
+     "start": "2017-01-09",
+     "end": "2017-04-02",
+     "days": 83,
+     "event": "Raw"
+    },
+    {
+     "holder": "Kevin Owens",
+     "ids": [
+      "ko"
+     ],
+     "start": "2017-04-02",
+     "end": "2017-04-30",
+     "days": 28,
+     "event": "WrestleMania 33"
+    },
+    {
+     "holder": "Chris Jericho",
+     "ids": [
+      "jericho"
+     ],
+     "start": "2017-04-30",
+     "end": "2017-05-02",
+     "days": 2,
+     "event": "Payback"
+    },
+    {
+     "holder": "Kevin Owens",
+     "ids": [
+      "ko"
+     ],
+     "start": "2017-05-02",
+     "end": "2017-07-07",
+     "days": 66,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "AJ Styles",
+     "ids": [
+      "aj"
+     ],
+     "start": "2017-07-07",
+     "end": "2017-07-23",
+     "days": 16,
+     "event": "WWE Live"
+    },
+    {
+     "holder": "Kevin Owens",
+     "ids": [
+      "ko"
+     ],
+     "start": "2017-07-23",
+     "end": "2017-07-25",
+     "days": 2,
+     "event": "Battleground"
+    },
+    {
+     "holder": "AJ Styles",
+     "ids": [
+      "aj"
+     ],
+     "start": "2017-07-25",
+     "end": "2017-10-08",
+     "days": 75,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Baron Corbin",
+     "ids": [],
+     "start": "2017-10-08",
+     "end": "2017-12-17",
+     "days": 70,
+     "event": "Hell in a Cell"
+    },
+    {
+     "holder": "Dolph Ziggler",
+     "ids": [
+      "ziggler"
+     ],
+     "start": "2017-12-17",
+     "end": "2017-12-26",
+     "days": 9,
+     "event": "Clash of Champions"
+    },
+    {
+     "holder": "Bobby Roode",
+     "ids": [],
+     "start": "2018-01-16",
+     "end": "2018-03-11",
+     "days": 54,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Randy Orton",
+     "ids": [
+      "orton"
+     ],
+     "start": "2018-03-11",
+     "end": "2018-04-08",
+     "days": 28,
+     "event": "Fastlane"
+    },
+    {
+     "holder": "Jinder Mahal",
+     "ids": [
+      "jinder"
+     ],
+     "start": "2018-04-08",
+     "end": "2018-04-16",
+     "days": 8,
+     "event": "WrestleMania 34"
+    },
+    {
+     "holder": "Jeff Hardy",
+     "ids": [],
+     "start": "2018-04-16",
+     "end": "2018-07-15",
+     "days": 90,
+     "event": "Raw"
+    },
+    {
+     "holder": "Shinsuke Nakamura",
+     "ids": [
+      "nakamura"
+     ],
+     "start": "2018-07-15",
+     "end": "2018-12-18",
+     "days": 156,
+     "event": "Extreme Rules"
+    },
+    {
+     "holder": "Rusev",
+     "ids": [
+      "miro"
+     ],
+     "start": "2018-12-18",
+     "end": "2019-01-27",
+     "days": 40,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Shinsuke Nakamura",
+     "ids": [
+      "nakamura"
+     ],
+     "start": "2019-01-27",
+     "end": "2019-01-29",
+     "days": 2,
+     "event": "Royal Rumble Kickoff"
+    },
+    {
+     "holder": "R-Truth",
+     "ids": [],
+     "start": "2019-01-29",
+     "end": "2019-03-05",
+     "days": 35,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Samoa Joe",
+     "ids": [
+      "joe"
+     ],
+     "start": "2019-03-05",
+     "end": "2019-05-19",
+     "days": 75,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Rey Mysterio",
+     "ids": [
+      "rey"
+     ],
+     "start": "2019-05-19",
+     "end": "2019-06-03",
+     "days": 15,
+     "event": "Money in the Bank"
+    },
+    {
+     "holder": "Samoa Joe",
+     "ids": [
+      "joe"
+     ],
+     "start": "2019-06-03",
+     "end": "2019-06-23",
+     "days": 20,
+     "event": "Raw"
+    },
+    {
+     "holder": "Ricochet",
+     "ids": [],
+     "start": "2019-06-23",
+     "end": "2019-07-14",
+     "days": 21,
+     "event": "Stomping Grounds"
+    },
+    {
+     "holder": "AJ Styles",
+     "ids": [
+      "aj"
+     ],
+     "start": "2019-07-14",
+     "end": "2019-11-25",
+     "days": 134,
+     "event": "Extreme Rules"
+    },
+    {
+     "holder": "Rey Mysterio",
+     "ids": [
+      "rey"
+     ],
+     "start": "2019-11-25",
+     "end": "2019-12-26",
+     "days": 31,
+     "event": "Raw"
+    },
+    {
+     "holder": "Andrade",
+     "ids": [],
+     "start": "2019-12-26",
+     "end": "2020-05-25",
+     "days": 151,
+     "event": "WWE Live"
+    },
+    {
+     "holder": "Apollo Crews",
+     "ids": [],
+     "start": "2020-05-25",
+     "end": "2020-08-30",
+     "days": 97,
+     "event": "Raw"
+    },
+    {
+     "holder": "Bobby Lashley",
+     "ids": [
+      "lashley"
+     ],
+     "start": "2020-08-30",
+     "end": "2021-02-21",
+     "days": 175,
+     "event": "Payback"
+    },
+    {
+     "holder": "Riddle",
+     "ids": [
+      "riddle"
+     ],
+     "start": "2021-02-21",
+     "end": "2021-04-11",
+     "days": 49,
+     "event": "Elimination Chamber"
+    },
+    {
+     "holder": "Sheamus",
+     "ids": [
+      "sheamus"
+     ],
+     "start": "2021-04-11",
+     "end": "2021-08-21",
+     "days": 132,
+     "event": "WrestleMania 37 Night 2"
+    },
+    {
+     "holder": "Damian Priest",
+     "ids": [
+      "priest"
+     ],
+     "start": "2021-08-21",
+     "end": "2022-02-28",
+     "days": 191,
+     "event": "SummerSlam"
+    },
+    {
+     "holder": "Finn Bálor",
+     "ids": [
+      "balor"
+     ],
+     "start": "2022-02-28",
+     "end": "2022-04-18",
+     "days": 49,
+     "event": "Raw"
+    },
+    {
+     "holder": "Theory",
+     "ids": [],
+     "start": "2022-04-18",
+     "end": "2022-07-02",
+     "days": 75,
+     "event": "Raw"
+    },
+    {
+     "holder": "Bobby Lashley",
+     "ids": [
+      "lashley"
+     ],
+     "start": "2022-07-02",
+     "end": "2022-10-10",
+     "days": 100,
+     "event": "Money in the Bank"
+    },
+    {
+     "holder": "Seth \"Freakin\" Rollins",
+     "ids": [
+      "seth"
+     ],
+     "start": "2022-10-10",
+     "end": "2022-11-26",
+     "days": 47,
+     "event": "Raw"
+    },
+    {
+     "holder": "Austin Theory",
+     "ids": [],
+     "start": "2022-11-26",
+     "end": "2023-08-11",
+     "days": 258,
+     "event": "Survivor Series: WarGames"
+    },
+    {
+     "holder": "Rey Mysterio",
+     "ids": [
+      "rey"
+     ],
+     "start": "2023-08-11",
+     "end": "2023-11-04",
+     "days": 85,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Logan Paul",
+     "ids": [],
+     "start": "2023-11-04",
+     "end": "2024-08-03",
+     "days": 273,
+     "event": "Crown Jewel"
+    },
+    {
+     "holder": "LA Knight",
+     "ids": [],
+     "start": "2024-08-03",
+     "end": "2024-11-30",
+     "days": 119,
+     "event": "SummerSlam"
+    },
+    {
+     "holder": "Shinsuke Nakamura",
+     "ids": [
+      "nakamura"
+     ],
+     "start": "2024-11-30",
+     "end": "2025-03-07",
+     "days": 97,
+     "event": "Survivor Series: WarGames"
+    },
+    {
+     "holder": "LA Knight",
+     "ids": [],
+     "start": "2025-03-07",
+     "end": "2025-04-19",
+     "days": 43,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Jacob Fatu",
+     "ids": [
+      "fatu"
+     ],
+     "start": "2025-04-19",
+     "end": "2025-06-28",
+     "days": 70,
+     "event": "WrestleMania 41 Night 1"
+    },
+    {
+     "holder": "Solo Sikoa",
+     "ids": [
+      "solo"
+     ],
+     "start": "2025-06-28",
+     "end": "2025-08-29",
+     "days": 62,
+     "event": "Night of Champions"
+    },
+    {
+     "holder": "Sami Zayn",
+     "ids": [
+      "sami"
+     ],
+     "start": "2025-08-29",
+     "end": "2025-10-17",
+     "days": 49,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Ilja Dragunov",
+     "ids": [],
+     "start": "2025-10-17",
+     "end": "2025-12-19",
+     "days": 63,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Carmelo Hayes",
+     "ids": [],
+     "start": "2025-12-19",
+     "end": "2026-03-27",
+     "days": 98,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Sami Zayn",
+     "ids": [
+      "sami"
+     ],
+     "start": "2026-03-27",
+     "end": "2026-04-19",
+     "days": 23,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Trick Williams",
+     "ids": [],
+     "start": "2026-04-19",
+     "end": "2026-08-02",
+     "days": 105,
+     "event": "WrestleMania 42 Night 2"
+    },
+    {
+     "holder": "Baron Corbin",
+     "ids": [],
+     "start": "2026-08-02",
+     "end": "2026-09-06",
+     "days": 35,
+     "event": "SummerSlam Night 2"
+    },
+    {
+     "holder": "Trick Williams",
+     "ids": [],
+     "start": "2026-09-06",
+     "end": null,
+     "days": 92,
+     "event": "Sunday Night's Main Event"
+    }
+   ]
+  },
+  {
+   "slug": "wwe-womens",
+   "promo": "WWE",
+   "name": "WWE Women's Championship",
+   "page": "List of WWE Women's Champions",
+   "was": "the Raw Women's Championship until 2023",
+   "reigns": [
+    {
+     "holder": "Charlotte",
+     "ids": [
+      "charlotte"
+     ],
+     "start": "2016-04-03",
+     "end": "2016-07-25",
+     "days": 113,
+     "event": "WrestleMania 32"
+    },
+    {
+     "holder": "Sasha Banks",
+     "ids": [
+      "mercedes"
+     ],
+     "start": "2016-07-25",
+     "end": "2016-08-21",
+     "days": 27,
+     "event": "Raw"
+    },
+    {
+     "holder": "Charlotte",
+     "ids": [
+      "charlotte"
+     ],
+     "start": "2016-08-21",
+     "end": "2016-10-03",
+     "days": 43,
+     "event": "SummerSlam"
+    },
+    {
+     "holder": "Sasha Banks",
+     "ids": [
+      "mercedes"
+     ],
+     "start": "2016-10-03",
+     "end": "2016-10-30",
+     "days": 27,
+     "event": "Raw"
+    },
+    {
+     "holder": "Charlotte Flair",
+     "ids": [
+      "charlotte"
+     ],
+     "start": "2016-10-30",
+     "end": "2016-11-28",
+     "days": 29,
+     "event": "Hell in a Cell"
+    },
+    {
+     "holder": "Sasha Banks",
+     "ids": [
+      "mercedes"
+     ],
+     "start": "2016-11-28",
+     "end": "2016-12-18",
+     "days": 20,
+     "event": "Raw"
+    },
+    {
+     "holder": "Charlotte Flair",
+     "ids": [
+      "charlotte"
+     ],
+     "start": "2016-12-18",
+     "end": "2017-02-13",
+     "days": 57,
+     "event": "Roadblock: End of the Line"
+    },
+    {
+     "holder": "Bayley",
+     "ids": [
+      "bayley"
+     ],
+     "start": "2017-02-13",
+     "end": "2017-04-30",
+     "days": 76,
+     "event": "Raw"
+    },
+    {
+     "holder": "Alexa Bliss",
+     "ids": [
+      "alexa"
+     ],
+     "start": "2017-04-30",
+     "end": "2017-08-20",
+     "days": 112,
+     "event": "Payback"
+    },
+    {
+     "holder": "Sasha Banks",
+     "ids": [
+      "mercedes"
+     ],
+     "start": "2017-08-20",
+     "end": "2017-08-28",
+     "days": 8,
+     "event": "SummerSlam"
+    },
+    {
+     "holder": "Alexa Bliss",
+     "ids": [
+      "alexa"
+     ],
+     "start": "2017-08-28",
+     "end": "2018-04-08",
+     "days": 223,
+     "event": "Raw"
+    },
+    {
+     "holder": "Nia Jax",
+     "ids": [],
+     "start": "2018-04-08",
+     "end": "2018-06-17",
+     "days": 70,
+     "event": "WrestleMania 34"
+    },
+    {
+     "holder": "Alexa Bliss",
+     "ids": [
+      "alexa"
+     ],
+     "start": "2018-06-17",
+     "end": "2018-08-19",
+     "days": 63,
+     "event": "Money in the Bank"
+    },
+    {
+     "holder": "Ronda Rousey",
+     "ids": [
+      "ronda"
+     ],
+     "start": "2018-08-19",
+     "end": "2019-04-08",
+     "days": 232,
+     "event": "SummerSlam"
+    },
+    {
+     "holder": "Becky Lynch",
+     "ids": [
+      "becky"
+     ],
+     "start": "2019-04-08",
+     "end": "2020-04-16",
+     "days": 374,
+     "event": "WrestleMania 35"
+    },
+    {
+     "holder": "Asuka",
+     "ids": [
+      "asuka"
+     ],
+     "start": "2020-04-16",
+     "end": "2020-07-20",
+     "days": 95,
+     "event": "Raw"
+    },
+    {
+     "holder": "Sasha Banks",
+     "ids": [
+      "mercedes"
+     ],
+     "start": "2020-07-20",
+     "end": "2020-08-23",
+     "days": 34,
+     "event": "Raw"
+    },
+    {
+     "holder": "Asuka",
+     "ids": [
+      "asuka"
+     ],
+     "start": "2020-08-23",
+     "end": "2021-04-11",
+     "days": 231,
+     "event": "SummerSlam"
+    },
+    {
+     "holder": "Rhea Ripley",
+     "ids": [
+      "rhea"
+     ],
+     "start": "2021-04-11",
+     "end": "2021-07-18",
+     "days": 98,
+     "event": "WrestleMania 37 Night 2"
+    },
+    {
+     "holder": "Charlotte Flair",
+     "ids": [
+      "charlotte"
+     ],
+     "start": "2021-07-18",
+     "end": "2021-07-19",
+     "days": 1,
+     "event": "Money in the Bank"
+    },
+    {
+     "holder": "Nikki A.S.H.",
+     "ids": [],
+     "start": "2021-07-19",
+     "end": "2021-08-21",
+     "days": 33,
+     "event": "Raw"
+    },
+    {
+     "holder": "Charlotte Flair",
+     "ids": [
+      "charlotte"
+     ],
+     "start": "2021-08-21",
+     "end": "2021-10-22",
+     "days": 62,
+     "event": "SummerSlam"
+    },
+    {
+     "holder": "Becky Lynch",
+     "ids": [
+      "becky"
+     ],
+     "start": "2021-10-22",
+     "end": "2022-04-02",
+     "days": 162,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Bianca Belair",
+     "ids": [
+      "bianca"
+     ],
+     "start": "2022-04-02",
+     "end": "2023-05-27",
+     "days": 420,
+     "event": "WrestleMania 38 Night 1"
+    },
+    {
+     "holder": "Asuka",
+     "ids": [
+      "asuka"
+     ],
+     "start": "2023-05-27",
+     "end": "2023-08-05",
+     "days": 70,
+     "event": "Night of Champions"
+    },
+    {
+     "holder": "Bianca Belair",
+     "ids": [
+      "bianca"
+     ],
+     "start": "2023-08-05",
+     "end": "2023-08-05",
+     "days": 0,
+     "event": "SummerSlam"
+    },
+    {
+     "holder": "Iyo Sky",
+     "ids": [
+      "iyo"
+     ],
+     "start": "2023-08-05",
+     "end": "2024-04-07",
+     "days": 246,
+     "event": "SummerSlam"
+    },
+    {
+     "holder": "Bayley",
+     "ids": [
+      "bayley"
+     ],
+     "start": "2024-04-07",
+     "end": "2024-08-03",
+     "days": 118,
+     "event": "WrestleMania XL Night 2"
+    },
+    {
+     "holder": "Nia Jax",
+     "ids": [],
+     "start": "2024-08-03",
+     "end": "2025-01-03",
+     "days": 153,
+     "event": "SummerSlam"
+    },
+    {
+     "holder": "Tiffany Stratton",
+     "ids": [],
+     "start": "2025-01-03",
+     "end": "2025-11-01",
+     "days": 302,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Jade Cargill",
+     "ids": [
+      "jade"
+     ],
+     "start": "2025-11-01",
+     "end": "2026-04-19",
+     "days": 169,
+     "event": "Saturday Night's Main Event"
+    },
+    {
+     "holder": "Rhea Ripley",
+     "ids": [
+      "rhea"
+     ],
+     "start": "2026-04-19",
+     "end": "2026-08-02",
+     "days": 105,
+     "event": "WrestleMania 42 Night 2"
+    },
+    {
+     "holder": "Chelsea Green",
+     "ids": [],
+     "start": "2026-08-02",
+     "end": "2026-11-07",
+     "days": 97,
+     "event": "SummerSlam Night 2"
+    },
+    {
+     "holder": "Tiffany Stratton",
+     "ids": [],
+     "start": "2026-11-07",
+     "end": null,
+     "days": 30,
+     "event": "Crown Jewel"
+    }
+   ]
+  },
+  {
+   "slug": "wwe-womens-world",
+   "promo": "WWE",
+   "name": "Women's World Championship",
+   "page": "List of Women's World Champions (WWE)",
+   "was": "the SmackDown Women's Championship until 2023",
+   "reigns": [
+    {
+     "holder": "Becky Lynch",
+     "ids": [
+      "becky"
+     ],
+     "start": "2016-09-11",
+     "end": "2016-12-04",
+     "days": 84,
+     "event": "Backlash"
+    },
+    {
+     "holder": "Alexa Bliss",
+     "ids": [
+      "alexa"
+     ],
+     "start": "2016-12-04",
+     "end": "2017-02-12",
+     "days": 70,
+     "event": "TLC: Tables, Ladders & Chairs"
+    },
+    {
+     "holder": "Naomi",
+     "ids": [],
+     "start": "2017-02-12",
+     "end": "2017-02-21",
+     "days": 9,
+     "event": "Elimination Chamber"
+    },
+    {
+     "holder": "Alexa Bliss",
+     "ids": [
+      "alexa"
+     ],
+     "start": "2017-02-21",
+     "end": "2017-04-02",
+     "days": 40,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Naomi",
+     "ids": [],
+     "start": "2017-04-02",
+     "end": "2017-08-20",
+     "days": 140,
+     "event": "WrestleMania 33"
+    },
+    {
+     "holder": "Natalya",
+     "ids": [],
+     "start": "2017-08-20",
+     "end": "2017-11-14",
+     "days": 86,
+     "event": "SummerSlam"
+    },
+    {
+     "holder": "Charlotte Flair",
+     "ids": [
+      "charlotte"
+     ],
+     "start": "2017-11-14",
+     "end": "2018-04-10",
+     "days": 147,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Carmella",
+     "ids": [],
+     "start": "2018-04-10",
+     "end": "2018-08-19",
+     "days": 131,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Charlotte Flair",
+     "ids": [
+      "charlotte"
+     ],
+     "start": "2018-08-19",
+     "end": "2018-09-16",
+     "days": 28,
+     "event": "SummerSlam"
+    },
+    {
+     "holder": "Becky Lynch",
+     "ids": [
+      "becky"
+     ],
+     "start": "2018-09-16",
+     "end": "2018-12-16",
+     "days": 91,
+     "event": "Hell in a Cell"
+    },
+    {
+     "holder": "Asuka",
+     "ids": [
+      "asuka"
+     ],
+     "start": "2018-12-16",
+     "end": "2019-03-26",
+     "days": 100,
+     "event": "TLC: Tables, Ladders & Chairs"
+    },
+    {
+     "holder": "Charlotte Flair",
+     "ids": [
+      "charlotte"
+     ],
+     "start": "2019-03-26",
+     "end": "2019-04-08",
+     "days": 13,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Becky Lynch",
+     "ids": [
+      "becky"
+     ],
+     "start": "2019-04-08",
+     "end": "2019-05-19",
+     "days": 41,
+     "event": "WrestleMania 35"
+    },
+    {
+     "holder": "Charlotte Flair",
+     "ids": [
+      "charlotte"
+     ],
+     "start": "2019-05-19",
+     "end": "2019-05-19",
+     "days": 0,
+     "event": "Money in the Bank"
+    },
+    {
+     "holder": "Bayley",
+     "ids": [
+      "bayley"
+     ],
+     "start": "2019-05-19",
+     "end": "2019-10-06",
+     "days": 140,
+     "event": "Money in the Bank"
+    },
+    {
+     "holder": "Charlotte Flair",
+     "ids": [
+      "charlotte"
+     ],
+     "start": "2019-10-06",
+     "end": "2019-10-11",
+     "days": 5,
+     "event": "Hell in a Cell"
+    },
+    {
+     "holder": "Bayley",
+     "ids": [
+      "bayley"
+     ],
+     "start": "2019-10-11",
+     "end": "2020-10-25",
+     "days": 380,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Sasha Banks",
+     "ids": [
+      "mercedes"
+     ],
+     "start": "2020-10-25",
+     "end": "2021-04-10",
+     "days": 167,
+     "event": "Hell in a Cell"
+    },
+    {
+     "holder": "Bianca Belair",
+     "ids": [
+      "bianca"
+     ],
+     "start": "2021-04-10",
+     "end": "2021-08-21",
+     "days": 133,
+     "event": "WrestleMania 37 Night 1"
+    },
+    {
+     "holder": "Becky Lynch",
+     "ids": [
+      "becky"
+     ],
+     "start": "2021-08-21",
+     "end": "2021-10-22",
+     "days": 62,
+     "event": "SummerSlam"
+    },
+    {
+     "holder": "Charlotte Flair",
+     "ids": [
+      "charlotte"
+     ],
+     "start": "2021-10-22",
+     "end": "2022-05-08",
+     "days": 198,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Ronda Rousey",
+     "ids": [
+      "ronda"
+     ],
+     "start": "2022-05-08",
+     "end": "2022-07-02",
+     "days": 55,
+     "event": "WrestleMania Backlash"
+    },
+    {
+     "holder": "Liv Morgan",
+     "ids": [
+      "liv"
+     ],
+     "start": "2022-07-02",
+     "end": "2022-10-08",
+     "days": 98,
+     "event": "Money in the Bank"
+    },
+    {
+     "holder": "Ronda Rousey",
+     "ids": [
+      "ronda"
+     ],
+     "start": "2022-10-08",
+     "end": "2022-12-30",
+     "days": 83,
+     "event": "Extreme Rules"
+    },
+    {
+     "holder": "Charlotte Flair",
+     "ids": [
+      "charlotte"
+     ],
+     "start": "2022-12-30",
+     "end": "2023-04-01",
+     "days": 92,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Rhea Ripley",
+     "ids": [
+      "rhea"
+     ],
+     "start": "2023-04-01",
+     "end": "2024-04-15",
+     "days": 380,
+     "event": "WrestleMania 39 Night 1"
+    },
+    {
+     "holder": "Becky Lynch",
+     "ids": [
+      "becky"
+     ],
+     "start": "2024-04-22",
+     "end": "2024-05-25",
+     "days": 33,
+     "event": "Raw"
+    },
+    {
+     "holder": "Liv Morgan",
+     "ids": [
+      "liv"
+     ],
+     "start": "2024-05-25",
+     "end": "2025-01-06",
+     "days": 226,
+     "event": "King and Queen of the Ring"
+    },
+    {
+     "holder": "Rhea Ripley",
+     "ids": [
+      "rhea"
+     ],
+     "start": "2025-01-06",
+     "end": "2025-03-03",
+     "days": 56,
+     "event": "Raw premiere on Netflix"
+    },
+    {
+     "holder": "Iyo Sky",
+     "ids": [
+      "iyo"
+     ],
+     "start": "2025-03-03",
+     "end": "2025-07-13",
+     "days": 132,
+     "event": "Raw"
+    },
+    {
+     "holder": "Naomi",
+     "ids": [],
+     "start": "2025-07-13",
+     "end": "2025-08-18",
+     "days": 36,
+     "event": "Evolution"
+    },
+    {
+     "holder": "Stephanie Vaquer",
+     "ids": [],
+     "start": "2025-09-20",
+     "end": "2026-04-18",
+     "days": 210,
+     "event": "Wrestlepalooza"
+    },
+    {
+     "holder": "Liv Morgan",
+     "ids": [
+      "liv"
+     ],
+     "start": "2026-04-18",
+     "end": "2026-09-12",
+     "days": 147,
+     "event": "WrestleMania 42 Night 1"
+    },
+    {
+     "holder": "Stephanie Vaquer",
+     "ids": [],
+     "start": "2026-09-12",
+     "end": "2026-10-10",
+     "days": 28,
+     "event": "WWE South America Live Tour Night 4"
+    },
+    {
+     "holder": "Liv Morgan",
+     "ids": [
+      "liv"
+     ],
+     "start": "2026-10-10",
+     "end": null,
+     "days": 58,
+     "event": "Money in the Bank"
+    }
+   ]
+  },
+  {
+   "slug": "wwe-world-tag",
+   "promo": "WWE",
+   "name": "World Tag Team Championship",
+   "page": "List of World Tag Team Champions (WWE)",
+   "was": "the Raw Tag Team Championship until 2024",
+   "reigns": [
+    {
+     "holder": "The New Day (Big E, Kofi Kingston, and Xavier Woods)",
+     "ids": [
+      "bige",
+      "kofi",
+      "woods"
+     ],
+     "start": "2015-08-23",
+     "end": "2016-12-18",
+     "days": 483,
+     "event": "SummerSlam"
+    },
+    {
+     "holder": "Cesaro and Sheamus",
+     "ids": [
+      "sheamus",
+      "claudio"
+     ],
+     "start": "2016-12-18",
+     "end": "2017-01-29",
+     "days": 42,
+     "event": "Roadblock: End of the Line"
+    },
+    {
+     "holder": "Luke Gallows and Karl Anderson",
+     "ids": [
+      "club"
+     ],
+     "start": "2017-01-29",
+     "end": "2017-04-02",
+     "days": 63,
+     "event": "Royal Rumble Kickoff"
+    },
+    {
+     "holder": "The Hardy Boyz (Jeff Hardy and Matt Hardy)",
+     "ids": [],
+     "start": "2017-04-02",
+     "end": "2017-06-04",
+     "days": 63,
+     "event": "WrestleMania 33"
+    },
+    {
+     "holder": "Cesaro and Sheamus",
+     "ids": [
+      "sheamus",
+      "claudio"
+     ],
+     "start": "2017-06-04",
+     "end": "2017-08-20",
+     "days": 77,
+     "event": "Extreme Rules"
+    },
+    {
+     "holder": "Dean Ambrose and Seth Rollins",
+     "ids": [
+      "seth",
+      "moxley"
+     ],
+     "start": "2017-08-20",
+     "end": "2017-11-06",
+     "days": 78,
+     "event": "SummerSlam"
+    },
+    {
+     "holder": "Cesaro and Sheamus",
+     "ids": [
+      "sheamus",
+      "claudio"
+     ],
+     "start": "2017-11-06",
+     "end": "2017-12-25",
+     "days": 49,
+     "event": "Raw"
+    },
+    {
+     "holder": "Jason Jordan and Seth Rollins",
+     "ids": [
+      "seth"
+     ],
+     "start": "2017-12-25",
+     "end": "2018-01-28",
+     "days": 34,
+     "event": "Raw"
+    },
+    {
+     "holder": "Cesaro and Sheamus",
+     "ids": [
+      "sheamus",
+      "claudio"
+     ],
+     "start": "2018-01-28",
+     "end": "2018-04-08",
+     "days": 70,
+     "event": "Royal Rumble"
+    },
+    {
+     "holder": "Braun Strowman and Nicholas",
+     "ids": [
+      "strowman"
+     ],
+     "start": "2018-04-08",
+     "end": "2018-04-09",
+     "days": 1,
+     "event": "WrestleMania 34"
+    },
+    {
+     "holder": "Bray Wyatt and Matt Hardy",
+     "ids": [
+      "wyatt"
+     ],
+     "start": "2018-04-27",
+     "end": "2018-07-15",
+     "days": 79,
+     "event": "Greatest Royal Rumble"
+    },
+    {
+     "holder": "The B-Team (Bo Dallas and Curtis Axel)",
+     "ids": [],
+     "start": "2018-07-15",
+     "end": "2018-09-03",
+     "days": 50,
+     "event": "Extreme Rules"
+    },
+    {
+     "holder": "Dolph Ziggler and Drew McIntyre",
+     "ids": [
+      "drew",
+      "ziggler"
+     ],
+     "start": "2018-09-03",
+     "end": "2018-10-22",
+     "days": 49,
+     "event": "Raw"
+    },
+    {
+     "holder": "Dean Ambrose and Seth Rollins",
+     "ids": [
+      "seth",
+      "moxley"
+     ],
+     "start": "2018-10-22",
+     "end": "2018-11-05",
+     "days": 14,
+     "event": "Raw"
+    },
+    {
+     "holder": "AOP (Akam and Rezar)",
+     "ids": [],
+     "start": "2018-11-05",
+     "end": "2018-12-10",
+     "days": 35,
+     "event": "Raw"
+    },
+    {
+     "holder": "Bobby Roode and Chad Gable",
+     "ids": [],
+     "start": "2018-12-10",
+     "end": "2019-02-11",
+     "days": 63,
+     "event": "Raw"
+    },
+    {
+     "holder": "The Revival (Dash Wilder and Scott Dawson)",
+     "ids": [
+      "ftr"
+     ],
+     "start": "2019-02-11",
+     "end": "2019-04-07",
+     "days": 55,
+     "event": "Raw"
+    },
+    {
+     "holder": "Curt Hawkins and Zack Ryder",
+     "ids": [],
+     "start": "2019-04-07",
+     "end": "2019-06-10",
+     "days": 64,
+     "event": "WrestleMania 35 Kickoff"
+    },
+    {
+     "holder": "The Revival (Dash Wilder and Scott Dawson)",
+     "ids": [
+      "ftr"
+     ],
+     "start": "2019-06-10",
+     "end": "2019-07-29",
+     "days": 49,
+     "event": "Raw"
+    },
+    {
+     "holder": "The O.C. (Luke Gallows and Karl Anderson)",
+     "ids": [
+      "club"
+     ],
+     "start": "2019-07-29",
+     "end": "2019-08-19",
+     "days": 21,
+     "event": "Raw"
+    },
+    {
+     "holder": "Braun Strowman and Seth Rollins",
+     "ids": [
+      "seth",
+      "strowman"
+     ],
+     "start": "2019-08-19",
+     "end": "2019-09-15",
+     "days": 27,
+     "event": "Raw"
+    },
+    {
+     "holder": "Dolph Ziggler and Robert Roode",
+     "ids": [
+      "ziggler"
+     ],
+     "start": "2019-09-15",
+     "end": "2019-10-14",
+     "days": 29,
+     "event": "Clash of Champions"
+    },
+    {
+     "holder": "The Viking Raiders (Erik and Ivar)",
+     "ids": [],
+     "start": "2019-10-14",
+     "end": "2020-01-20",
+     "days": 98,
+     "event": "Raw"
+    },
+    {
+     "holder": "Buddy Murphy and Seth Rollins",
+     "ids": [
+      "seth",
+      "murphy"
+     ],
+     "start": "2020-01-20",
+     "end": "2020-03-02",
+     "days": 42,
+     "event": "Raw"
+    },
+    {
+     "holder": "The Street Profits (Montez Ford and Angelo Dawkins)",
+     "ids": [],
+     "start": "2020-03-02",
+     "end": "2020-10-12",
+     "days": 224,
+     "event": "Raw"
+    },
+    {
+     "holder": "The New Day (Kofi Kingston and Xavier Woods)",
+     "ids": [
+      "kofi",
+      "woods"
+     ],
+     "start": "2020-10-12",
+     "end": "2020-12-20",
+     "days": 69,
+     "event": "Raw"
+    },
+    {
+     "holder": "The Hurt Business (Cedric Alexander and Shelton Benjamin)",
+     "ids": [
+      "shelton"
+     ],
+     "start": "2020-12-20",
+     "end": "2021-03-15",
+     "days": 85,
+     "event": "TLC: Tables, Ladders & Chairs"
+    },
+    {
+     "holder": "The New Day (Kofi Kingston and Xavier Woods)",
+     "ids": [
+      "kofi",
+      "woods"
+     ],
+     "start": "2021-03-15",
+     "end": "2021-04-10",
+     "days": 26,
+     "event": "Raw"
+    },
+    {
+     "holder": "AJ Styles and Omos",
+     "ids": [
+      "aj",
+      "omos"
+     ],
+     "start": "2021-04-10",
+     "end": "2021-08-21",
+     "days": 133,
+     "event": "WrestleMania 37 Night 1"
+    },
+    {
+     "holder": "RK-Bro (Randy Orton and Riddle)",
+     "ids": [
+      "orton",
+      "riddle"
+     ],
+     "start": "2021-08-21",
+     "end": "2022-01-10",
+     "days": 142,
+     "event": "SummerSlam"
+    },
+    {
+     "holder": "Alpha Academy (Chad Gable and Otis)",
+     "ids": [],
+     "start": "2022-01-10",
+     "end": "2022-03-07",
+     "days": 56,
+     "event": "Raw"
+    },
+    {
+     "holder": "RK-Bro (Randy Orton and Riddle)",
+     "ids": [
+      "orton",
+      "riddle"
+     ],
+     "start": "2022-03-07",
+     "end": "2022-05-20",
+     "days": 74,
+     "event": "Raw"
+    },
+    {
+     "holder": "The Usos (Jey Uso and Jimmy Uso)",
+     "ids": [
+      "jey",
+      "jimmy"
+     ],
+     "start": "2022-05-20",
+     "end": "2023-04-01",
+     "days": 316,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Kevin Owens and Sami Zayn",
+     "ids": [
+      "ko",
+      "sami"
+     ],
+     "start": "2023-04-01",
+     "end": "2023-09-02",
+     "days": 154,
+     "event": "WrestleMania 39 Night 1"
+    },
+    {
+     "holder": "The Judgment Day (Damian Priest and Finn Bálor)",
+     "ids": [
+      "balor",
+      "priest"
+     ],
+     "start": "2023-09-02",
+     "end": "2023-10-07",
+     "days": 35,
+     "event": "Payback"
+    },
+    {
+     "holder": "Cody Rhodes and Jey Uso",
+     "ids": [
+      "cody",
+      "jey"
+     ],
+     "start": "2023-10-07",
+     "end": "2023-10-16",
+     "days": 9,
+     "event": "Fastlane"
+    },
+    {
+     "holder": "The Judgment Day (Damian Priest and Finn Bálor)",
+     "ids": [
+      "balor",
+      "priest"
+     ],
+     "start": "2023-10-16",
+     "end": "2024-04-06",
+     "days": 173,
+     "event": "Raw"
+    },
+    {
+     "holder": "Awesome Truth (The Miz and R-Truth)",
+     "ids": [
+      "miz"
+     ],
+     "start": "2024-04-06",
+     "end": "2024-06-24",
+     "days": 79,
+     "event": "WrestleMania XL Night 1"
+    },
+    {
+     "holder": "The Judgment Day (Finn Bálor and JD McDonagh)",
+     "ids": [
+      "balor"
+     ],
+     "start": "2024-06-24",
+     "end": "2024-12-16",
+     "days": 175,
+     "event": "Raw"
+    },
+    {
+     "holder": "War Raiders (Erik and Ivar)",
+     "ids": [],
+     "start": "2024-12-16",
+     "end": "2025-04-19",
+     "days": 124,
+     "event": "Raw"
+    },
+    {
+     "holder": "The New Day (Kofi Kingston and Xavier Woods)",
+     "ids": [
+      "kofi",
+      "woods"
+     ],
+     "start": "2025-04-19",
+     "end": "2025-06-30",
+     "days": 72,
+     "event": "WrestleMania 41 Night 1"
+    },
+    {
+     "holder": "The Judgment Day (Finn Bálor and JD McDonagh)",
+     "ids": [
+      "balor"
+     ],
+     "start": "2025-06-30",
+     "end": "2025-10-20",
+     "days": 112,
+     "event": "Raw"
+    },
+    {
+     "holder": "AJ Styles and Dragon Lee",
+     "ids": [
+      "aj"
+     ],
+     "start": "2025-10-20",
+     "end": "2025-12-29",
+     "days": 70,
+     "event": "Raw"
+    },
+    {
+     "holder": "The Usos (Jey Uso and Jimmy Uso)",
+     "ids": [
+      "jey",
+      "jimmy"
+     ],
+     "start": "2025-12-29",
+     "end": "2026-03-30",
+     "days": 91,
+     "event": "Raw"
+    },
+    {
+     "holder": "The Vision (Austin Theory and Logan Paul/Bron Breakker)",
+     "ids": [
+      "bron"
+     ],
+     "start": "2026-03-30",
+     "end": "2026-06-22",
+     "days": 84,
+     "event": "Raw"
+    },
+    {
+     "holder": "The Street Profits (Montez Ford and Angelo Dawkins)",
+     "ids": [],
+     "start": "2026-06-22",
+     "end": "2026-07-06",
+     "days": 14,
+     "event": "Raw"
+    },
+    {
+     "holder": "The Vision (Bron Breakker and Austin Theory)",
+     "ids": [
+      "bron"
+     ],
+     "start": "2026-07-06",
+     "end": "2026-11-07",
+     "days": 124,
+     "event": "Raw"
+    },
+    {
+     "holder": "Penta and Je'Von Evans",
+     "ids": [],
+     "start": "2026-11-07",
+     "end": null,
+     "days": 30,
+     "event": "Crown Jewel"
+    }
+   ]
+  },
+  {
+   "slug": "wwe-tag",
+   "promo": "WWE",
+   "name": "WWE Tag Team Championship",
+   "page": "List of WWE Tag Team Champions",
+   "was": "the SmackDown Tag Team Championship until 2024",
+   "reigns": [
+    {
+     "holder": "Heath Slater and Rhyno",
+     "ids": [],
+     "start": "2016-09-11",
+     "end": "2016-12-04",
+     "days": 84,
+     "event": "Backlash"
+    },
+    {
+     "holder": "The Wyatt Family (Bray Wyatt, Luke Harper, and Randy Orton)",
+     "ids": [
+      "wyatt",
+      "orton",
+      "harper"
+     ],
+     "start": "2016-12-04",
+     "end": "2016-12-27",
+     "days": 23,
+     "event": "TLC: Tables, Ladders & Chairs"
+    },
+    {
+     "holder": "American Alpha (Chad Gable and Jason Jordan)",
+     "ids": [],
+     "start": "2016-12-27",
+     "end": "2017-03-21",
+     "days": 84,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "The Usos (Jey Uso and Jimmy Uso)",
+     "ids": [
+      "jey",
+      "jimmy"
+     ],
+     "start": "2017-03-21",
+     "end": "2017-07-23",
+     "days": 124,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "The New Day (Big E, Kofi Kingston, and Xavier Woods)",
+     "ids": [
+      "bige",
+      "kofi",
+      "woods"
+     ],
+     "start": "2017-07-23",
+     "end": "2017-08-20",
+     "days": 28,
+     "event": "Battleground"
+    },
+    {
+     "holder": "The Usos (Jey Uso and Jimmy Uso)",
+     "ids": [
+      "jey",
+      "jimmy"
+     ],
+     "start": "2017-08-20",
+     "end": "2017-09-12",
+     "days": 23,
+     "event": "SummerSlam Kickoff"
+    },
+    {
+     "holder": "The New Day (Big E, Kofi Kingston, and Xavier Woods)",
+     "ids": [
+      "bige",
+      "kofi",
+      "woods"
+     ],
+     "start": "2017-09-12",
+     "end": "2017-10-08",
+     "days": 26,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "The Usos (Jey Uso and Jimmy Uso)",
+     "ids": [
+      "jey",
+      "jimmy"
+     ],
+     "start": "2017-10-08",
+     "end": "2018-04-08",
+     "days": 182,
+     "event": "Hell in a Cell"
+    },
+    {
+     "holder": "The Bludgeon Brothers (Harper and Rowan)",
+     "ids": [
+      "harper"
+     ],
+     "start": "2018-04-08",
+     "end": "2018-08-21",
+     "days": 135,
+     "event": "WrestleMania 34"
+    },
+    {
+     "holder": "The New Day (Big E, Kofi Kingston, and Xavier Woods)",
+     "ids": [
+      "bige",
+      "kofi",
+      "woods"
+     ],
+     "start": "2018-08-21",
+     "end": "2018-10-16",
+     "days": 56,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "The Bar (Cesaro and Sheamus)",
+     "ids": [
+      "sheamus",
+      "claudio"
+     ],
+     "start": "2018-10-16",
+     "end": "2019-01-27",
+     "days": 103,
+     "event": "SmackDown 1000"
+    },
+    {
+     "holder": "The Miz and Shane McMahon",
+     "ids": [
+      "miz",
+      "shane"
+     ],
+     "start": "2019-01-27",
+     "end": "2019-02-17",
+     "days": 21,
+     "event": "Royal Rumble"
+    },
+    {
+     "holder": "The Usos (Jey Uso and Jimmy Uso)",
+     "ids": [
+      "jey",
+      "jimmy"
+     ],
+     "start": "2019-02-17",
+     "end": "2019-04-09",
+     "days": 51,
+     "event": "Elimination Chamber"
+    },
+    {
+     "holder": "The Hardy Boyz (Jeff Hardy and Matt Hardy)",
+     "ids": [],
+     "start": "2019-04-09",
+     "end": "2019-04-30",
+     "days": 21,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Daniel Bryan and Rowan",
+     "ids": [
+      "danielson"
+     ],
+     "start": "2019-05-07",
+     "end": "2019-07-14",
+     "days": 68,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "The New Day (Big E, Kofi Kingston, and Xavier Woods)",
+     "ids": [
+      "bige",
+      "kofi",
+      "woods"
+     ],
+     "start": "2019-07-14",
+     "end": "2019-09-15",
+     "days": 63,
+     "event": "Extreme Rules"
+    },
+    {
+     "holder": "The Revival (Dash Wilder and Scott Dawson)",
+     "ids": [
+      "ftr"
+     ],
+     "start": "2019-09-15",
+     "end": "2019-11-08",
+     "days": 54,
+     "event": "Clash of Champions"
+    },
+    {
+     "holder": "The New Day (Big E, Kofi Kingston, and Xavier Woods)",
+     "ids": [
+      "bige",
+      "kofi",
+      "woods"
+     ],
+     "start": "2019-11-08",
+     "end": "2020-02-27",
+     "days": 111,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "The Miz and John Morrison",
+     "ids": [
+      "miz"
+     ],
+     "start": "2020-02-27",
+     "end": "2020-04-17",
+     "days": 50,
+     "event": "Super ShowDown"
+    },
+    {
+     "holder": "The New Day (Big E, Kofi Kingston, and Xavier Woods)",
+     "ids": [
+      "bige",
+      "kofi",
+      "woods"
+     ],
+     "start": "2020-04-17",
+     "end": "2020-07-19",
+     "days": 93,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Shinsuke Nakamura and Cesaro",
+     "ids": [
+      "nakamura",
+      "claudio"
+     ],
+     "start": "2020-07-19",
+     "end": "2020-10-09",
+     "days": 82,
+     "event": "The Horror Show at Extreme Rules"
+    },
+    {
+     "holder": "The New Day (Kofi Kingston and Xavier Woods)",
+     "ids": [
+      "kofi",
+      "woods"
+     ],
+     "start": "2020-10-09",
+     "end": "2020-10-12",
+     "days": 3,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "The Street Profits (Angelo Dawkins and Montez Ford)",
+     "ids": [],
+     "start": "2020-10-12",
+     "end": "2021-01-08",
+     "days": 88,
+     "event": "Raw"
+    },
+    {
+     "holder": "Dolph Ziggler and Robert Roode",
+     "ids": [
+      "ziggler"
+     ],
+     "start": "2021-01-08",
+     "end": "2021-05-16",
+     "days": 128,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Rey Mysterio and Dominik Mysterio",
+     "ids": [
+      "dominik",
+      "rey"
+     ],
+     "start": "2021-05-16",
+     "end": "2021-07-18",
+     "days": 63,
+     "event": "WrestleMania Backlash"
+    },
+    {
+     "holder": "The Usos (Jey Uso and Jimmy Uso)",
+     "ids": [
+      "jey",
+      "jimmy"
+     ],
+     "start": "2021-07-18",
+     "end": "2023-04-01",
+     "days": 622,
+     "event": "Money in the Bank Kickoff"
+    },
+    {
+     "holder": "Kevin Owens and Sami Zayn",
+     "ids": [
+      "ko",
+      "sami"
+     ],
+     "start": "2023-04-01",
+     "end": "2023-09-02",
+     "days": 154,
+     "event": "WrestleMania 39 Night 1"
+    },
+    {
+     "holder": "The Judgment Day (Damian Priest and Finn Bálor)",
+     "ids": [
+      "balor",
+      "priest"
+     ],
+     "start": "2023-09-02",
+     "end": "2023-10-07",
+     "days": 35,
+     "event": "Payback"
+    },
+    {
+     "holder": "Cody Rhodes and Jey Uso",
+     "ids": [
+      "cody",
+      "jey"
+     ],
+     "start": "2023-10-07",
+     "end": "2023-10-16",
+     "days": 9,
+     "event": "Fastlane"
+    },
+    {
+     "holder": "The Judgment Day (Damian Priest and Finn Bálor)",
+     "ids": [
+      "balor",
+      "priest"
+     ],
+     "start": "2023-10-16",
+     "end": "2024-04-06",
+     "days": 173,
+     "event": "Raw"
+    },
+    {
+     "holder": "A-Town Down Under (Austin Theory and Grayson Waller)",
+     "ids": [],
+     "start": "2024-04-06",
+     "end": "2024-07-05",
+     "days": 90,
+     "event": "WrestleMania XL Night 1"
+    },
+    {
+     "holder": "#DIY (Johnny Gargano and Tommaso Ciampa)",
+     "ids": [],
+     "start": "2024-07-05",
+     "end": "2024-08-02",
+     "days": 28,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "The Bloodline (Tama Tonga and Jacob Fatu/Tonga Loa)",
+     "ids": [
+      "fatu",
+      "tama"
+     ],
+     "start": "2024-08-02",
+     "end": "2024-10-25",
+     "days": 84,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Motor City Machine Guns (Alex Shelley and Chris Sabin)",
+     "ids": [],
+     "start": "2024-10-25",
+     "end": "2024-12-06",
+     "days": 42,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "#DIY (Johnny Gargano and Tommaso Ciampa)",
+     "ids": [],
+     "start": "2024-12-06",
+     "end": "2025-03-14",
+     "days": 98,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "The Street Profits (Angelo Dawkins and Montez Ford)",
+     "ids": [],
+     "start": "2025-03-14",
+     "end": "2025-07-11",
+     "days": 119,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "The Wyatt Sicks (Dexter Lumis and Joe Gacy)",
+     "ids": [],
+     "start": "2025-07-11",
+     "end": "2026-01-23",
+     "days": 196,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "The MFTs (Solo Sikoa and Tama Tonga)",
+     "ids": [
+      "solo",
+      "tama"
+     ],
+     "start": "2026-01-23",
+     "end": "2026-03-20",
+     "days": 56,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Damian Priest and R-Truth",
+     "ids": [
+      "priest"
+     ],
+     "start": "2026-03-20",
+     "end": "2026-08-14",
+     "days": 147,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "The MFTs (Tama Tonga and Talla Tonga)",
+     "ids": [
+      "tama"
+     ],
+     "start": "2026-08-14",
+     "end": null,
+     "days": 115,
+     "event": "SmackDown"
+    }
+   ]
+  },
+  {
+   "slug": "wwe-womens-tag",
+   "promo": "WWE",
+   "name": "WWE Women's Tag Team Championship",
+   "page": "List of WWE Women's Tag Team Champions",
+   "was": "",
+   "reigns": [
+    {
+     "holder": "The Boss 'n' Hug Connection (Bayley and Sasha Banks)",
+     "ids": [
+      "mercedes",
+      "bayley"
+     ],
+     "start": "2019-02-17",
+     "end": "2019-04-07",
+     "days": 49,
+     "event": "Elimination Chamber"
+    },
+    {
+     "holder": "The IIconics (Billie Kay and Peyton Royce)",
+     "ids": [],
+     "start": "2019-04-07",
+     "end": "2019-08-05",
+     "days": 120,
+     "event": "WrestleMania 35"
+    },
+    {
+     "holder": "Alexa Bliss and Nikki Cross",
+     "ids": [
+      "alexa"
+     ],
+     "start": "2019-08-05",
+     "end": "2019-10-06",
+     "days": 62,
+     "event": "Raw"
+    },
+    {
+     "holder": "The Kabuki Warriors (Asuka and Kairi Sane)",
+     "ids": [
+      "asuka"
+     ],
+     "start": "2019-10-06",
+     "end": "2020-05-26",
+     "days": 233,
+     "event": "Hell in a Cell"
+    },
+    {
+     "holder": "Bayley and Sasha Banks",
+     "ids": [
+      "mercedes",
+      "bayley"
+     ],
+     "start": "2020-05-26",
+     "end": "2020-08-30",
+     "days": 96,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Nia Jax and Shayna Baszler",
+     "ids": [],
+     "start": "2020-08-30",
+     "end": "2020-12-20",
+     "days": 112,
+     "event": "Payback"
+    },
+    {
+     "holder": "Asuka and Charlotte Flair",
+     "ids": [
+      "charlotte",
+      "asuka"
+     ],
+     "start": "2020-12-20",
+     "end": "2021-01-31",
+     "days": 42,
+     "event": "TLC: Tables, Ladders & Chairs"
+    },
+    {
+     "holder": "Nia Jax and Shayna Baszler",
+     "ids": [],
+     "start": "2021-01-31",
+     "end": "2021-05-14",
+     "days": 103,
+     "event": "Royal Rumble Kickoff"
+    },
+    {
+     "holder": "Natalya and Tamina",
+     "ids": [],
+     "start": "2021-05-14",
+     "end": "2021-09-20",
+     "days": 129,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Nikki A.S.H. and Rhea Ripley",
+     "ids": [
+      "rhea"
+     ],
+     "start": "2021-09-20",
+     "end": "2021-11-22",
+     "days": 63,
+     "event": "Raw"
+    },
+    {
+     "holder": "Carmella and Queen Zelina",
+     "ids": [],
+     "start": "2021-11-22",
+     "end": "2022-04-03",
+     "days": 132,
+     "event": "Raw"
+    },
+    {
+     "holder": "Naomi and Sasha Banks",
+     "ids": [
+      "mercedes"
+     ],
+     "start": "2022-04-03",
+     "end": "2022-05-20",
+     "days": 47,
+     "event": "WrestleMania 38 Night 2"
+    },
+    {
+     "holder": "Aliyah and Raquel Rodriguez",
+     "ids": [],
+     "start": "2022-08-29",
+     "end": "2022-09-12",
+     "days": 14,
+     "event": "Raw"
+    },
+    {
+     "holder": "Damage CTRL (Dakota Kai and Iyo Sky)",
+     "ids": [
+      "iyo"
+     ],
+     "start": "2022-09-12",
+     "end": "2022-10-31",
+     "days": 49,
+     "event": "Raw"
+    },
+    {
+     "holder": "Alexa Bliss and Asuka",
+     "ids": [
+      "alexa",
+      "asuka"
+     ],
+     "start": "2022-10-31",
+     "end": "2022-11-05",
+     "days": 5,
+     "event": "Raw"
+    },
+    {
+     "holder": "Damage CTRL (Dakota Kai and Iyo Sky)",
+     "ids": [
+      "iyo"
+     ],
+     "start": "2022-11-05",
+     "end": "2023-02-27",
+     "days": 114,
+     "event": "Crown Jewel"
+    },
+    {
+     "holder": "Becky Lynch and Lita",
+     "ids": [
+      "becky"
+     ],
+     "start": "2023-02-27",
+     "end": "2023-04-10",
+     "days": 42,
+     "event": "Raw"
+    },
+    {
+     "holder": "Liv Morgan and Raquel Rodriguez",
+     "ids": [
+      "liv"
+     ],
+     "start": "2023-04-10",
+     "end": "2023-05-19",
+     "days": 39,
+     "event": "Raw"
+    },
+    {
+     "holder": "Ronda Rousey and Shayna Baszler",
+     "ids": [
+      "ronda"
+     ],
+     "start": "2023-05-29",
+     "end": "2023-07-01",
+     "days": 33,
+     "event": "Raw"
+    },
+    {
+     "holder": "Liv Morgan and Raquel Rodriguez",
+     "ids": [
+      "liv"
+     ],
+     "start": "2023-07-01",
+     "end": "2023-07-17",
+     "days": 16,
+     "event": "Money in the Bank"
+    },
+    {
+     "holder": "Chelsea Green and Sonya Deville/Piper Niven",
+     "ids": [],
+     "start": "2023-07-17",
+     "end": "2023-12-18",
+     "days": 154,
+     "event": "Raw"
+    },
+    {
+     "holder": "Katana Chance and Kayden Carter",
+     "ids": [],
+     "start": "2023-12-18",
+     "end": "2024-01-26",
+     "days": 39,
+     "event": "Raw"
+    },
+    {
+     "holder": "The Kabuki Warriors (Asuka and Kairi Sane)",
+     "ids": [
+      "asuka"
+     ],
+     "start": "2024-01-26",
+     "end": "2024-05-04",
+     "days": 99,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Bianca Belair and Jade Cargill",
+     "ids": [
+      "bianca",
+      "jade"
+     ],
+     "start": "2024-05-04",
+     "end": "2024-06-15",
+     "days": 42,
+     "event": "Backlash"
+    },
+    {
+     "holder": "The Unholy Union (Alba Fyre and Isla Dawn)",
+     "ids": [],
+     "start": "2024-06-15",
+     "end": "2024-08-31",
+     "days": 77,
+     "event": "Clash at the Castle"
+    },
+    {
+     "holder": "Bianca Belair and Jade Cargill/Naomi",
+     "ids": [
+      "bianca",
+      "jade"
+     ],
+     "start": "2024-08-31",
+     "end": "2025-02-24",
+     "days": 177,
+     "event": "Bash in Berlin"
+    },
+    {
+     "holder": "Liv Morgan and Raquel Rodriguez",
+     "ids": [
+      "liv"
+     ],
+     "start": "2025-02-24",
+     "end": "2025-04-20",
+     "days": 55,
+     "event": "Raw"
+    },
+    {
+     "holder": "Becky Lynch and Lyra Valkyria",
+     "ids": [
+      "becky"
+     ],
+     "start": "2025-04-20",
+     "end": "2025-04-21",
+     "days": 1,
+     "event": "WrestleMania 41 Night 2"
+    },
+    {
+     "holder": "Liv Morgan and Raquel Rodriguez",
+     "ids": [
+      "liv"
+     ],
+     "start": "2025-04-21",
+     "end": "2025-06-30",
+     "days": 70,
+     "event": "Raw"
+    },
+    {
+     "holder": "The Judgment Day (Raquel Rodriguez and Roxanne Perez)",
+     "ids": [],
+     "start": "2025-06-30",
+     "end": "2025-08-02",
+     "days": 33,
+     "event": "Raw"
+    },
+    {
+     "holder": "Alexa Bliss and Charlotte Flair",
+     "ids": [
+      "charlotte",
+      "alexa"
+     ],
+     "start": "2025-08-02",
+     "end": "2025-11-10",
+     "days": 100,
+     "event": "SummerSlam Night 1"
+    },
+    {
+     "holder": "The Kabuki Warriors (Asuka and Kairi Sane)",
+     "ids": [
+      "asuka"
+     ],
+     "start": "2025-11-10",
+     "end": "2026-01-05",
+     "days": 56,
+     "event": "Raw"
+    },
+    {
+     "holder": "Rhiyo (Rhea Ripley and Iyo Sky)",
+     "ids": [
+      "iyo",
+      "rhea"
+     ],
+     "start": "2026-01-05",
+     "end": "2026-02-27",
+     "days": 53,
+     "event": "Raw on Netflix Anniversary Show"
+    },
+    {
+     "holder": "The Irresistible Forces (Nia Jax and Lash Legend)",
+     "ids": [],
+     "start": "2026-02-27",
+     "end": "2026-04-18",
+     "days": 50,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Brie Bella and Paige",
+     "ids": [
+      "saraya"
+     ],
+     "start": "2026-04-18",
+     "end": "2026-07-18",
+     "days": 91,
+     "event": "WrestleMania 42 Night 1"
+    },
+    {
+     "holder": "Fatal Influence (Fallon Henley and Lainey Reid)",
+     "ids": [],
+     "start": "2026-07-18",
+     "end": "2026-10-09",
+     "days": 83,
+     "event": "Saturday Night's Main Event XLV"
+    },
+    {
+     "holder": "Alexa Bliss and Tatum Paxley",
+     "ids": [
+      "alexa"
+     ],
+     "start": "2026-10-09",
+     "end": "2026-10-23",
+     "days": 14,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Michin and B-Fab",
+     "ids": [],
+     "start": "2026-10-23",
+     "end": "2026-11-23",
+     "days": 31,
+     "event": "SmackDown"
+    },
+    {
+     "holder": "Alexa Bliss and Tatum Paxley",
+     "ids": [
+      "alexa"
+     ],
+     "start": "2026-11-23",
+     "end": null,
+     "days": 14,
+     "event": "SmackDown"
+    }
+   ]
+  },
+  {
+   "slug": "aew-world",
+   "promo": "AEW",
+   "name": "AEW World Championship",
+   "page": "List of AEW World Champions",
+   "was": "",
+   "reigns": [
+    {
+     "holder": "Chris Jericho",
+     "ids": [
+      "jericho"
+     ],
+     "start": "2019-08-31",
+     "end": "2020-02-29",
+     "days": 182,
+     "event": "All Out"
+    },
+    {
+     "holder": "Jon Moxley",
+     "ids": [
+      "moxley"
+     ],
+     "start": "2020-02-29",
+     "end": "2020-12-02",
+     "days": 277,
+     "event": "Revolution"
+    },
+    {
+     "holder": "Kenny Omega",
+     "ids": [
+      "omega"
+     ],
+     "start": "2020-12-02",
+     "end": "2021-11-13",
+     "days": 346,
+     "event": "Dynamite: Winter Is Coming"
+    },
+    {
+     "holder": "\"Hangman\" Adam Page",
+     "ids": [
+      "hangman"
+     ],
+     "start": "2021-11-13",
+     "end": "2022-05-29",
+     "days": 197,
+     "event": "Full Gear"
+    },
+    {
+     "holder": "CM Punk",
+     "ids": [
+      "punk"
+     ],
+     "start": "2022-05-29",
+     "end": "2022-06-26",
+     "days": 28,
+     "event": "Double or Nothing"
+    },
+    {
+     "holder": "Jon Moxley (Interim)",
+     "ids": [
+      "moxley"
+     ],
+     "start": "2022-06-26",
+     "end": "2022-08-24",
+     "days": 59,
+     "event": "Forbidden Door"
+    },
+    {
+     "holder": "Jon Moxley",
+     "ids": [
+      "moxley"
+     ],
+     "start": "2022-08-24",
+     "end": "2022-09-04",
+     "days": 11,
+     "event": "Dynamite"
+    },
+    {
+     "holder": "CM Punk",
+     "ids": [
+      "punk"
+     ],
+     "start": "2022-09-04",
+     "end": "2022-09-07",
+     "days": 3,
+     "event": "All Out"
+    },
+    {
+     "holder": "Jon Moxley",
+     "ids": [
+      "moxley"
+     ],
+     "start": "2022-09-21",
+     "end": "2022-11-19",
+     "days": 59,
+     "event": "Dynamite: Grand Slam"
+    },
+    {
+     "holder": "MJF",
+     "ids": [
+      "mjf"
+     ],
+     "start": "2022-11-19",
+     "end": "2023-12-30",
+     "days": 406,
+     "event": "Full Gear"
+    },
+    {
+     "holder": "Samoa Joe",
+     "ids": [
+      "joe"
+     ],
+     "start": "2023-12-30",
+     "end": "2024-04-21",
+     "days": 113,
+     "event": "Worlds End"
+    },
+    {
+     "holder": "Swerve Strickland",
+     "ids": [
+      "swerve"
+     ],
+     "start": "2024-04-21",
+     "end": "2024-08-25",
+     "days": 126,
+     "event": "Dynasty"
+    },
+    {
+     "holder": "Bryan Danielson",
+     "ids": [
+      "danielson"
+     ],
+     "start": "2024-08-25",
+     "end": "2024-10-12",
+     "days": 48,
+     "event": "All In"
+    },
+    {
+     "holder": "Jon Moxley",
+     "ids": [
+      "moxley"
+     ],
+     "start": "2024-10-12",
+     "end": "2025-07-12",
+     "days": 273,
+     "event": "WrestleDream"
+    },
+    {
+     "holder": "\"Hangman\" Adam Page",
+     "ids": [
+      "hangman"
+     ],
+     "start": "2025-07-12",
+     "end": "2025-11-22",
+     "days": 133,
+     "event": "All In"
+    },
+    {
+     "holder": "Samoa Joe",
+     "ids": [
+      "joe"
+     ],
+     "start": "2025-11-22",
+     "end": "2025-12-27",
+     "days": 35,
+     "event": "Full Gear"
+    },
+    {
+     "holder": "MJF",
+     "ids": [
+      "mjf"
+     ],
+     "start": "2025-12-27",
+     "end": "2026-04-15",
+     "days": 109,
+     "event": "Worlds End"
+    },
+    {
+     "holder": "Darby Allin",
+     "ids": [
+      "darby"
+     ],
+     "start": "2026-04-15",
+     "end": "2026-05-24",
+     "days": 39,
+     "event": "Dynamite: Spring BreakThru"
+    },
+    {
+     "holder": "MJF",
+     "ids": [
+      "mjf"
+     ],
+     "start": "2026-05-24",
+     "end": "2026-07-08",
+     "days": 45,
+     "event": "Double or Nothing"
+    },
+    {
+     "holder": "Kenny Omega",
+     "ids": [
+      "omega"
+     ],
+     "start": "2026-07-08",
+     "end": "2026-08-30",
+     "days": 53,
+     "event": "Dynamite: Beach Break"
+    },
+    {
+     "holder": "Will Ospreay",
+     "ids": [
+      "ospreay"
+     ],
+     "start": "2026-08-30",
+     "end": "2026-12-02",
+     "days": 94,
+     "event": "All In"
+    }
+   ]
+  },
+  {
+   "slug": "aew-womens-world",
+   "promo": "AEW",
+   "name": "AEW Women's World Championship",
+   "page": "List of AEW Women's World Champions",
+   "was": "",
+   "reigns": [
+    {
+     "holder": "Riho",
+     "ids": [],
+     "start": "2019-10-02",
+     "end": "2020-02-12",
+     "days": 133,
+     "event": "Dynamite"
+    },
+    {
+     "holder": "Nyla Rose",
+     "ids": [],
+     "start": "2020-02-12",
+     "end": "2020-05-23",
+     "days": 101,
+     "event": "Dynamite"
+    },
+    {
+     "holder": "Hikaru Shida",
+     "ids": [],
+     "start": "2020-05-23",
+     "end": "2021-05-30",
+     "days": 372,
+     "event": "Double or Nothing"
+    },
+    {
+     "holder": "Dr. Britt Baker, D.M.D.",
+     "ids": [
+      "britt"
+     ],
+     "start": "2021-05-30",
+     "end": "2022-03-16",
+     "days": 290,
+     "event": "Double or Nothing"
+    },
+    {
+     "holder": "Thunder Rosa",
+     "ids": [
+      "rosa"
+     ],
+     "start": "2022-03-16",
+     "end": "2022-09-04",
+     "days": 172,
+     "event": "Dynamite: St. Patrick's Day Slam"
+    },
+    {
+     "holder": "Toni Storm",
+     "ids": [
+      "toni"
+     ],
+     "start": "2022-09-04",
+     "end": "2022-11-19",
+     "days": 76,
+     "event": "All Out"
+    },
+    {
+     "holder": "Jamie Hayter",
+     "ids": [],
+     "start": "2022-11-19",
+     "end": "2023-05-28",
+     "days": 190,
+     "event": "Full Gear"
+    },
+    {
+     "holder": "Toni Storm",
+     "ids": [
+      "toni"
+     ],
+     "start": "2023-05-28",
+     "end": "2023-08-02",
+     "days": 66,
+     "event": "Double or Nothing"
+    },
+    {
+     "holder": "Hikaru Shida",
+     "ids": [],
+     "start": "2023-08-02",
+     "end": "2023-08-27",
+     "days": 25,
+     "event": "Dynamite: 200"
+    },
+    {
+     "holder": "Saraya",
+     "ids": [
+      "saraya"
+     ],
+     "start": "2023-08-27",
+     "end": "2023-10-10",
+     "days": 44,
+     "event": "All In"
+    },
+    {
+     "holder": "Hikaru Shida",
+     "ids": [],
+     "start": "2023-10-10",
+     "end": "2023-11-18",
+     "days": 39,
+     "event": "Dynamite: Title Tuesday"
+    },
+    {
+     "holder": "\"Timeless\" Toni Storm",
+     "ids": [
+      "toni"
+     ],
+     "start": "2023-11-18",
+     "end": "2024-08-25",
+     "days": 281,
+     "event": "Full Gear"
+    },
+    {
+     "holder": "Mariah May",
+     "ids": [
+      "mariah"
+     ],
+     "start": "2024-08-25",
+     "end": "2025-02-15",
+     "days": 174,
+     "event": "All In"
+    },
+    {
+     "holder": "\"Timeless\" Toni Storm",
+     "ids": [
+      "toni"
+     ],
+     "start": "2025-02-15",
+     "end": "2025-09-20",
+     "days": 217,
+     "event": "Grand Slam Australia"
+    },
+    {
+     "holder": "Kris Statlander",
+     "ids": [
+      "statlander"
+     ],
+     "start": "2025-09-20",
+     "end": "2026-02-11",
+     "days": 144,
+     "event": "All Out"
+    },
+    {
+     "holder": "Thekla",
+     "ids": [],
+     "start": "2026-02-11",
+     "end": "2026-07-26",
+     "days": 165,
+     "event": "Dynamite"
+    },
+    {
+     "holder": "Willow Nightingale",
+     "ids": [
+      "willow"
+     ],
+     "start": "2026-07-26",
+     "end": "2026-08-30",
+     "days": 35,
+     "event": "Redemption"
+    },
+    {
+     "holder": "Mercedes Moné",
+     "ids": [
+      "mercedes"
+     ],
+     "start": "2026-08-30",
+     "end": null,
+     "days": 99,
+     "event": "All In"
+    }
+   ]
+  },
+  {
+   "slug": "aew-tnt",
+   "promo": "AEW",
+   "name": "TNT Championship",
+   "page": "List of AEW TNT Champions",
+   "was": "",
+   "reigns": [
+    {
+     "holder": "Cody",
+     "ids": [
+      "cody"
+     ],
+     "start": "2020-05-23",
+     "end": "2020-08-13",
+     "days": 82,
+     "event": "Double or Nothing"
+    },
+    {
+     "holder": "Mr. Brodie Lee",
+     "ids": [
+      "harper"
+     ],
+     "start": "2020-08-13",
+     "end": "2020-10-07",
+     "days": 55,
+     "event": "Dynamite"
+    },
+    {
+     "holder": "Cody",
+     "ids": [
+      "cody"
+     ],
+     "start": "2020-10-07",
+     "end": "2020-11-07",
+     "days": 31,
+     "event": "Dynamite: Chris Jericho's 30th Anniversary Celebration"
+    },
+    {
+     "holder": "Darby Allin",
+     "ids": [
+      "darby"
+     ],
+     "start": "2020-11-07",
+     "end": "2021-05-12",
+     "days": 186,
+     "event": "Full Gear"
+    },
+    {
+     "holder": "Miro",
+     "ids": [
+      "miro"
+     ],
+     "start": "2021-05-12",
+     "end": "2021-09-29",
+     "days": 140,
+     "event": "Dynamite"
+    },
+    {
+     "holder": "Sammy Guevara",
+     "ids": [
+      "sammy"
+     ],
+     "start": "2021-09-29",
+     "end": "2021-12-22",
+     "days": 84,
+     "event": "Dynamite"
+    },
+    {
+     "holder": "Cody Rhodes",
+     "ids": [
+      "cody"
+     ],
+     "start": "2021-12-22",
+     "end": "2022-01-08",
+     "days": 17,
+     "event": "Rampage: Holiday Bash"
+    },
+    {
+     "holder": "Sammy Guevara (Interim)",
+     "ids": [
+      "sammy"
+     ],
+     "start": "2022-01-08",
+     "end": "2022-01-26",
+     "days": 18,
+     "event": "Battle of the Belts I"
+    },
+    {
+     "holder": "Sammy Guevara",
+     "ids": [
+      "sammy"
+     ],
+     "start": "2022-01-26",
+     "end": "2022-03-09",
+     "days": 42,
+     "event": "Dynamite: Beach Break"
+    },
+    {
+     "holder": "Scorpio Sky",
+     "ids": [],
+     "start": "2022-03-09",
+     "end": "2022-04-15",
+     "days": 37,
+     "event": "Dynamite"
+    },
+    {
+     "holder": "Sammy Guevara",
+     "ids": [
+      "sammy"
+     ],
+     "start": "2022-04-15",
+     "end": "2022-04-27",
+     "days": 12,
+     "event": "Battle of the Belts II"
+    },
+    {
+     "holder": "Scorpio Sky",
+     "ids": [],
+     "start": "2022-04-27",
+     "end": "2022-07-06",
+     "days": 70,
+     "event": "Dynamite"
+    },
+    {
+     "holder": "Wardlow",
+     "ids": [
+      "wardlow"
+     ],
+     "start": "2022-07-06",
+     "end": "2022-11-19",
+     "days": 136,
+     "event": "Dynamite"
+    },
+    {
+     "holder": "Samoa Joe",
+     "ids": [
+      "joe"
+     ],
+     "start": "2022-11-19",
+     "end": "2023-01-04",
+     "days": 46,
+     "event": "Full Gear"
+    },
+    {
+     "holder": "Darby Allin",
+     "ids": [
+      "darby"
+     ],
+     "start": "2023-01-04",
+     "end": "2023-02-01",
+     "days": 28,
+     "event": "Dynamite"
+    },
+    {
+     "holder": "Samoa Joe",
+     "ids": [
+      "joe"
+     ],
+     "start": "2023-02-01",
+     "end": "2023-03-05",
+     "days": 32,
+     "event": "Dynamite"
+    },
+    {
+     "holder": "Wardlow",
+     "ids": [
+      "wardlow"
+     ],
+     "start": "2023-03-05",
+     "end": "2023-03-08",
+     "days": 3,
+     "event": "Revolution"
+    },
+    {
+     "holder": "Powerhouse Hobbs",
+     "ids": [],
+     "start": "2023-03-08",
+     "end": "2023-04-19",
+     "days": 42,
+     "event": "Dynamite"
+    },
+    {
+     "holder": "Wardlow",
+     "ids": [
+      "wardlow"
+     ],
+     "start": "2023-04-19",
+     "end": "2023-06-17",
+     "days": 59,
+     "event": "Dynamite"
+    },
+    {
+     "holder": "Luchasaurus",
+     "ids": [
+      "luchasaurus"
+     ],
+     "start": "2023-06-17",
+     "end": "2023-09-23",
+     "days": 98,
+     "event": "Collision"
+    },
+    {
+     "holder": "Christian Cage",
+     "ids": [
+      "christian"
+     ],
+     "start": "2023-09-23",
+     "end": "2023-12-30",
+     "days": 98,
+     "event": "Collision"
+    },
+    {
+     "holder": "Adam Copeland",
+     "ids": [
+      "cope"
+     ],
+     "start": "2023-12-30",
+     "end": "2023-12-30",
+     "days": 0,
+     "event": "Worlds End"
+    },
+    {
+     "holder": "Christian Cage",
+     "ids": [
+      "christian"
+     ],
+     "start": "2023-12-30",
+     "end": "2024-03-20",
+     "days": 81,
+     "event": "Worlds End"
+    },
+    {
+     "holder": "Adam Copeland",
+     "ids": [
+      "cope"
+     ],
+     "start": "2024-03-20",
+     "end": "2024-05-29",
+     "days": 70,
+     "event": "Dynamite/Rampage"
+    },
+    {
+     "holder": "Jack Perry",
+     "ids": [
+      "perry"
+     ],
+     "start": "2024-06-30",
+     "end": "2024-11-23",
+     "days": 146,
+     "event": "Forbidden Door"
+    },
+    {
+     "holder": "Daniel Garcia",
+     "ids": [],
+     "start": "2024-11-23",
+     "end": "2025-04-06",
+     "days": 134,
+     "event": "Full Gear"
+    },
+    {
+     "holder": "Adam Cole",
+     "ids": [
+      "cole"
+     ],
+     "start": "2025-04-06",
+     "end": "2025-07-12",
+     "days": 97,
+     "event": "Dynasty"
+    },
+    {
+     "holder": "Dustin Rhodes",
+     "ids": [],
+     "start": "2025-07-12",
+     "end": "2025-07-31",
+     "days": 19,
+     "event": "All In: Texas"
+    },
+    {
+     "holder": "Kyle Fletcher",
+     "ids": [
+      "fletcher"
+     ],
+     "start": "2025-07-31",
+     "end": "2025-11-22",
+     "days": 114,
+     "event": "Collision"
+    },
+    {
+     "holder": "Mark Briscoe",
+     "ids": [],
+     "start": "2025-11-22",
+     "end": "2026-01-31",
+     "days": 70,
+     "event": "Full Gear"
+    },
+    {
+     "holder": "Tommaso Ciampa",
+     "ids": [],
+     "start": "2026-01-31",
+     "end": "2026-02-11",
+     "days": 11,
+     "event": "Collision"
+    },
+    {
+     "holder": "Kyle Fletcher",
+     "ids": [
+      "fletcher"
+     ],
+     "start": "2026-02-11",
+     "end": "2026-04-08",
+     "days": 56,
+     "event": "Dynamite"
+    },
+    {
+     "holder": "Kevin Knight",
+     "ids": [],
+     "start": "2026-04-12",
+     "end": "2026-08-30",
+     "days": 140,
+     "event": "Dynasty"
+    },
+    {
+     "holder": "Darby Allin",
+     "ids": [
+      "darby"
+     ],
+     "start": "2026-08-30",
+     "end": null,
+     "days": 99,
+     "event": "All In"
+    }
+   ]
+  },
+  {
+   "slug": "aew-tbs",
+   "promo": "AEW",
+   "name": "TBS Championship",
+   "page": "AEW TBS Championship",
+   "was": "",
+   "reigns": [
+    {
+     "holder": "Jade Cargill",
+     "ids": [
+      "jade"
+     ],
+     "start": "2022-01-05",
+     "end": "2023-05-28",
+     "days": 508,
+     "event": "Dynamite"
+    },
+    {
+     "holder": "Kris Statlander",
+     "ids": [
+      "statlander"
+     ],
+     "start": "2023-05-28",
+     "end": "2023-11-18",
+     "days": 174,
+     "event": "Double or Nothing"
+    },
+    {
+     "holder": "Julia Hart",
+     "ids": [],
+     "start": "2023-11-18",
+     "end": "2024-04-21",
+     "days": 155,
+     "event": "Full Gear"
+    },
+    {
+     "holder": "Willow Nightingale",
+     "ids": [
+      "willow"
+     ],
+     "start": "2024-04-21",
+     "end": "2024-05-26",
+     "days": 35,
+     "event": "Dynasty"
+    },
+    {
+     "holder": "Mercedes Moné",
+     "ids": [
+      "mercedes"
+     ],
+     "start": "2024-05-26",
+     "end": "2025-12-31",
+     "days": 584,
+     "event": "Double or Nothing"
+    },
+    {
+     "holder": "Willow Nightingale",
+     "ids": [
+      "willow"
+     ],
+     "start": "2025-12-31",
+     "end": "2026-05-20",
+     "days": 140,
+     "event": "Dynamite: New Year's Smash"
+    },
+    {
+     "holder": "Hikaru Shida",
+     "ids": [],
+     "start": "2026-07-01",
+     "end": "2026-07-26",
+     "days": 25,
+     "event": "Dynamite"
+    },
+    {
+     "holder": "Maya World",
+     "ids": [],
+     "start": "2026-07-26",
+     "end": "2026-08-30",
+     "days": 35,
+     "event": "Redemption"
+    },
+    {
+     "holder": "Persephone",
+     "ids": [],
+     "start": "2026-08-30",
+     "end": "2026-10-28",
+     "days": 59,
+     "event": "All In The Buy In"
+    },
+    {
+     "holder": "Queen Aminata",
+     "ids": [],
+     "start": "2026-10-28",
+     "end": null,
+     "days": 40,
+     "event": "Fright Night Dynamite"
+    }
+   ]
+  },
+  {
+   "slug": "aew-international",
+   "promo": "AEW",
+   "name": "AEW International Championship",
+   "page": "List of AEW International Champions",
+   "was": "the All-Atlantic Championship until 2023",
+   "reigns": [
+    {
+     "holder": "Pac",
+     "ids": [
+      "pac"
+     ],
+     "start": "2022-06-26",
+     "end": "2022-10-12",
+     "days": 108,
+     "event": "Forbidden Door"
+    },
+    {
+     "holder": "Orange Cassidy",
+     "ids": [
+      "cassidy"
+     ],
+     "start": "2022-10-12",
+     "end": "2023-09-03",
+     "days": 326,
+     "event": "Dynamite"
+    },
+    {
+     "holder": "Jon Moxley",
+     "ids": [
+      "moxley"
+     ],
+     "start": "2023-09-03",
+     "end": "2023-09-20",
+     "days": 17,
+     "event": "All Out"
+    },
+    {
+     "holder": "Rey Fénix",
+     "ids": [],
+     "start": "2023-09-20",
+     "end": "2023-10-10",
+     "days": 20,
+     "event": "Dynamite: Grand Slam"
+    },
+    {
+     "holder": "Orange Cassidy",
+     "ids": [
+      "cassidy"
+     ],
+     "start": "2023-10-10",
+     "end": "2024-03-03",
+     "days": 145,
+     "event": "Dynamite: Title Tuesday"
+    },
+    {
+     "holder": "Roderick Strong",
+     "ids": [],
+     "start": "2024-03-03",
+     "end": "2024-05-26",
+     "days": 84,
+     "event": "Revolution"
+    },
+    {
+     "holder": "Will Ospreay",
+     "ids": [
+      "ospreay"
+     ],
+     "start": "2024-05-26",
+     "end": "2024-07-17",
+     "days": 52,
+     "event": "Double or Nothing"
+    },
+    {
+     "holder": "MJF",
+     "ids": [
+      "mjf"
+     ],
+     "start": "2024-07-17",
+     "end": "2024-08-25",
+     "days": 39,
+     "event": "Dynamite 250"
+    },
+    {
+     "holder": "Will Ospreay",
+     "ids": [
+      "ospreay"
+     ],
+     "start": "2024-08-25",
+     "end": "2024-10-12",
+     "days": 48,
+     "event": "All In: London"
+    },
+    {
+     "holder": "Konosuke Takeshita",
+     "ids": [
+      "takeshita"
+     ],
+     "start": "2024-10-12",
+     "end": "2025-03-09",
+     "days": 148,
+     "event": "WrestleDream"
+    },
+    {
+     "holder": "Kenny Omega",
+     "ids": [
+      "omega"
+     ],
+     "start": "2025-03-09",
+     "end": "2025-07-12",
+     "days": 125,
+     "event": "Revolution"
+    },
+    {
+     "holder": "Kazuchika Okada",
+     "ids": [
+      "okada"
+     ],
+     "start": "2025-07-12",
+     "end": "2026-05-24",
+     "days": 316,
+     "event": "All In: Texas"
+    },
+    {
+     "holder": "Konosuke Takeshita",
+     "ids": [
+      "takeshita"
+     ],
+     "start": "2026-05-24",
+     "end": "2026-07-08",
+     "days": 45,
+     "event": "Double or Nothing"
+    },
+    {
+     "holder": "Kyle Fletcher",
+     "ids": [
+      "fletcher"
+     ],
+     "start": "2026-07-08",
+     "end": "2026-08-30",
+     "days": 53,
+     "event": "Dynamite: Beach Break"
+    },
+    {
+     "holder": "Kazuchika Okada",
+     "ids": [
+      "okada"
+     ],
+     "start": "2026-08-30",
+     "end": null,
+     "days": 99,
+     "event": "All In"
+    }
+   ]
+  },
+  {
+   "slug": "aew-continental",
+   "promo": "AEW",
+   "name": "AEW Continental Championship",
+   "page": "AEW Continental Championship",
+   "was": "",
+   "reigns": [
+    {
+     "holder": "Eddie Kingston",
+     "ids": [
+      "kingston"
+     ],
+     "start": "2023-12-30",
+     "end": "2024-03-20",
+     "days": 81,
+     "event": "Worlds End"
+    },
+    {
+     "holder": "Kazuchika Okada",
+     "ids": [
+      "okada"
+     ],
+     "start": "2024-03-20",
+     "end": "2025-12-27",
+     "days": 647,
+     "event": "Dynamite"
+    },
+    {
+     "holder": "Jon Moxley",
+     "ids": [
+      "moxley"
+     ],
+     "start": "2025-12-27",
+     "end": null,
+     "days": 345,
+     "event": "Worlds End"
+    }
+   ]
+  },
+  {
+   "slug": "aew-tag",
+   "promo": "AEW",
+   "name": "AEW World Tag Team Championship",
+   "page": "List of AEW World Tag Team Champions",
+   "was": "",
+   "reigns": [
+    {
+     "holder": "SoCal Uncensored (Frankie Kazarian and Scorpio Sky)",
+     "ids": [],
+     "start": "2019-10-30",
+     "end": "2020-01-21",
+     "days": 83,
+     "event": "Dynamite"
+    },
+    {
+     "holder": "\"Hangman\" Adam Page and Kenny Omega",
+     "ids": [
+      "omega",
+      "hangman"
+     ],
+     "start": "2020-01-21",
+     "end": "2020-09-05",
+     "days": 228,
+     "event": "Dynamite: Chris Jericho's Rock 'N' Wrestling Rager at Sea"
+    },
+    {
+     "holder": "FTR (Cash Wheeler and Dax Harwood)",
+     "ids": [
+      "ftr"
+     ],
+     "start": "2020-09-05",
+     "end": "2020-11-07",
+     "days": 63,
+     "event": "All Out"
+    },
+    {
+     "holder": "The Young Bucks (Matt Jackson and Nick Jackson)",
+     "ids": [
+      "bucks"
+     ],
+     "start": "2020-11-07",
+     "end": "2021-09-05",
+     "days": 302,
+     "event": "Full Gear"
+    },
+    {
+     "holder": "The Lucha Brothers (Penta El Zero Miedo and Rey Fénix)",
+     "ids": [],
+     "start": "2021-09-05",
+     "end": "2022-01-05",
+     "days": 122,
+     "event": "All Out"
+    },
+    {
+     "holder": "Jurassic Express (Jungle Boy and Luchasaurus)",
+     "ids": [
+      "perry",
+      "luchasaurus"
+     ],
+     "start": "2022-01-05",
+     "end": "2022-06-15",
+     "days": 161,
+     "event": "Dynamite"
+    },
+    {
+     "holder": "The Young Bucks (Matt Jackson and Nick Jackson)",
+     "ids": [
+      "bucks"
+     ],
+     "start": "2022-06-15",
+     "end": "2022-07-13",
+     "days": 28,
+     "event": "Dynamite: Road Rager"
+    },
+    {
+     "holder": "Swerve in Our Glory (Swerve Strickland and Keith Lee)",
+     "ids": [
+      "lee",
+      "swerve"
+     ],
+     "start": "2022-07-13",
+     "end": "2022-09-21",
+     "days": 70,
+     "event": "Dynamite: Fyter Fest Night 1"
+    },
+    {
+     "holder": "The Acclaimed (Anthony Bowens and Max Caster)",
+     "ids": [],
+     "start": "2022-09-21",
+     "end": "2023-02-08",
+     "days": 140,
+     "event": "Dynamite: Grand Slam"
+    },
+    {
+     "holder": "The Gunns (Austin Gunn and Colten Gunn)",
+     "ids": [],
+     "start": "2023-02-08",
+     "end": "2023-04-05",
+     "days": 56,
+     "event": "Dynamite: Championship Fight Night"
+    },
+    {
+     "holder": "FTR (Cash Wheeler and Dax Harwood)",
+     "ids": [
+      "ftr"
+     ],
+     "start": "2023-04-05",
+     "end": "2023-10-07",
+     "days": 185,
+     "event": "Dynamite"
+    },
+    {
+     "holder": "Big Bill and Ricky Starks",
+     "ids": [],
+     "start": "2023-10-07",
+     "end": "2024-02-07",
+     "days": 123,
+     "event": "Collision"
+    },
+    {
+     "holder": "Darby Allin and Sting",
+     "ids": [
+      "darby",
+      "sting"
+     ],
+     "start": "2024-02-07",
+     "end": "2024-03-03",
+     "days": 25,
+     "event": "Dynamite"
+    },
+    {
+     "holder": "The Young Bucks (Matthew Jackson and Nicholas Jackson)",
+     "ids": [
+      "bucks"
+     ],
+     "start": "2024-04-21",
+     "end": "2024-10-30",
+     "days": 192,
+     "event": "Dynasty"
+    },
+    {
+     "holder": "Private Party (Isiah Kassidy and Marq Quen)",
+     "ids": [],
+     "start": "2024-10-30",
+     "end": "2025-01-22",
+     "days": 84,
+     "event": "Fright Night Dynamite"
+    },
+    {
+     "holder": "The Hurt Syndicate (Bobby Lashley and Shelton Benjamin)",
+     "ids": [
+      "lashley",
+      "shelton"
+     ],
+     "start": "2025-01-22",
+     "end": "2025-08-24",
+     "days": 214,
+     "event": "Dynamite"
+    },
+    {
+     "holder": "Brodido (Brody King and Bandido)",
+     "ids": [],
+     "start": "2025-08-24",
+     "end": "2025-11-22",
+     "days": 90,
+     "event": "Forbidden Door"
+    },
+    {
+     "holder": "FTR (Cash Wheeler and Dax Harwood)",
+     "ids": [
+      "ftr"
+     ],
+     "start": "2025-11-22",
+     "end": "2026-05-24",
+     "days": 183,
+     "event": "Full Gear"
+    },
+    {
+     "holder": "Cage and Cope (Christian Cage and Adam Copeland)",
+     "ids": [
+      "cope",
+      "christian"
+     ],
+     "start": "2026-05-24",
+     "end": "2026-09-26",
+     "days": 125,
+     "event": "Double or Nothing"
+    },
+    {
+     "holder": "The Young Bucks (Matt Jackson and Nick Jackson)",
+     "ids": [
+      "bucks"
+     ],
+     "start": "2026-09-26",
+     "end": null,
+     "days": 72,
+     "event": "All Out"
+    }
+   ]
+  },
+  {
+   "slug": "aew-trios",
+   "promo": "AEW",
+   "name": "AEW World Trios Championship",
+   "page": "List of AEW World Trios Champions",
+   "was": "",
+   "reigns": [
+    {
+     "holder": "The Elite (Kenny Omega, Matt Jackson, and Nick Jackson)",
+     "ids": [
+      "omega",
+      "bucks"
+     ],
+     "start": "2022-09-04",
+     "end": "2022-09-07",
+     "days": 3,
+     "event": "All Out"
+    },
+    {
+     "holder": "Death Triangle (Pac, Penta El Zero M, and Rey Fénix)",
+     "ids": [
+      "pac"
+     ],
+     "start": "2022-09-07",
+     "end": "2023-01-11",
+     "days": 126,
+     "event": "Dynamite"
+    },
+    {
+     "holder": "The Elite (Kenny Omega, Matt Jackson, and Nick Jackson)",
+     "ids": [
+      "omega",
+      "bucks"
+     ],
+     "start": "2023-01-11",
+     "end": "2023-03-05",
+     "days": 53,
+     "event": "Dynamite"
+    },
+    {
+     "holder": "House of Black (Malakai Black, Brody King, and Buddy Matthews)",
+     "ids": [
+      "murphy",
+      "black"
+     ],
+     "start": "2023-03-05",
+     "end": "2023-08-27",
+     "days": 175,
+     "event": "Revolution"
+    },
+    {
+     "holder": "The Acclaimed (Anthony Bowens, Max Caster, and Billy Gunn)",
+     "ids": [],
+     "start": "2023-08-27",
+     "end": "2024-04-21",
+     "days": 238,
+     "event": "All In"
+    },
+    {
+     "holder": "Bullet Club Gold/Bang Bang Gang (Jay White, Austin Gunn, and Colten Gunn)",
+     "ids": [],
+     "start": "2024-04-21",
+     "end": "2024-07-10",
+     "days": 80,
+     "event": "Dynasty Zero Hour"
+    },
+    {
+     "holder": "The Patriarchy (Christian Cage, Killswitch, and Nick Wayne)",
+     "ids": [
+      "luchasaurus",
+      "christian"
+     ],
+     "start": "2024-07-20",
+     "end": "2024-08-25",
+     "days": 36,
+     "event": "Collision"
+    },
+    {
+     "holder": "Blackpool Combat Club/Death Riders (Claudio Castagnoli, Pac, and Wheeler Yuta)",
+     "ids": [
+      "claudio",
+      "pac",
+      "yuta"
+     ],
+     "start": "2024-08-25",
+     "end": "2025-04-16",
+     "days": 234,
+     "event": "All In"
+    },
+    {
+     "holder": "The Opps (Samoa Joe, Powerhouse Hobbs, and Katsuyori Shibata)",
+     "ids": [
+      "joe"
+     ],
+     "start": "2025-04-16",
+     "end": "2026-01-14",
+     "days": 273,
+     "event": "Dynamite: Spring BreakThru"
+    },
+    {
+     "holder": "Jet Set Rodeo (\"Hangman\" Adam Page, Kevin Knight, and Mike Bailey)",
+     "ids": [
+      "hangman"
+     ],
+     "start": "2026-01-14",
+     "end": "2026-03-04",
+     "days": 49,
+     "event": "Collision: Maximum Carnage"
+    },
+    {
+     "holder": "Don Callis Family (Kazuchika Okada, Kyle Fletcher, and Mark Davis)",
+     "ids": [
+      "fletcher",
+      "okada"
+     ],
+     "start": "2026-03-04",
+     "end": "2026-03-15",
+     "days": 11,
+     "event": "Dynamite"
+    },
+    {
+     "holder": "Místico and JetSpeed (Kevin Knight and Mike Bailey)",
+     "ids": [],
+     "start": "2026-03-15",
+     "end": "2026-04-08",
+     "days": 24,
+     "event": "Revolution"
+    },
+    {
+     "holder": "The Dogs (Clark Connors, David Finlay, and Gabe Kidd)",
+     "ids": [],
+     "start": "2026-04-08",
+     "end": "2026-04-12",
+     "days": 4,
+     "event": "Collision"
+    },
+    {
+     "holder": "The Conglomeration (Kyle O'Reilly, Orange Cassidy, and Roderick Strong)",
+     "ids": [
+      "cassidy"
+     ],
+     "start": "2026-04-12",
+     "end": "2026-07-29",
+     "days": 108,
+     "event": "Dynasty"
+    },
+    {
+     "holder": "The Demand (Ricochet, Bishop Kaun, and Toa Liona)",
+     "ids": [],
+     "start": "2026-07-29",
+     "end": "2026-08-05",
+     "days": 7,
+     "event": "Dynamite"
+    },
+    {
+     "holder": "\"Hangman\" Adam Page and Brodido (Brody King and Bandido)",
+     "ids": [
+      "hangman"
+     ],
+     "start": "2026-08-05",
+     "end": "2026-08-30",
+     "days": 25,
+     "event": "Dynamite: Grand Slam Mexico"
+    },
+    {
+     "holder": "Swerve Strickland and The New Level (Austin Creed and Kofi)",
+     "ids": [
+      "swerve"
+     ],
+     "start": "2026-08-30",
+     "end": "2026-10-17",
+     "days": 48,
+     "event": "All In"
+    },
+    {
+     "holder": "\"Hangman\" Adam Page and Brodido (Brody King and Bandido)",
+     "ids": [
+      "hangman"
+     ],
+     "start": "2026-10-17",
+     "end": "2026-11-14",
+     "days": 28,
+     "event": "WrestleDream"
+    },
+    {
+     "holder": "The Dangerous New Level (Swerve Strickland, Austin Creed, and Kofi)",
+     "ids": [
+      "swerve"
+     ],
+     "start": "2026-11-14",
+     "end": null,
+     "days": 23,
+     "event": "Full Gear"
+    }
+   ]
+  }
+ ]
+}

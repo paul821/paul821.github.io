@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Profile - Chanyeol Paul Kim</title>
-<meta name="description" content="Paul Kim - from Korea to the Philippines to Chicago. The constellation of who he is: Philippines, Artist, Umpire, Laugh." />
+<meta name="description" content="Paul Kim - from Korea to the Philippines to Chicago to Miami. The constellation of who he is: Philippines, Artist, Umpire, Laugh." />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -28,6 +28,7 @@
 
   .intro{padding-top:72px;padding-bottom:40px;}
   .intro .lead{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(28px,4.4vw,56px);line-height:1.08;letter-spacing:-.01em;}
+  .intro .lead-sub{font-size:clamp(18px,2vw,25px);line-height:1.4;font-weight:400;color:#4b463d;max-width:38ch;margin-top:14px;}
   .seclabel{font-size:13px;color:var(--mut);padding-bottom:8px;border-bottom:1px solid var(--line);margin-bottom:6px;}
 
   .paul{padding-top:32px;padding-bottom:72px;}
@@ -110,7 +111,8 @@
 </header>
 
 <section class="wrap intro m-reveal">
-  <p class="lead">I'm Paul. Just like my namesake, I strive to explore and spread my curiosity and positivity to the people around me.</p>
+  <p class="lead">I'm Paul.</p>
+  <p class="lead-sub">Just like my namesake, I strive to explore and spread my curiosity and positivity to the people around me.</p>
 </section>
 
 <section class="wrap paul m-reveal">
@@ -154,10 +156,10 @@
 
 <section class="wrap places m-reveal">
   <div class="grid">
-    <svg id="globe" viewBox="0 0 560 560" role="img" aria-label="A globe marking Seoul, Cebu and Chicago and the countries Paul has visited"></svg>
+    <svg id="globe" viewBox="0 0 560 560" role="img" aria-label="A globe marking Seoul, Cebu, Chicago and Miami and the countries Paul has visited"></svg>
     <div class="legend">
-      <div class="seclabel">From Korea to the Philippines to Chicago</div>
-      <div class="row"><span class="sw home-sw"></span><span><strong style="font-weight:500">Homes</strong> - Seoul · Cebu · Chicago</span></div>
+      <div class="seclabel">From Korea to the Philippines to Chicago to Miami</div>
+      <div class="row"><span class="sw home-sw"></span><span><strong style="font-weight:500">Homes</strong> - Seoul · Cebu · Chicago · Miami</span></div>
       <div class="row"><span class="sw visited-sw"></span><span><strong style="font-weight:500">Visited</strong></span></div>
       <div class="list">China · Japan · Indonesia · Cambodia · Croatia · Hungary · Czechia · Germany · Austria</div>
     </div>
@@ -276,9 +278,9 @@ document.querySelectorAll('.acc>button').forEach(function(b){
     .on('end',function(){svg.style('cursor','grab');}));
   var visited={156:1,392:1,360:1,116:1,191:1,348:1,203:1,276:1,'040':1};
   var home={410:1,608:1,840:1};
-  var cities=[{n:'Seoul',c:[126.978,37.5665]},{n:'Cebu',c:[123.8854,10.3157]},{n:'Chicago',c:[-87.6298,41.8781]}];
+  var cities=[{n:'Seoul',c:[126.978,37.5665]},{n:'Cebu',c:[123.8854,10.3157]},{n:'Chicago',c:[-87.6298,41.8781]},{n:'Miami',c:[-80.1918,25.7617]}];
   function geodesic(a,b){var i=d3.geoInterpolate(a,b),p=[];for(var t=0;t<=40;t++)p.push(i(t/40));return {type:'LineString',coordinates:p};}
-  var arcs=[geodesic(cities[0].c,cities[1].c),geodesic(cities[1].c,cities[2].c)];
+  var arcs=[geodesic(cities[0].c,cities[1].c),geodesic(cities[1].c,cities[2].c),geodesic(cities[2].c,cities[3].c)];
 
   svg.append('circle').attr('class','gsphere').attr('cx',cx).attr('cy',cy).attr('r',R);
   var grat=svg.append('path').attr('class','ggrat').datum(d3.geoGraticule10());

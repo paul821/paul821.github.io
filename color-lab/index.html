@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Color lab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1>Color lab</h1>
+    <p class="sub">One color on three color wheels, the colors that go with it, and whether text in it can be read.</p>
+  </div>
+  <div class="controls">
+    <div class="seg" id="wheel" role="group" aria-label="Color wheel">
+      <button type="button" data-v="ryb">Painter's wheel</button>
+      <button type="button" data-v="hsl">Screen wheel</button>
+      <button type="button" data-v="ok">OKLCH</button>
+    </div>
+    <label class="pick">Seen with
+      <select id="vision">
+        <option value="none">typical vision</option>
+        <option value="protan">protanopia (no red cones)</option>
+        <option value="deutan">deuteranopia (no green cones)</option>
+        <option value="tritan">tritanopia (no blue cones)</option>
+      </select></label>
+  </div>
+</header>
+
+<main class="layout">
+  <section class="stage">
+    <div class="wheel-wrap">
+      <canvas id="canvas" width="560" height="560" tabindex="0" aria-label="Color wheel. Drag to choose a hue and a strength, or use the arrow keys."></canvas>
+    </div>
+    <p class="note" id="wheel-note"></p>
+    <label class="row"><span>Lightness</span><output id="o-l"></output>
+      <input type="range" id="l" min="0" max="1" step="0.005"></label>
+    <div class="chosen">
+      <div class="chip" id="chip"></div>
+      <div>
+        <label class="hex">Hex code <input id="hex" size="8" maxlength="7" autocomplete="off" spellcheck="false"></label>
+        <dl id="values"></dl>
+      </div>
+    </div>
+  </section>
+
+  <aside class="panel" aria-live="polite">
+    <h2>Harmonies on this wheel</h2>
+    <p class="note" id="harm-note"></p>
+    <div id="harmonies"></div>
+
+    <h2>The complement on each wheel</h2>
+    <p class="note">"Opposite" depends on the wheel. A painter's opposite of red is green, a screen's is cyan, and OKLCH's is a teal that leans toward blue.</p>
+    <div class="swatches" id="complements"></div>
+
+    <h2>Contrast</h2>
+    <div class="pair">
+      <label>Text <select id="fg"></select></label>
+      <label>Background <select id="bg"></select></label>
+    </div>
+    <div class="sample" id="sample"><p class="s-big">Large text reads like this.</p><p>Body text reads like this, at the size of a paragraph.</p></div>
+    <div id="verdict"></div>
+
+    <h2>Palette</h2>
+    <div class="swatches" id="palette"></div>
+    <div class="btns">
+      <button type="button" class="plain" id="add">Add the selected color</button>
+      <button type="button" class="plain" id="copycss">Copy as CSS variables</button>
+      <button type="button" class="plain" id="clear">Clear</button>
+    </div>
+    <pre id="css"></pre>
+  </aside>
+</main>
+<div class="toast" id="toast" hidden></div>
+
+<footer class="foot">
+  <p>OKLCH follows Björn Ottosson's OKLab (2020), a space built so that equal steps look about equally large. Contrast
+  follows the Web Content Accessibility Guidelines 2.2. Color-blindness views use the matrices of Machado, Oliveira, and
+  Fernandes (2009) for a complete loss of one cone type. The painter's wheel describes pigment mixing and has no exact
+  formula, so the lab uses a common approximation: red, orange, yellow, green, blue, and violet at equal sixths. The
+  blank part of the OKLCH wheel holds colors that a standard screen cannot show.</p>
+</footer>
+
+<script src="color.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
