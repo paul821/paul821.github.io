@@ -35,9 +35,17 @@
   .identity .who{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(40px,6.4vw,88px);line-height:.92;letter-spacing:-.025em;text-transform:uppercase;}
   .identity .geo{font-family:'Archivo',sans-serif;font-weight:700;font-size:clamp(15px,1.6vw,21px);letter-spacing:.14em;margin-top:clamp(16px,2vw,26px);display:flex;flex-wrap:wrap;gap:0 .9em;}
   .identity .geo i{font-style:normal;font-weight:400;color:var(--mut);}
-  .signature{margin-top:22px;}
-  .signature svg{height:clamp(60px,8vw,92px);width:auto;display:block;}
-  .signature path{fill:var(--ink);}
+  /* Business card, 3.5 by 2 inches; type scales with the card */
+  .card{container-type:inline-size;width:100%;max-width:500px;aspect-ratio:3.5/2;margin-top:clamp(24px,3vw,38px);background:#fff;box-shadow:0 0 0 1px rgba(20,18,14,.07),0 1px 2px rgba(20,18,14,.16),0 16px 28px -14px rgba(20,18,14,.34);}
+  .card-in{height:100%;padding:7cqw;display:grid;grid-template-columns:1fr auto;grid-template-rows:1fr auto;align-items:end;}
+  .card-id{grid-column:1/-1;align-self:start;}
+  .card-name{font-family:'Archivo',sans-serif;font-weight:800;font-size:6.4cqw;line-height:1;letter-spacing:-.02em;}
+  .card-role{font-size:max(12px,3cqw);line-height:1.4;margin-top:2cqw;}
+  .card-links{font-size:max(12px,2.8cqw);line-height:1.5;}
+  .card-links a{display:block;width:fit-content;text-decoration:none;}
+  .card-links a:hover{color:var(--accent);}
+  .signature svg{width:43cqw;height:auto;display:block;margin:0 -2cqw -2.5cqw 0;}
+  .signature path{fill:var(--accent);stroke:var(--accent);stroke-width:4;}
   .signature.draw svg{animation:sign 1.8s ease forwards;}
   @keyframes sign{from{clip-path:inset(0 100% 0 0);}to{clip-path:inset(0 0 0 0);}}
 
@@ -76,6 +84,7 @@
   <nav class="top">
     <a href="profile.html">Profile</a>
     <a href="resume.html">Resume</a>
+    <a href="research.html">Research</a>
     <a href="works.html">Works</a>
     <a href="interests.html">Interests</a>
   </nav>
@@ -89,6 +98,17 @@
     <div class="identity">
       <h1 class="who">A creative at heart.</h1>
       <p class="geo" aria-label="Seoul Incheon, Cebu, Chicago O'Hare, Miami"><span>ICN</span><i>|</i><span>CEB</span><i>|</i><span>ORD</span><i>|</i><span>MIA</span></p>
+      <div class="card">
+        <div class="card-in">
+          <div class="card-id">
+            <p class="card-name">Chanyeol Paul Kim</p>
+            <p class="card-role">Associate Consultant, DHL Consulting Americas</p>
+            <p class="card-role">Industrial Engineering and Economics<br>Northwestern University ’26</p>
+          </div>
+          <div class="card-links">
+            <a href="mailto:cpkim0821@gmail.com">cpkim0821@gmail.com</a>
+            <a href="https://paul821.github.io">paul821.github.io</a>
+          </div>
       <div class="signature" aria-hidden="true">
         <svg class="sig-svg" viewBox="0 0 1844.19 695.32" role="img" aria-label="Chanyeol Paul Kim signature" xmlns="http://www.w3.org/2000/svg">
           <path d="M776.45,236.04c-18.21,10.77-39.48,10.93-59.93,8.71c-21.45-2.33-42.66-7.11-64.33-7.09
@@ -157,6 +177,8 @@
             c1.25,0.72,2.51,1.44,3.76,2.16c-0.03-14.28-0.06-28.55-0.08-42.83C1023.39,11.9,1018.39,11.89,1018.39,15.12L1018.39,15.12z"/>
         </svg>
       </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -175,7 +197,7 @@
         <span><span class="mt">BxB - Buehler Center</span></span>
         <span class="arr">↗</span>
       </a>
-      <a class="seeall" href="works.html">See all work →</a>
+      <a class="seeall" href="research.html">See all work →</a>
     </div>
 
     <aside class="currently m-reveal">
