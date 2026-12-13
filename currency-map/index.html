@@ -8,15 +8,26 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../site-chrome.css">
 </head>
 <body>
+<header class="site-mast"><div class="site-wrap">
+  <a class="site-brand" href="../index.html">Chanyeol Paul Kim</a>
+  <nav><a href="../profile.html">Profile</a><a href="../resume.html">Resume</a><a class="here" href="../works.html">Works</a><a href="../interests.html">Interests</a></nav>
+</div></header>
+
 <header class="top">
   <div class="brand">
     <h1>Currency map</h1>
     <p class="sub">Exchange-rate regimes and anchor currencies, 1946 to 2025</p>
   </div>
   <div class="controls">
-    <div class="seg" role="group" aria-label="Layer">
+    <div class="seg" id="view-seg" role="group" aria-label="Screen">
+      <button type="button" data-view="map" class="on">Map</button>
+      <button type="button" data-view="net">Network</button>
+      <button type="button" data-view="table">Table</button>
+    </div>
+    <div class="seg" id="layer-seg" role="group" aria-label="Map layer">
       <button type="button" data-layer="regime" class="on">Regime</button>
       <button type="button" data-layer="anchor">Anchor</button>
     </div>
@@ -25,17 +36,22 @@
       <input id="search" list="country-list" placeholder="Find a country" autocomplete="off">
       <datalist id="country-list"></datalist>
     </label>
-    <button type="button" id="table-toggle" class="plain">Table</button>
+    <button type="button" id="table-toggle" class="plain">List</button>
   </div>
 </header>
 
 <main class="layout">
   <section class="stage">
-    <div class="mapwrap">
+    <div class="mapwrap" id="view-map">
       <svg id="map" role="img" aria-label="World map colored by exchange-rate regime"></svg>
       <div id="tip" class="tip" hidden></div>
     </div>
+    <div class="netwrap" id="view-net" hidden>
+      <svg id="net" role="img" aria-label="Network of anchor currencies and the countries that track them"></svg>
+      <div id="net-tip" class="tip" hidden></div>
+    </div>
     <div class="legend" id="legend"></div>
+    <div class="netkey" id="net-key" hidden></div>
     <div class="timebar">
       <button type="button" id="play" class="plain" aria-label="Play">Play</button>
       <input type="range" id="year" min="1946" max="2025" step="1" value="2025" aria-label="Year">
@@ -43,6 +59,26 @@
     </div>
     <p class="note" id="layer-note"></p>
     <div id="table" class="tablewrap" hidden></div>
+
+    <div class="scen" id="view-table" hidden>
+      <h2>If an anchor currency moved</h2>
+      <p class="lede">This table applies the definition of each exchange-rate regime to a move that you choose: one anchor currency rises or falls against the rest of the world in the selected year.
+      A currency in a hard peg moves with its anchor one for one, a currency in a crawling peg or a band moves with it inside the band that its class states, and a floating currency carries no mechanical implication.
+      The table cannot say what a floating currency would do, whether a peg would survive the move, or what the move would do to trade and prices. The two record columns show what each currency did in that year, so that you can compare the rule with history.</p>
+      <div class="scen-controls">
+        <label>Anchor currency <select id="scen-anchor"></select></label>
+        <label>Move <select id="scen-dir"><option value="-1">falls by</option><option value="1">rises by</option></select></label>
+        <label><span class="vh">Size of the move in percent</span><input type="number" id="scen-size" min="1" max="90" step="1" value="10"> percent</label>
+        <label>Regime <select id="scen-regime"></select></label>
+        <label>Link <select id="scen-link"></select></label>
+      </div>
+      <div class="scen-sum" id="scen-sum" aria-live="polite"></div>
+      <div class="tablewrap tall" id="scen-table"></div>
+      <details class="rules">
+        <summary>The rule for each of the 15 regime classes</summary>
+        <div id="scen-rules"></div>
+      </details>
+    </div>
   </section>
 
   <aside class="card" id="card" aria-live="polite">
@@ -53,13 +89,26 @@
 </main>
 
 <footer class="foot">
-  <p>Regime classes and anchor currencies: Ilzetzki, Reinhart and Rogoff, monthly files for 1946 to 2025. The map shows each December.
-  Exchange rates: Bank for International Settlements, monthly, end of period. Borders: Natural Earth, current borders in every year.
+  <p>Regime classes and anchor currencies: Ilzetzki, Reinhart and Rogoff, monthly files for 1946 to 2025. The map, the network, and the table show each December.
+  The rules of the scenario table come from the class definitions in Table 1 of the classification file ("Fine and Coarse De Facto Exchange Rate Arrangement Classification").
+  Exchange rates: Bank for International Settlements, monthly, end of period, in units per US dollar. Borders: Natural Earth, current borders in every year.
   The de jure regime that each country declares to the International Monetary Fund is not included yet.</p>
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3"></script>
+<script src="logic.js"></script>
 <script src="app.js"></script>
+<footer class="site-foot"><div class="site-wrap">
+    <span>© 2026 Chanyeol Paul Kim</span>
+    <a href="mailto:cpkim0821@gmail.com">cpkim0821@gmail.com</a>
+    <span>
+    <a href="https://github.com/paul821" target="_blank" rel="noopener">GitHub</a> ·
+    <a href="https://www.linkedin.com/in/paul821/" target="_blank" rel="noopener">LinkedIn</a> ·
+    <a href="https://www.instagram.com/paulkcpaul/" target="_blank" rel="noopener">Instagram</a> ·
+    <a href="https://cpkim0821.substack.com" target="_blank" rel="noopener">Substack</a> ·
+    <a href="https://soundcloud.com/flower_from_mud" target="_blank" rel="noopener">SoundCloud</a>
+    </span>
+</div></footer>
 </body>
 </html>

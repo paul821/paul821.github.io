@@ -24,7 +24,7 @@
   };
 
   // ---------- state, kept in the address bar ----------
-  const state = { view: "network", q: qOfMonth(mi("2023-04")), promo: "both", w: null, edge: null, pair: null, sort: "months" };
+  const state = { view: "network", q: qOfMonth(mi("2023-04")), promo: "both", d: "all", w: null, edge: null, pair: null, sort: "months" };
   function readHash() {
     const h = new URLSearchParams(location.hash.slice(1));
     state.view = ["betrayals", "titles"].includes(h.get("v")) ? h.get("v") : "network";
@@ -33,6 +33,8 @@
       state.q = Math.max(0, Math.min(QUARTERS - 1, (y - Y0) * 4 + n - 1));
     }
     state.promo = ["WWE", "AEW"].includes(h.get("p")) ? h.get("p") : "both";
+    state.d = NET.divisions.includes(h.get("d")) ? h.get("d") : "all";
+    if (state.d !== "all") state.promo = "both";
     state.w = byId.has(h.get("w")) ? h.get("w") : null;
     const e = h.get("e");
     state.edge = e && (allianceById.has(e) || feudById.has(e)) ? e : null;
@@ -44,6 +46,7 @@
     if (state.view !== "network") h.set("v", state.view);
     h.set("q", `${Y0 + Math.floor(state.q / 4)}-${state.q % 4 + 1}`);
     if (state.promo !== "both") h.set("p", state.promo);
+    if (state.d !== "all") h.set("d", state.d);
     if (state.w) h.set("w", state.w);
     if (state.edge) h.set("e", state.edge);
     if (state.pair) h.set("x", state.pair.join(","));
@@ -55,14 +58,11 @@
   wrestlers.forEach(w => {
     w.stints.forEach(s => { s.s = mi(s.start); s.e = s.end ? mi(s.end) : OPEN; });
     w.turns.forEach(t => { t.m = mi(t.date); });
-    const aew = d3.sum(w.stints.filter(s => s.promo === "AEW"), s => Math.min(s.e, QUARTERS * 3) - s.s + 1);
-    const all = d3.sum(w.stints, s => Math.min(s.e, QUARTERS * 3) - s.s + 1);
-    w.aewShare = aew / all;
   });
   alliances.forEach(a => a.members.forEach(m => { m.s = mi(m.start); m.e = m.end ? mi(m.end) : HORIZON; }));
   feuds.forEach(f => { f.s = mi(f.start); f.e = mi(f.end); });
 
-  const stintAt = (w, q) => w.stints.find(s => inQuarter(s.s, s.e, q) && (state.promo === "both" || s.promo === state.promo));
+  const stintAt = (w, q) => w.stints.filter(s => inQuarter(s.s, s.e, q)).pop();
   function alignAt(w, month) {
     const s = [...w.stints].reverse().find(x => x.s <= month) || w.stints[0];
     let a = s.align;
@@ -82,47 +82,117 @@
     return out;
   }
 
-  // ---------- network layout: computed once, for the whole period ----------
-  const W = 1000, H = 640;
+  // ---------- network layout ----------
+  // layout.js gives every wrestler a place in every quarter: a column for the division, a height for standing.
+  const L = WNLayout.compute(NET, REIGNS);
+  const W = L.W, H = L.H, DUR = 600;
+  const bandById = new Map(L.bands.map(b => [b.id, b]));
+  const promoOfDiv = d => d.startsWith("aew") ? "AEW" : "WWE";
+  const bandShown = b => (state.promo === "both" || promoOfDiv(b.id) === state.promo) && (state.d === "all" || b.id === state.d);
+  // The columns on the page. When a filter hides some, the rest spread over the full width.
+  function columns() {
+    const vis = L.bands.filter(bandShown), total = d3.sum(vis, b => b.x1 - b.x0), out = new Map();
+    let x = L.LEFT;
+    vis.forEach(b => { const w = (W - L.LEFT - L.RIGHT) * (b.x1 - b.x0) / total; out.set(b.id, { id: b.id, label: b.label, x0: x, x1: x + w }); x += w; });
+    return out;
+  }
+  function placeAt(w, q, cols) {
+    const p = L.at(w.id, q), c = p && cols.get(p.div);
+    return c ? { x: c.x0 + p.u * (c.x1 - c.x0), y: p.y } : null;
+  }
   const pairKey = (a, b) => a < b ? `${a}|${b}` : `${b}|${a}`;
-  const weight = new Map();
-  alliances.forEach(a => {
-    for (let i = 0; i < a.members.length; i++) for (let j = i + 1; j < a.members.length; j++) {
-      const m1 = a.members[i], m2 = a.members[j];
-      if (m1.w === m2.w) continue;
-      const months = Math.min(m1.e, m2.e) - Math.max(m1.s, m2.s) + 1;
-      if (months > 0) weight.set(pairKey(m1.w, m2.w), (weight.get(pairKey(m1.w, m2.w)) || 0) + months);
-    }
-  });
-  const simLinks = [...weight].map(([k, months]) => {
-    const [a, b] = k.split("|");
-    return { source: a, target: b, strength: Math.min(0.9, 0.25 + months / 60), distance: 44 };
-  });
-  feuds.forEach(f => f.sides.forEach((side, i) => f.sides.slice(i + 1).forEach(other =>
-    side.forEach(a => other.forEach(b => simLinks.push({ source: a, target: b, strength: 0.04, distance: 95 }))))));
-  const sim = d3.forceSimulation(wrestlers)
-    .force("link", d3.forceLink(simLinks).id(d => d.id).strength(d => d.strength).distance(d => d.distance))
-    .force("charge", d3.forceManyBody().strength(-190))
-    .force("x", d3.forceX(d => 250 + d.aewShare * 500).strength(0.16))
-    .force("y", d3.forceY(H / 2).strength(0.07))
-    .force("collide", d3.forceCollide(25))
-    .stop();
-  for (let i = 0; i < 500; i++) sim.tick();
-  const xs = d3.scaleLinear().domain(d3.extent(wrestlers, d => d.x)).range([46, W - 92]);
-  const ys = d3.scaleLinear().domain(d3.extent(wrestlers, d => d.y)).range([34, H - 22]);
-  wrestlers.forEach(d => { d.px = xs(d.x); d.py = ys(d.y); });
+  const reduced = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   const svg = d3.select("#net").attr("viewBox", `0 0 ${W} ${H}`);
-  svg.append("text").attr("class", "side").attr("x", 8).attr("y", 16).text("WWE");
-  svg.append("text").attr("class", "side").attr("x", W - 8).attr("y", 16).attr("text-anchor", "end").text("AEW");
-  const gHull = svg.append("g"), gEdge = svg.append("g"), gNode = svg.append("g");
-  let hover = null;
+  const gView = svg.append("g");
+  const gGrid = gView.append("g"), gHull = gView.append("g"), gEdge = gView.append("g"), gNode = gView.append("g");
+  const gAxis = svg.append("g").attr("class", "axis-over");
+  gAxis.append("rect").attr("class", "strip-bg").attr("x", 0).attr("y", 0).attr("width", W).attr("height", 38);
+  gAxis.append("rect").attr("class", "strip-bg").attr("x", 0).attr("y", 0).attr("width", L.LEFT - 10).attr("height", H);
+  gAxis.append("text").attr("class", "axis-title").attr("transform", `translate(11,${H / 2}) rotate(-90)`).attr("text-anchor", "middle").text("Standing over the last year");
+  const gTicks = gAxis.append("g"), gHeads = gAxis.append("g");
+  gGrid.selectAll("line.level").data(d3.range(0, L.MAX + 1)).join("line").attr("class", "level")
+    .attr("x1", L.LEFT).attr("x2", W - L.RIGHT).attr("y1", L.yOf).attr("y2", L.yOf);
+
+  let T = d3.zoomIdentity, hover = null, lit = null;
+  let cols = new Map(), active = [], edges = [], champs = new Map(), cur = new Map();
+  let nSel = gNode.selectAll("g"), eSel = gEdge.selectAll("g"), hSel = gHull.selectAll("path");
+  let anim = null, lastKey = null;
+
+  const zoom = d3.zoom().scaleExtent([1, 8]).translateExtent([[0, 0], [W, H]])
+    // The wheel zooms only with Ctrl or a pinch, so that the page still scrolls. One finger pans only when zoomed in.
+    .filter(ev => !ev.button && (ev.type !== "wheel" || ev.ctrlKey || ev.metaKey) && !(ev.type === "touchstart" && ev.touches.length < 2 && T.k === 1))
+    .on("zoom", ev => { T = ev.transform; applyZoom(); });
+  svg.call(zoom).on("dblclick.zoom", null);
+  const clampT = (k, x, y) => d3.zoomIdentity
+    .translate(Math.max(W - k * W, Math.min(0, W / 2 - k * x)), Math.max(H - k * H, Math.min(0, H / 2 - k * y))).scale(k);
+  function flyTo(id) {
+    const p = placeAt(byId.get(id), state.q, columns());
+    if (p) svg.transition().duration(reduced ? 0 : 700).call(zoom.transform, clampT(Math.max(T.k, 3), p.x, p.y));
+  }
+  document.getElementById("zoom-in").onclick = () => svg.transition().duration(250).call(zoom.scaleBy, 1.6);
+  document.getElementById("zoom-out").onclick = () => svg.transition().duration(250).call(zoom.scaleBy, 1 / 1.6);
+  document.getElementById("zoom-reset").onclick = () => svg.transition().duration(250).call(zoom.transform, d3.zoomIdentity);
+
+  function applyZoom() {
+    gView.attr("transform", T);
+    drawPositions();
+    paintAxis();
+    thinLabels();
+  }
+
+  function paintAxis() {
+    gTicks.selectAll("text").data(d3.range(0, L.MAX + 1)).join("text").attr("class", "tick")
+      .attr("x", L.LEFT - 16).attr("text-anchor", "end").attr("y", d => T.applyY(L.yOf(d)) + 3.5)
+      .attr("display", d => { const y = T.applyY(L.yOf(d)); return y > 44 && y < H - 4 ? null : "none"; }).text(d => d);
+    const count = new Map();
+    active.forEach(w => { const d = L.at(w.id, state.q).div; count.set(d, (count.get(d) || 0) + 1); });
+    const heads = gHeads.selectAll("g").data([...cols.values()], d => d.id).join(enter => {
+      const g = enter.append("g");
+      g.append("text").attr("class", "side").attr("text-anchor", "middle").attr("y", 15);
+      g.append("text").attr("class", "side-n").attr("text-anchor", "middle").attr("y", 29);
+      return g;
+    });
+    heads.attr("transform", d => `translate(${T.applyX((d.x0 + d.x1) / 2)},0)`)
+      .attr("display", d => { const x = T.applyX((d.x0 + d.x1) / 2); return x > L.LEFT && x < W ? null : "none"; });
+    heads.select(".side").text(d => d.label);
+    heads.select(".side-n").text(d => count.get(d.id) || 0);
+  }
+
+  // Where every dot, line, and hull is drawn right now. Called on every frame of a move.
+  function drawPositions() {
+    const k = 1 / T.k;
+    nSel.attr("transform", d => { const c = cur.get(d.id); return `translate(${c.x},${c.y}) scale(${k})`; });
+    eSel.each(function (d) {
+      const a = cur.get(d.a), b = cur.get(d.b);
+      d3.select(this).selectAll("line").attr("x1", a.x).attr("y1", a.y).attr("x2", b.x).attr("y2", b.y);
+    });
+    hSel.attr("d", d => {
+      const pts = d.ids.map(id => [cur.get(id).x, cur.get(id).y]);
+      return "M" + (d3.polygonHull(pts) || pts).map(p => p.join(",")).join("L") + "Z";
+    });
+  }
+
+  function moveTo(targets, animate) {
+    if (anim) { anim.stop(); anim = null; }
+    const from = new Map([...targets].map(([id, t]) => [id, { ...(cur.get(id) || t) }]));
+    cur = new Map([...from].map(([id, f]) => [id, { ...f }]));
+    const step = e => {
+      targets.forEach((t, id) => { const f = from.get(id), c = cur.get(id); c.x = f.x + (t.x - f.x) * e; c.y = f.y + (t.y - f.y) * e; });
+      drawPositions();
+    };
+    if (!animate) { step(1); thinLabels(); return; }
+    anim = d3.timer(elapsed => {
+      const u = Math.min(1, elapsed / DUR);
+      step(d3.easeCubicInOut(u));
+      if (u >= 1) { anim.stop(); anim = null; thinLabels(); }
+    });
+  }
 
   function visibleEdges(q, shown) {
     if (3 * q > HORIZON) return [];
     const out = new Map();
     alliances.forEach(a => {
-      if (state.promo !== "both" && a.promo !== state.promo) return;
       const act = a.members.filter(m => inQuarter(m.s, m.e, q) && shown.has(m.w));
       for (let i = 0; i < act.length; i++) for (let j = i + 1; j < act.length; j++) {
         if (act[i].w === act[j].w) continue;
@@ -143,13 +213,72 @@
 
   function paintNetwork() {
     const q = state.q, month = 3 * q + 2;
-    const active = wrestlers.filter(w => stintAt(w, q));
-    const shown = new Set(active.map(w => w.id));
-    const champs = championsAt(q);
-    const edges = visibleEdges(q, shown);
+    cols = columns();
+    const targets = new Map();
+    wrestlers.forEach(w => { const p = placeAt(w, q, cols); if (p) targets.set(w.id, p); });
+    active = wrestlers.filter(w => targets.has(w.id));
+    const shown = new Set(targets.keys());
+    champs = championsAt(q);
+    edges = visibleEdges(q, shown);
 
-    const focus = hover || state.w;
-    let lit = null;
+    gGrid.selectAll("line.col").data([...cols.values()].slice(1), d => d.id).join("line").attr("class", "col")
+      .attr("x1", d => d.x0).attr("x2", d => d.x0).attr("y1", 38).attr("y2", H);
+
+    const hulls = 3 * q > HORIZON ? [] : alliances.filter(a => a.type === "stable")
+      .map(a => ({ id: a.id, ids: [...new Set(a.members.filter(m => inQuarter(m.s, m.e, q) && shown.has(m.w)).map(m => m.w))] }))
+      .filter(h => h.ids.length >= 3);
+    hSel = gHull.selectAll("path").data(hulls, d => d.id).join("path").attr("class", "hull");
+
+    eSel = gEdge.selectAll("g").data(edges, d => d.key).join(enter => {
+      const g = enter.append("g");
+      g.append("line").attr("class", "show");
+      g.append("line").attr("class", "hit");
+      g.append("title");
+      return g;
+    });
+    eSel.on("click", (ev, d) => set({ edge: d.id, w: null, pair: null }));
+    eSel.select("title").text(d => d.kind === "ally" ? allianceById.get(d.id).name
+      : `Feud: ${feudById.get(d.id).sides.map(s => s.map(id => byId.get(id).name).join(", ")).join(" against ")}`);
+
+    nSel = gNode.selectAll("g").data(active, d => d.id).join(enter => {
+      const g = enter.append("g").attr("tabindex", 0).attr("role", "button");
+      g.append("circle").attr("class", "belt").attr("r", 8.5);
+      g.append("circle").attr("class", "dot").attr("r", 5);
+      g.append("text").attr("y", 3.5);
+      g.append("title");
+      return g;
+    });
+    nSel.attr("aria-label", d => d.name)
+      .on("click", (ev, d) => set({ w: d.id, edge: null, pair: null }))
+      .on("keydown", (ev, d) => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); set({ w: d.id, edge: null, pair: null }); } })
+      .on("mouseenter", (ev, d) => { hover = d.id; paintFocus(); thinLabels(); })
+      .on("mouseleave", () => { hover = null; paintFocus(); thinLabels(); });
+    nSel.select("text").text(d => nameAt(d, q));
+    nSel.select(".belt").attr("display", d => champs.has(d.id) ? null : "none");
+    nSel.select("title").text(d => {
+      const p = L.at(d.id, q);
+      return `${nameAt(d, q)} (${alignAt(d, month)}). ${bandById.get(p.div).label}${p.brand && p.div !== "nxt" ? ", " + p.brand : ""}. Standing ${p.standing.toFixed(1)} of ${L.MAX}`
+        + `${champs.has(d.id) ? ". Champion: " + champs.get(d.id).join(", ") : ""}`;
+    });
+
+    paintFocus();
+    const key = `${q}|${state.promo}|${state.d}`;
+    moveTo(targets, lastKey !== null && lastKey !== key && state.view === "network" && !reduced);
+    lastKey = key;
+    paintAxis();
+
+    document.getElementById("quarter").value = q;
+    document.getElementById("quarter-out").textContent = qLabel(q);
+    const allies = edges.filter(e => e.kind === "ally").length, fs = edges.filter(e => e.kind === "feud").length;
+    document.getElementById("net-note").textContent = 3 * q > HORIZON
+      ? `${active.length} wrestlers on the page. Alliances, feuds, and turns are entered only through ${monthText(NET.horizon)}, so no lines are drawn after that and standing counts titles only. The rings for champions come from the title tables and are current.`
+      : `${active.length} wrestlers, ${allies} alliance lines, and ${fs} feud lines in this quarter. Names are thinned where dots crowd; zoom in to read them all.`;
+  }
+
+  // Which dots and lines are lit. This changes on hover and on selection, and moves nothing.
+  function paintFocus() {
+    const month = 3 * state.q + 2, focus = hover || state.w;
+    lit = null;
     if (state.pair) lit = new Set(state.pair);
     else if (state.edge) {
       lit = new Set();
@@ -161,60 +290,39 @@
     }
     const edgeLit = e => state.pair ? state.pair.includes(e.a) && state.pair.includes(e.b)
       : state.edge ? e.id === state.edge : focus ? (e.a === focus || e.b === focus) : false;
-
-    const hulls = 3 * q > HORIZON ? [] : alliances.filter(a => a.type === "stable" && (state.promo === "both" || a.promo === state.promo))
-      .map(a => ({ id: a.id, pts: [...new Set(a.members.filter(m => inQuarter(m.s, m.e, q) && shown.has(m.w)).map(m => m.w))]
-        .map(id => [byId.get(id).px, byId.get(id).py]) }))
-      .filter(h => h.pts.length >= 3);
-    gHull.selectAll("path").data(hulls, d => d.id).join("path").attr("class", "hull")
-      .attr("d", d => "M" + (d3.polygonHull(d.pts) || d.pts).map(p => p.join(",")).join("L") + "Z");
-
-    const eSel = gEdge.selectAll("g").data(edges, d => d.key).join(enter => {
-      const g = enter.append("g");
-      g.append("line").attr("class", "show");
-      g.append("line").attr("class", "hit");
-      g.append("title");
-      return g;
-    });
     eSel.attr("class", d => `edge ${d.kind}`)
       .classed("on", d => !!lit && edgeLit(d))
       .classed("off", d => !!lit && !edgeLit(d))
-      .classed("sel", d => d.id === state.edge)
-      .on("click", (ev, d) => set({ edge: d.id, w: null, pair: null }));
-    eSel.selectAll("line").each(function () {
-      const d = d3.select(this.parentNode).datum(), a = byId.get(d.a), b = byId.get(d.b);
-      d3.select(this).attr("x1", a.px).attr("y1", a.py).attr("x2", b.px).attr("y2", b.py);
-    });
-    eSel.select("title").text(d => d.kind === "ally" ? allianceById.get(d.id).name
-      : `Feud: ${feudById.get(d.id).sides.map(s => s.map(id => byId.get(id).name).join(", ")).join(" against ")}`);
-
-    const nSel = gNode.selectAll("g").data(active, d => d.id).join(enter => {
-      const g = enter.append("g").attr("tabindex", 0).attr("role", "button");
-      g.append("circle").attr("class", "belt").attr("r", 8.5);
-      g.append("circle").attr("class", "dot").attr("r", 5);
-      g.append("text").attr("x", 9).attr("y", 3.5);
-      g.append("title");
-      return g;
-    });
-    nSel.attr("transform", d => `translate(${d.px},${d.py})`)
-      .attr("class", d => `node ${alignAt(d, month)}`)
+      .classed("sel", d => d.id === state.edge);
+    nSel.attr("class", d => `node ${alignAt(d, month)}`)
       .classed("sel", d => d.id === state.w || (!!state.pair && state.pair.includes(d.id)))
-      .classed("off", d => !!lit && !lit.has(d.id))
-      .attr("aria-label", d => d.name)
-      .on("click", (ev, d) => set({ w: d.id, edge: null, pair: null }))
-      .on("keydown", (ev, d) => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); set({ w: d.id, edge: null, pair: null }); } })
-      .on("mouseenter", (ev, d) => { hover = d.id; paintNetwork(); })
-      .on("mouseleave", () => { hover = null; paintNetwork(); });
-    nSel.select("text").text(d => nameAt(d, q));
-    nSel.select(".belt").attr("display", d => champs.has(d.id) ? null : "none");
-    nSel.select("title").text(d => `${nameAt(d, q)} (${alignAt(d, month)})${champs.has(d.id) ? ". Champion: " + champs.get(d.id).join(", ") : ""}`);
+      .classed("off", d => !!lit && !lit.has(d.id));
+  }
 
-    document.getElementById("quarter").value = q;
-    document.getElementById("quarter-out").textContent = qLabel(q);
-    const allies = edges.filter(e => e.kind === "ally").length, fs = edges.filter(e => e.kind === "feud").length;
-    document.getElementById("net-note").textContent = 3 * q > HORIZON
-      ? `${active.length} wrestlers on the roster. Alliances, feuds, and turns are entered only through ${monthText(NET.horizon)}, so no lines are drawn after that. The rings for champions come from the title tables and are current.`
-      : `${active.length} wrestlers, ${allies} alliance lines, and ${fs} feud lines in this quarter. Each wrestler keeps one position for the whole period. WWE sits on the left and AEW on the right, and wrestlers who worked for both sit between.`;
+  // Names are drawn in order of standing, and a name is left out when it would cover another name or a dot.
+  // The selected wrestler and the one under the pointer always keep their names.
+  function thinLabels() {
+    const q = state.q;
+    const force = new Set([hover, state.w, ...(state.pair || [])].filter(Boolean));
+    const items = active.filter(w => cur.has(w.id)).map(w => {
+      const c = cur.get(w.id), id = w.id;
+      const rank = (force.has(id) ? 1000 : 0) + (lit && lit.has(id) ? 100 : 0) + (champs.has(id) ? 10 : 0) + L.at(id, q).standing;
+      return { id, sx: T.applyX(c.x), sy: T.applyY(c.y), len: nameAt(w, q).length * 5.5 + 4, rank };
+    }).filter(it => it.sx > L.LEFT - 12 && it.sx < W + 10 && it.sy > 38 && it.sy < H + 6);
+    items.sort((a, b) => b.rank - a.rank || (a.id < b.id ? -1 : 1));
+    const placed = [], side = new Map();
+    const blocked = (b, self) => placed.some(p => b[0] < p[2] && b[2] > p[0] && b[1] < p[3] && b[3] > p[1])
+      || items.some(o => o !== self && o.sx + 5 > b[0] && o.sx - 5 < b[2] && o.sy + 5 > b[1] && o.sy - 5 < b[3]);
+    items.forEach(it => {
+      const right = ["r", [it.sx + 8, it.sy - 6, it.sx + 8 + it.len, it.sy + 6]];
+      const left = ["l", [it.sx - 8 - it.len, it.sy - 6, it.sx - 8, it.sy + 6]];
+      const fits = [right, left].filter(([, b]) => b[0] >= L.LEFT - 12 && b[2] <= W);
+      const pick = fits.find(([, b]) => !blocked(b, it)) || (force.has(it.id) ? fits[0] || right : null);
+      if (pick) { placed.push(pick[1]); side.set(it.id, pick[0]); }
+    });
+    nSel.select("text").attr("display", d => side.has(d.id) ? null : "none")
+      .attr("x", d => side.get(d.id) === "l" ? -9 : 9)
+      .attr("text-anchor", d => side.get(d.id) === "l" ? "end" : "start");
   }
 
   // A wrestler who changed name between promotions is labeled with the name used at that time.
@@ -254,6 +362,10 @@
     });
   }
   const jump = (m, text) => `<a data-q="${qOfMonth(mi(m))}">${text}</a>`;
+  // The check label of a dated line: links to its sources, or the word unverified.
+  const mark = x => x.check === "sourced" && x.src.length
+    ? x.src.map((u, i) => ` <a class="src" href="${esc(u)}" target="_blank" rel="noopener">source${x.src.length > 1 ? " " + (i + 1) : ""}</a>`).join("")
+    : ` <span class="chk">unverified</span>`;
 
   // ---------- card ----------
   function alignmentStrip(w) {
@@ -278,20 +390,25 @@
   }
 
   function wrestlerCard(w) {
-    const stints = w.stints.map(s => `${s.promo}, ${span(s.start, s.end)}`).join("; ");
-    const turns = w.turns.map(t => `<div class="item"><p class="when">${jump(t.date, monthText(t.date))}</p>
+    const stints = w.stints.map(s => `${s.promo}, ${span(s.start, s.end)}${mark(s)}`).join("; ");
+    const brands = (w.brands || []).map(b => `${b.brand}, ${span(b.start, b.end)}${mark(b)}`).join("; ");
+    const p = L.at(w.id, state.q);
+    const where = p
+      ? `In ${qLabel(state.q)}: the ${bandById.get(p.div).label} column${p.brand && p.div !== "nxt" ? ` (${p.brand})` : ""}, standing ${p.standing.toFixed(1)} of ${L.MAX}. This quarter scores ${p.title} for titles and ${p.feud} for feuds.`
+      : `On no roster in ${qLabel(state.q)}.`;
+    const turns = w.turns.map(t => `<div class="item"><p class="when">${jump(t.date, monthText(t.date))}${mark(t)}</p>
       <p class="head">Turns ${t.to}</p><p class="body">${esc(t.note)}</p></div>`).join("");
     const al = alliances.filter(a => a.members.some(m => m.w === w.id)).map(a => {
       const mine = a.members.filter(m => m.w === w.id);
       const others = [...new Set(a.members.filter(m => m.w !== w.id).map(m => m.w))];
-      return { s: mine[0].s, html: `<div class="item"><p class="when">${mine.map(m => jump(m.start, span(m.start, m.end))).join("; ")}</p>
+      return { s: mine[0].s, html: `<div class="item"><p class="when">${mine.map(m => jump(m.start, span(m.start, m.end)) + mark(m)).join("; ")}</p>
         <p class="head">${esc(a.name)}</p><p class="body">With ${list(others)}.${a.note ? " " + esc(a.note) : ""}</p></div>` };
     }).sort((a, b) => a.s - b.s).map(x => x.html).join("");
     const fe = feuds.filter(f => f.sides.some(s => s.includes(w.id))).sort((a, b) => a.s - b.s).map(f => {
       const mySide = f.sides.find(s => s.includes(w.id));
       const partners = mySide.filter(id => id !== w.id);
       const against = f.sides.filter(s => s !== mySide).map(list).join(" and against ");
-      return `<div class="item"><p class="when">${jump(f.start, span(f.start, f.end))}</p>
+      return `<div class="item"><p class="when">${jump(f.start, span(f.start, f.end))}${mark(f)}</p>
         <p class="head">Against ${against}${partners.length ? `, with ${list(partners)}` : ""}</p>
         <p class="body">${esc(f.summary)} Closed at: ${esc(f.closing)}.</p></div>`;
     }).join("");
@@ -300,24 +417,25 @@
         `<div class="item"><p class="when">${jump(r.start < "2016-01" ? "2016-01" : r.start.slice(0, 7), `${dayText(r.start)} to ${r.end ? dayText(r.end) : "now"}`)}</p>
         <p class="head">${esc(t.name)}</p><p class="body">${r.days.toLocaleString("en-US")} days${r.event ? `. Won at ${esc(r.event)}` : ""}${r.holder !== w.name ? `. Listed as ${esc(r.holder)}` : ""}.</p></div>`).join("");
     return `<h2>${esc(w.name)}</h2>
-      <p class="meta">${w.alts.length ? `Also ${esc(w.alts.join(", "))}. ` : ""}${stints}.</p>
+      <p class="meta">${w.alts.length ? `Also ${esc(w.alts.join(", "))}. ` : ""}${stints}.${brands ? ` Brands: ${brands}.` : ""}</p>
+      <p class="small">${where}</p>
       ${alignmentStrip(w)}
       ${turns ? `<h3>Turns</h3>${turns}` : ""}
       <h3>Alliances</h3>${al || `<p class="small">None entered.</p>`}
       <h3>Feuds</h3>${fe || `<p class="small">None entered.</p>`}
-      <h3>Titles since 2016</h3>${rg || `<p class="small">None of the 18 titles that the site tracks.</p>`}`;
+      <h3>Titles since 2016</h3>${rg || `<p class="small">None of the ${titles.length} titles that the site tracks.</p>`}`;
   }
 
   function edgeCard(id) {
     if (allianceById.has(id)) {
       const a = allianceById.get(id);
-      const rows = a.members.map(m => `<div class="item"><p class="when">${jump(m.start, span(m.start, m.end))}</p><p class="head">${link(m.w)}</p></div>`).join("");
+      const rows = a.members.map(m => `<div class="item"><p class="when">${jump(m.start, span(m.start, m.end))}${mark(m)}</p><p class="head">${link(m.w)}</p></div>`).join("");
       return `<h2>${esc(a.name)}</h2><p class="meta">${a.type === "stable" ? "Stable" : "Tag team"}, ${a.promo}.</p>
         ${a.note ? `<p>${esc(a.note)}</p>` : ""}<h3>Members</h3>${rows}`;
     }
     const f = feudById.get(id);
     return `<h2>${f.sides.map(s => s.map(x => esc(byId.get(x).name)).join(", ")).join(" against ")}</h2>
-      <p class="meta">Feud, ${jump(f.start, span(f.start, f.end))}.</p>
+      <p class="meta">Feud, ${jump(f.start, span(f.start, f.end))}.${mark(f)}</p>
       <p>${esc(f.summary)}</p><p class="small">Closed at: ${esc(f.closing)}.</p>
       <h3>Wrestlers</h3><p>${list(f.sides.flat())}</p>`;
   }
@@ -384,9 +502,9 @@
       return `<div class="title-row"><span class="name">${esc(t.name)}${t.was ? `<span class="was">${esc(t.was)}</span>` : ""}</span>
         <svg viewBox="0 0 ${TW} ${RH}">${lines}${bars}</svg></div>`;
     };
-    const promos = state.promo === "both" ? ["WWE", "AEW"] : [state.promo];
+    const promos = state.promo === "both" ? ["WWE", "NXT", "AEW"] : state.promo === "WWE" ? ["WWE", "NXT"] : ["AEW"];
     const root = document.getElementById("title-rows");
-    root.innerHTML = promos.map(p => `<h3 class="promo-head">${p}</h3>${axis}${titles.filter(t => t.promo === p).map(row).join("")}`).join("");
+    root.innerHTML = promos.map(p => `<h3 class="promo-head">${p}</h3>${axis}${titles.filter(t => t.group === p).map(row).join("")}`).join("");
     root.querySelectorAll(".reign").forEach(g => {
       const r = titles.find(t => t.slug === g.dataset.t).reigns[+g.dataset.i];
       const go = () => set({ view: "network", q: qOfMonth(mi(r.start < "2016-01" ? "2016-01" : r.start)), w: r.ids[0] || null, edge: null,
@@ -398,7 +516,11 @@
 
   // ---------- controls ----------
   document.querySelectorAll("#views button").forEach(b => { b.onclick = () => set({ view: b.dataset.view }); });
-  document.querySelectorAll("#promos button").forEach(b => { b.onclick = () => set({ promo: b.dataset.promo }); });
+  const home = () => svg.call(zoom.transform, d3.zoomIdentity);
+  document.querySelectorAll("#promos button").forEach(b => { b.onclick = () => { home(); set({ promo: b.dataset.promo, d: "all" }); }; });
+  document.getElementById("divisions").innerHTML = `<button type="button" data-div="all">All</button>`
+    + L.bands.map(b => `<button type="button" data-div="${b.id}">${esc(b.label)}</button>`).join("");
+  document.querySelectorAll("#divisions button").forEach(b => { b.onclick = () => { home(); set({ d: b.dataset.div, promo: "both" }); }; });
   const slider = document.getElementById("quarter");
   slider.max = QUARTERS - 1;
   slider.addEventListener("input", () => set({ q: +slider.value, pair: null }));
@@ -426,23 +548,32 @@
     search.value = "";
     const w = byId.get(id);
     const patch = { w: id, edge: null, pair: null };
-    if (!stintAt(w, state.q)) {                      // move to the wrestler's nearest quarter on the roster
-      const s = w.stints.find(x => state.promo === "both" || x.promo === state.promo) || w.stints[0];
-      if (state.promo !== "both" && s.promo !== state.promo) patch.promo = "both";
-      patch.q = qOfMonth(state.q * 3 < s.s ? s.s : Math.min(s.e, QUARTERS * 3 - 1));
+    let q = state.q;
+    if (!L.at(id, q)) {                              // move to the wrestler's nearest quarter on the roster
+      const on = d3.range(QUARTERS).filter(x => L.at(id, x));
+      if (!on.length) return;
+      q = patch.q = on.reduce((a, b) => Math.abs(b - state.q) < Math.abs(a - state.q) ? b : a);
     }
+    if (!bandShown(bandById.get(L.at(id, q).div))) { patch.promo = "both"; patch.d = "all"; }   // a filter hides their column
+    patch.view = "network";
     set(patch);
+    flyTo(id);
   });
 
   function render() {
     document.querySelectorAll("#views button").forEach(b => b.classList.toggle("on", b.dataset.view === state.view));
     document.querySelectorAll("#promos button").forEach(b => b.classList.toggle("on", b.dataset.promo === state.promo));
+    document.querySelectorAll("#divisions button").forEach(b => b.classList.toggle("on", b.dataset.div === state.d));
     ["network", "betrayals", "titles"].forEach(v => { document.getElementById(v).hidden = state.view !== v; });
     paintNetwork();
     if (state.view === "betrayals") paintBetrayals();
     if (state.view === "titles") paintTitles();
     paintCard();
   }
+
+  const dated = [...wrestlers.flatMap(w => [...w.stints, ...(w.brands || []), ...w.turns]), ...alliances.flatMap(a => a.members), ...feuds];
+  const sourced = dated.filter(x => x.check === "sourced").length;
+  document.getElementById("tally").textContent = `Today ${sourced.toLocaleString("en-US")} dated lines are sourced and ${(dated.length - sourced).toLocaleString("en-US")} are unverified.`;
 
   window.addEventListener("hashchange", () => { readHash(); render(); });
   readHash();

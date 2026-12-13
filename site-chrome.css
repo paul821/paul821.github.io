@@ -1,0 +1,13 @@
+/* Site header and footer for the visualization pages. publish_viz.py adds the markup. */
+.site-mast,.site-foot{--s-ink:#14120E;--s-mut:#6f6a61;--s-line:rgba(20,18,14,.14);font-family:'Jost',sans-serif;font-weight:400;line-height:1.5;color:var(--s-ink);background:#F4F3EF;flex:none;}
+.site-mast .site-wrap,.site-foot .site-wrap{max-width:1180px;margin:0 auto;padding:0 40px;}
+.site-mast .site-wrap{display:flex;justify-content:space-between;align-items:baseline;padding-top:32px;padding-bottom:24px;}
+.site-mast{border-bottom:1px solid var(--s-line);}
+.site-mast .site-brand{font-family:'Archivo',sans-serif;font-weight:700;font-size:21px;text-decoration:none;color:var(--s-ink);}
+.site-mast nav a{font-size:13px;letter-spacing:.03em;color:var(--s-mut);text-decoration:none;margin-left:26px;}
+.site-mast nav a:hover,.site-mast nav a.here{color:var(--s-ink);}
+.site-foot{border-top:1px solid var(--s-line);}
+.site-foot .site-wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;padding-top:24px;padding-bottom:48px;font-size:13px;color:var(--s-mut);}
+.site-foot a{color:var(--s-mut);text-decoration:none;}
+.site-foot a:hover{color:var(--s-ink);}
+@media(max-width:720px){.site-mast nav a{margin-left:15px;font-size:12px;}.site-mast nav a:first-child{margin-left:0;}.site-mast .site-wrap{flex-direction:column;gap:14px;}}

@@ -8,8 +8,14 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../site-chrome.css">
 </head>
 <body>
+<header class="site-mast"><div class="site-wrap">
+  <a class="site-brand" href="../index.html">Chanyeol Paul Kim</a>
+  <nav><a href="../profile.html">Profile</a><a href="../resume.html">Resume</a><a class="here" href="../works.html">Works</a><a href="../interests.html">Interests</a></nav>
+</div></header>
+
 <header class="top">
   <div class="brand">
     <h1>Contagion lab</h1>
@@ -17,11 +23,11 @@
   </div>
   <div class="examples">
     <span>Examples</span>
+    <a href="#m=sir&net=ba&n=400&k=4&b=0.3&g=0.5&s=2&B=20">Disease on a network with hubs</a>
     <a href="#m=sir&net=ws&n=300&k=4&p=0&b=0.5&g=0.5&sm=nb&s=7">Disease on a ring</a>
     <a href="#m=sir&net=ws&n=300&k=4&p=0.1&b=0.5&g=0.5&sm=nb&s=7">Disease, with shortcuts</a>
     <a href="#m=thr&net=ws&n=300&k=4&p=0&f=0.5&sm=nb&s=7">Behaviour on a ring</a>
     <a href="#m=thr&net=ws&n=300&k=4&p=0.1&f=0.5&sm=nb&s=7">Behaviour, with shortcuts</a>
-    <a href="#m=sir&net=ba&n=400&k=4&b=0.3&g=0.5&s=2&B=20">Disease on a network with hubs</a>
   </div>
 </header>
 
@@ -51,9 +57,9 @@
     <h2>Network</h2>
     <label class="row"><span>Shape</span>
       <select id="net">
-        <option value="er">Random</option>
-        <option value="ws">Small world</option>
-        <option value="ba">Scale-free (hubs)</option>
+        <option value="ba">Network with hubs (scale-free)</option>
+        <option value="er">Random network</option>
+        <option value="ws">Ring with shortcuts (small world)</option>
         <option value="grid">Grid</option>
       </select></label>
     <p class="hint" id="net-hint"></p>
@@ -135,5 +141,16 @@
 <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
 <script src="sim.js"></script>
 <script src="app.js"></script>
+<footer class="site-foot"><div class="site-wrap">
+    <span>© 2026 Chanyeol Paul Kim</span>
+    <a href="mailto:cpkim0821@gmail.com">cpkim0821@gmail.com</a>
+    <span>
+    <a href="https://github.com/paul821" target="_blank" rel="noopener">GitHub</a> ·
+    <a href="https://www.linkedin.com/in/paul821/" target="_blank" rel="noopener">LinkedIn</a> ·
+    <a href="https://www.instagram.com/paulkcpaul/" target="_blank" rel="noopener">Instagram</a> ·
+    <a href="https://cpkim0821.substack.com" target="_blank" rel="noopener">Substack</a> ·
+    <a href="https://soundcloud.com/flower_from_mud" target="_blank" rel="noopener">SoundCloud</a>
+    </span>
+</div></footer>
 </body>
 </html>

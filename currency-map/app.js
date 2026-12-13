@@ -77,8 +77,8 @@
   for (const [iso, n] of Object.entries(RENAME)) if (countries[iso]) countries[iso].display = n;
   const nameOf = (iso) => (countries[iso] && (countries[iso].display || countries[iso].sourceName || countries[iso].name)) || iso;
 
-  const state = { year: END, layer: "regime", country: null, base: "USD", focus: null, table: false };
-  readHash();
+  const state = { year: END, layer: "regime", country: null, base: "USD", focus: null, table: false,
+    view: "map", anchor: "USD", move: -10, freg: "all", flink: "all", sort: "name" };
 
   const idx = (year, month = 11) => (year - START) * 12 + month;
   const fineAt = (iso, y) => (R[iso] ? R[iso].fine[idx(y)] : null);
@@ -92,9 +92,15 @@
     if (a === "GBP") return "gbp";
     return "other";
   }
-  const anchorText = (a) => (a == null ? "none recorded" : a === "Freely_falling" ? "none (freely falling)" : (CURRENCY_NAME[a] || a));
-  const keyOf = (iso) => (state.layer === "regime" ? coarseAt(iso, state.year) : blocOf(anchorAt(iso, state.year), iso));
-  const colorOf = (iso) => (state.layer === "regime" ? COARSE[keyOf(iso)].color : BLOC[keyOf(iso)].color);
+  // The anchor file writes Mexico's own peso as "MEX". The rates file supplies the currency's name.
+  if (countries.MEX && countries.MEX.curName) CURRENCY_NAME.MEX = countries.MEX.curName.charAt(0).toLowerCase() + countries.MEX.curName.slice(1);
+  // "0.2EUR+0.5RUB+0.3USD" is a basket with stated weights.
+  const basketText = (a) => "basket of " + a.split("+").map((p) => { const m = p.match(/^([0-9.]+)([A-Z]+)$/); return m ? `${Math.round(+m[1] * 100)}% ${CURRENCY_NAME[m[2]] || m[2]}` : p; }).join(", ");
+  const anchorText = (a) => (a == null ? "none recorded" : a === "Freely_falling" ? "none (freely falling)" : a.includes("+") ? basketText(a) : (CURRENCY_NAME[a] || a));
+  // The network colors every country by regime, whichever layer the map shows.
+  const layerNow = () => (state.view === "net" ? "regime" : state.layer);
+  const keyOf = (iso) => (layerNow() === "regime" ? coarseAt(iso, state.year) : blocOf(anchorAt(iso, state.year), iso));
+  const colorOf = (iso) => (layerNow() === "regime" ? COARSE[keyOf(iso)].color : BLOC[keyOf(iso)].color);
 
   /* ---------- map ---------- */
   const W = 980, H = 500;
@@ -150,11 +156,12 @@
 
   /* ---------- legend ---------- */
   function paintLegend() {
-    const defs = state.layer === "regime" ? COARSE : BLOC;
-    const order = state.layer === "regime" ? [1, 2, 3, 4, 5, 6] : ["usd", "eur", "gbp", "other", "none"];
+    const layer = layerNow();
+    const defs = layer === "regime" ? COARSE : BLOC;
+    const order = layer === "regime" ? [1, 2, 3, 4, 5, 6] : ["usd", "eur", "gbp", "other", "none"];
     const counts = {};
     for (const iso of Object.keys(R)) { const k = keyOf(iso); counts[k] = (counts[k] || 0) + 1; }
-    const items = d3.select("#legend").selectAll("button").data(order, (d) => state.layer + d).join("button")
+    const items = d3.select("#legend").selectAll("button").data(order, (d) => layer + d).join("button")
       .attr("type", "button")
       .classed("on", (d) => String(state.focus) === String(d))
       .classed("off", (d) => state.focus != null && String(state.focus) !== String(d))
@@ -162,21 +169,302 @@
       .html((d) => `<span class="sw" style="background:${defs[d].color}"></span>${defs[d].label} <span class="n">${counts[d] || 0}</span>`)
       .on("click", (ev, d) => { state.focus = String(state.focus) === String(d) ? null : d; render(); });
     items.order();
-    d3.select("#layer-note").text(state.layer === "regime"
+    if (state.view === "map") d3.select("#layer-note").text(state.layer === "regime"
       ? "Blue runs from fixed (dark) to floating (light). Red marks a currency in free fall: inflation above 40% a year. Counts are countries in the classification."
       : "Each country takes the color of the currency it tracks most closely. For a floating currency this is a reference currency, and it implies no peg. Click an issuing country to draw a line to each country that pegs to it.");
   }
 
   /* ---------- table ---------- */
   function paintTable() {
-    const box = d3.select("#table").attr("hidden", state.table ? null : true);
+    const show = state.table && state.view === "map";
+    const box = d3.select("#table").attr("hidden", show ? null : true);
     d3.select("#table-toggle").classed("on", state.table);
-    if (!state.table) return;
+    if (!show) return;
     const rows = Object.keys(R).map((iso) => ({ iso, name: nameOf(iso), fine: fineAt(iso, state.year), anchor: anchorAt(iso, state.year) }))
       .sort((a, b) => a.name.localeCompare(b.name));
     box.html(`<table><thead><tr><th>Country</th><th>Regime in ${state.year}</th><th>Anchor</th></tr></thead><tbody>` +
       rows.map((r) => `<tr><td><a href="#" data-iso="${r.iso}">${r.name}</a></td><td>${r.fine ? FINE[r.fine] : "No data"}</td><td>${anchorText(r.anchor)}</td></tr>`).join("") +
       "</tbody></table>");
+    box.selectAll("a").on("click", function (ev) { ev.preventDefault(); select(this.dataset.iso); });
+  }
+
+  /* ---------- shared by the network and the scenario table ---------- */
+  const L = window.CMLogic;
+  const ISOS = Object.keys(R);
+  // The euro has no single issuing country, so it has no entry here. Mexico's own peso appears in the anchor file as "MEX".
+  const NET_ISSUER = Object.assign({}, ISSUER, { MEX: "MEX" });
+  delete NET_ISSUER.EUR;
+  const getAt = (iso, y) => (R[iso] ? { fine: R[iso].fine[idx(y)] ?? null, anchor: R[iso].anchor[idx(y)] ?? null } : null);
+  const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+  const curName = (code) => CURRENCY_NAME[code] || code;
+  const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
+  function tipHtml(iso) {
+    let html = `<b>${nameOf(iso)}</b>`;
+    if (R[iso]) {
+      const fc = fineAt(iso, state.year);
+      const floating = fc && COARSE_OF_FINE[fc] >= 4;
+      html += `<br>${fc ? COARSE[COARSE_OF_FINE[fc]].label : "No data"}<br>${floating ? "Reference currency" : "Anchor"}: ${anchorText(anchorAt(iso, state.year))}`;
+    } else html += "<br>No data";
+    return html;
+  }
+
+  /* ---------- network ---------- */
+  const design = L.netDesign(ISOS, getAt, NET_ISSUER);
+  const home = L.netHomes(design, ISOS, getAt, NET_ISSUER);
+  const rank = {};
+  ISOS.slice().sort((a, b) => L.hash(a) - L.hash(b)).forEach((k, i) => { rank[k] = (i / ISOS.length) * 2 * Math.PI; });
+  const netCtx = { isos: ISOS, get: getAt, issuer: NET_ISSUER, design, home, angleOf: (k) => rank[k], apartBox: L.APART_BOX };
+  const TIER = ["Peg", "Crawling peg or narrow band", "Managed float or wide band", "Reference only"];
+  const APART_LABEL = { FALL: "In free fall", NONE: "No anchor recorded", OWN: "Own currency" };
+  const hubName = (id) => (id === "BASKET" ? "Baskets" : cap(curName(id)));
+
+  const nsvg = d3.select("#net").attr("viewBox", `0 0 ${L.NET.W} ${L.NET.H}`);
+  const nApart = nsvg.append("g"), nLinks = nsvg.append("g"), nHubs = nsvg.append("g"), nNodes = nsvg.append("g"), nLabels = nsvg.append("g");
+  const ntip = d3.select("#net-tip");
+  const showNetTip = (ev, html) => {
+    const [x, y] = d3.pointer(ev, document.querySelector(".netwrap"));
+    ntip.html(html).attr("hidden", null).style("left", Math.min(x + 14, L.NET.W) + "px").style("top", y + 14 + "px");
+  };
+  const hideNetTip = () => ntip.attr("hidden", true);
+  let netDrawn = false;
+
+  d3.select("#net-key").html(
+    `<div><svg viewBox="0 0 34 14"><circle cx="17" cy="7" r="6.5" fill="var(--ink)"/></svg><span><b>Hub.</b> One anchor currency. Where a single country issues the currency, the hub is that country, and a click opens its card. Six hubs are drawn larger because their blocs need the room; the size has no other meaning.</span></div>` +
+    `<div><svg viewBox="0 0 34 14"><circle cx="17" cy="7" r="4.6" fill="var(--c2)"/></svg><span><b>Dot.</b> One country, tied to the currency that it tracks. The color is its regime, as on the map.</span></div>` +
+    `<div><svg viewBox="0 0 34 14"><line class="nlink t0" x1="1" y1="7" x2="33" y2="7"/></svg><span><b>Heavy line, inner rings.</b> Peg: the country holds its currency fixed to the anchor.</span></div>` +
+    `<div><svg viewBox="0 0 34 14"><line class="nlink t1" x1="1" y1="7" x2="33" y2="7"/></svg><span><b>Thin line, second rings.</b> Crawling peg or narrow band: the currency moves against the anchor slowly or within 2% either side.</span></div>` +
+    `<div><svg viewBox="0 0 34 14"><line class="nlink t2" x1="1" y1="7" x2="33" y2="7"/></svg><span><b>Dashed line, third rings.</b> Managed float or wide band: the anchor guides the currency loosely.</span></div>` +
+    `<div><svg viewBox="0 0 34 14"><line class="nlink t3" x1="1" y1="7" x2="33" y2="7"/></svg><span><b>Dotted line, outer rings.</b> Reference only: the currency floats freely or its class gives no tightness, and the source still names the hub as the currency it tracks most closely.</span></div>` +
+    `<div><svg viewBox="0 0 34 14"><circle cx="5" cy="7" r="4" fill="var(--ink)"/><circle cx="29" cy="7" r="4" fill="var(--ink)"/><line class="nlink t0" x1="5" y1="7" x2="29" y2="7"/></svg><span><b>Line between two hubs.</b> The country that issues one anchor tracks the other anchor.</span></div>` +
+    `<div><svg viewBox="0 0 34 14"><circle cx="8" cy="7" r="4.6" fill="var(--c5)"/><circle cx="22" cy="7" r="4.6" fill="var(--c6)"/></svg><span><b>Top left, apart from every hub.</b> Countries with a currency in free fall, countries with no anchor on record, and countries whose only reference is their own currency.</span></div>`);
+
+  function paintNet() {
+    const lay = L.netLayout(state.year, netCtx);
+    const t = nsvg.transition().duration(!netDrawn ? 0 : timer ? 380 : 650).ease(d3.easeCubicInOut);
+    const dimmed = (fine) => state.focus != null && String(COARSE_OF_FINE[fine] || 0) !== String(state.focus);
+    const tiers = {}, outer = {};
+    for (const n of lay.nodes) {
+      if (!home[n.hub]) continue;
+      (tiers[n.hub] = tiers[n.hub] || [0, 0, 0, 0])[n.tier]++;
+      outer[n.hub] = Math.max(outer[n.hub] || 0, Math.hypot(n.x - home[n.hub].x, n.y - home[n.hub].y));
+    }
+
+    nLinks.selectAll("line").data(lay.links, (d) => d.id).join(
+      (enter) => enter.append("line").attr("x1", (d) => d.x1).attr("y1", (d) => d.y1).attr("x2", (d) => d.x2).attr("y2", (d) => d.y2).attr("opacity", 0),
+      (update) => update,
+      (exit) => exit.transition(t).attr("opacity", 0).remove())
+      .attr("class", (d) => `nlink t${d.tier}${d.hubLink ? " hubl" : ""}`)
+      .classed("sel", (d) => !d.hubLink && d.from === state.country)
+      .classed("dim", (d) => !d.hubLink && dimmed(fineAt(d.from, state.year)))
+      .transition(t).attr("x1", (d) => d.x1).attr("y1", (d) => d.y1).attr("x2", (d) => d.x2).attr("y2", (d) => d.y2).attr("opacity", 1);
+
+    const hubTip = (h) => {
+      const n = tiers[h.id] || [0, 0, 0, 0];
+      let html = `<b>${hubName(h.id)}</b>`;
+      if (h.id === "BASKET") html += "<br>Countries that track a basket of currencies or the special drawing right of the International Monetary Fund";
+      else if (h.issuer) html += `<br>Issued by ${nameOf(h.issuer)}`;
+      html += `<br>${plural(h.n, "country tracks", "countries track")} it in ${state.year}`;
+      const parts = n.map((c, i) => (c ? `${c} ${TIER[i].toLowerCase()}` : null)).filter(Boolean);
+      if (parts.length) html += `: ${parts.join(", ")}`;
+      if (h.parent) html += `<br>${nameOf(h.issuer)} tracks ${h.parent === "BASKET" ? "a basket" : "the " + curName(h.parent)}: ${TIER[h.tier].toLowerCase()}`;
+      return html;
+    };
+    const hubs = nHubs.selectAll("g.hub").data(lay.hubs, (d) => d.id).join(
+      (enter) => {
+        const g = enter.append("g").attr("class", "hub").attr("opacity", 0).attr("transform", (d) => `translate(${d.x},${d.y})`);
+        g.append("circle").attr("r", (d) => d.r);
+        g.filter((d) => d.r > 12 && d.id !== "BASKET").append("text").attr("class", "code").attr("dy", "0.35em").text((d) => d.id);
+        g.append("text").attr("class", "hlabel");
+        return g;
+      },
+      (update) => update,
+      (exit) => exit.transition(t).attr("opacity", 0).remove())
+      .classed("sel", (d) => d.issuer && d.issuer === state.country)
+      .classed("can", (d) => !!d.issuer)
+      .on("mousemove", (ev, d) => showNetTip(ev, hubTip(d)))
+      .on("mouseleave", hideNetTip)
+      .on("click", (ev, d) => { if (d.issuer) select(d.issuer); });
+    hubs.select(".hlabel").attr("text-anchor", (d) => (d.x < 70 ? "start" : d.x > L.NET.W - 70 ? "end" : "middle")).attr("y", (d) => -((outer[d.id] ? outer[d.id] + L.NET.nodeR : d.r) + 6))
+      .html((d) => `${hubName(d.id)} <tspan class="n">${d.n}</tspan>`);
+    hubs.transition(t).attr("opacity", 1);
+
+    nNodes.selectAll("circle").data(lay.nodes, (d) => d.iso).join(
+      (enter) => enter.append("circle").attr("class", "nnode").attr("r", L.NET.nodeR).attr("cx", (d) => d.x).attr("cy", (d) => d.y).attr("opacity", 0)
+        .on("mousemove", (ev, d) => showNetTip(ev, tipHtml(d.iso)))
+        .on("mouseleave", hideNetTip)
+        .on("click", (ev, d) => select(d.iso)),
+      (update) => update,
+      (exit) => exit.transition(t).attr("opacity", 0).remove())
+      .style("fill", (d) => COARSE[COARSE_OF_FINE[d.fine] || 0].color)
+      .classed("sel", (d) => d.iso === state.country)
+      .classed("dim", (d) => dimmed(d.fine))
+      .transition(t).attr("cx", (d) => d.x).attr("cy", (d) => d.y).attr("opacity", 1);
+    nNodes.selectAll("circle.sel").raise();
+
+    const picked = lay.nodes.filter((n) => n.iso === state.country);
+    nLabels.selectAll("text").data(picked, (d) => d.iso).join(
+      (enter) => enter.append("text").attr("class", "nname").attr("x", (d) => d.x).attr("y", (d) => d.y - 9),
+      (update) => update,
+      (exit) => exit.remove())
+      .text((d) => nameOf(d.iso))
+      .attr("text-anchor", (d) => (d.x < 70 ? "start" : d.x > L.NET.W - 70 ? "end" : "middle"))
+      .transition(t).attr("x", (d) => d.x).attr("y", (d) => d.y - 9);
+
+    nApart.selectAll("text").data(L.APART).join("text").attr("class", "alabel")
+      .attr("x", (k) => L.APART_BOX[k].x - L.NET.nodeR).attr("y", L.APART_BOX.FALL.y - 13)
+      .html((k) => `${APART_LABEL[k]} <tspan class="n">${lay.counts[k]}</tspan>`);
+
+    d3.select("#layer-note").text(
+      "Each black hub is an anchor currency, and each dot is a country tied to the currency that it tracks. A tighter regime puts the country closer to the hub and gives it a heavier line. " +
+      "Move the year to watch the blocs form and dissolve; a country keeps its place for as long as it keeps its anchor and its regime. " +
+      (lay.nodata.length ? `${plural(lay.nodata.length, "country has", "countries have")} no entry in ${state.year} and ${lay.nodata.length === 1 ? "is" : "are"} not drawn.` : ""));
+    netDrawn = true;
+  }
+
+  /* ---------- scenario table ---------- */
+  const ANCHOR_CODES = (() => {
+    const n = {};
+    for (const d of Object.values(regimes.countries)) for (const [a, k] of d.anchor) if (a && /^[A-Z]{3}$/.test(a) && a !== "SDR") n[a] = (n[a] || 0) + k;
+    return Object.keys(n).sort((a, b) => n[b] - n[a]);
+  })();
+  const fmtPct = (v) => {
+    if (v == null || !isFinite(v)) return null;
+    const a = Math.abs(v) * 100, s = a >= 1000 ? d3.format(",.0f")(a) : a.toFixed(1);
+    return (+s === 0 ? "" : v > 0 ? "+" : "−") + s + "%";
+  };
+  const pctWidth = (w) => `${+(w * 100).toFixed(1)}%`;
+  const RULE_TEXT = {
+    one: () => "Moves with the anchor one for one.",
+    band: (r) => `Moves with the anchor, within ${pctWidth(r.w)} either side of its central rate.`,
+    crawl: () => "Moves with the anchor along its crawl. The class states no band width.",
+    open: () => "The class states only a minimum width, so the rule sets no outer limit. No mechanical implication.",
+    none: () => "No mechanical implication.",
+  };
+  const NO_LINK = { 9: "a band with no outer limit", 12: "a managed float", 13: "a free float", 14: "a currency in free fall", 15: "a dual market" };
+  const CAT_ORDER = { self: 0, one: 1, band: 2, crawl: 3, basket: 4, ref: 5, other: 6, nodata: 7 };
+  const SCEN_COLS = [
+    { k: "name", label: "Country" },
+    { k: "regime", label: (y) => `Regime in ${y}` },
+    { k: "anchor", label: "Anchor" },
+    { k: "link", label: "What the regime implies" },
+    { k: "move", label: "Implied move", sub: "against the rest of the world", num: true },
+    { k: "va", label: (y) => `Record in ${y}`, sub: (y, a) => `against the ${a}`, num: true },
+    { k: "vo", label: (y) => `Record in ${y}`, sub: "against the outside median", num: true },
+  ];
+  const REGIME_FILTER = [["all", "All regimes"], ["1", COARSE[1].label], ["2", COARSE[2].label], ["3", COARSE[3].label], ["4", COARSE[4].label], ["5", COARSE[5].label], ["6", COARSE[6].label], ["0", "No data"]];
+  const LINK_FILTER = [["all", "All countries"], ["carried", "Carried along"], ["untouched", "Left untouched"], ["basket", "Tied to a basket"]];
+
+  d3.select("#scen-anchor").on("change", function () { state.anchor = this.value; render(); });
+  d3.select("#scen-dir").on("change", function () { state.move = +this.value * Math.abs(state.move); render(); });
+  d3.select("#scen-size").on("change", function () {
+    const v = Math.max(1, Math.min(90, Math.round(Math.abs(+this.value)) || 1));
+    state.move = Math.sign(state.move) * v; render();
+  });
+  d3.select("#scen-regime").on("change", function () { state.freg = this.value; render(); })
+    .selectAll("option").data(REGIME_FILTER).join("option").attr("value", (d) => d[0]).text((d) => d[1]);
+  d3.select("#scen-link").on("change", function () { state.flink = this.value; render(); })
+    .selectAll("option").data(LINK_FILTER).join("option").attr("value", (d) => d[0]).text((d) => d[1]);
+
+  d3.select("#scen-rules").html(
+    "<table><thead><tr><th>Class</th><th>Definition in the source</th><th>Group on the map</th><th>Rule when the anchor moves</th></tr></thead><tbody>" +
+    d3.range(1, 16).map((f) => `<tr><td>${f}</td><td>${FINE[f]}</td><td>${COARSE[COARSE_OF_FINE[f]].label}</td><td>${
+      f === 12 ? "The class joins a moving band of 5% with managed floating and does not separate the two. No mechanical implication." : RULE_TEXT[L.FINE_RULE[f].kind](L.FINE_RULE[f])}</td></tr>`).join("") +
+    "</tbody></table>" +
+    "<p>Each rule restates the band that the class definition gives. In a crawling or moving class the central rate itself shifts over time, so the rule describes the moment of the move. " +
+    "A country that pegs to a currency whose issuer itself pegs to the chosen anchor is carried along through that currency, and the band widths compound along the chain. " +
+    "A country tied to a basket that contains the anchor moves by a share that depends on the basket's weights, so the table gives no figure for it. " +
+    "The rule applies only where the source names the chosen currency as the anchor of a peg, a crawling peg, or a band.</p>");
+
+  function scenLink(r, an) {
+    const i = r.imp;
+    const via = i.via && i.via.length ? `, through the ${i.via.map(curName).join(" and the ")}` : "";
+    switch (i.cat) {
+      case "self": return `Issues the ${an}`;
+      case "one": return `Moves with the ${an} one for one${via}`;
+      case "band": return `Moves with the ${an} inside a band of ${pctWidth(i.w)} either side${i.crawl ? " along a crawl" : ""}${via}`;
+      case "crawl": return `Moves with the ${an} along a crawling peg; the class states no band width${via}`;
+      case "basket": return `Tied to a basket that contains the ${an}; the share depends on the basket's weights`;
+      case "ref": return `No mechanical implication: the regime is ${NO_LINK[r.fine] || "a float"}, and the ${an} is its reference currency only`;
+      case "other": return "No link to the " + an + ": " + (r.anchor == null ? "no anchor recorded" : r.anchor === "Freely_falling" ? "the currency is in free fall" : `the country tracks ${L.isBasket(r.anchor) ? "" : "the "}${anchorText(r.anchor)}`);
+      default: return "No entry in the classification for this year";
+    }
+  }
+
+  function paintScenario() {
+    const y = state.year, ch = state.anchor, m = state.move / 100, an = curName(ch);
+    const s = L.scenarioRows({ isos: ISOS, get: getAt, issuer: NET_ISSUER, rates, year: y, chosen: ch });
+    const c = L.scenarioCounts(s.rows);
+
+    const followers = {};
+    for (const iso of ISOS) { const a = anchorAt(iso, y); if (a && NET_ISSUER[a] !== iso) followers[a] = (followers[a] || 0) + 1; }
+    d3.select("#scen-anchor").selectAll("option").data(ANCHOR_CODES).join("option").attr("value", (d) => d)
+      .property("selected", (d) => d === ch)
+      .text((d) => `${cap(curName(d))}${followers[d] ? "" : ` (no followers in ${y})`}`);
+    d3.select("#scen-dir").property("value", state.move < 0 ? "-1" : "1");
+    d3.select("#scen-size").property("value", Math.abs(state.move));
+    d3.select("#scen-regime").property("value", state.freg);
+    d3.select("#scen-link").property("value", state.flink);
+
+    const rows = s.rows.map((r) => {
+      const range = L.impliedRange(r.imp, m);
+      const move = r.imp.cat === "self" ? m : range ? range.mid : null;
+      const moveText = r.imp.cat === "self" ? fmtPct(m) : !range ? null : r.imp.cat === "band" ? `${fmtPct(Math.min(range.lo, range.hi))} to ${fmtPct(Math.max(range.lo, range.hi))}` : fmtPct(m);
+      return { iso: r.iso, name: nameOf(r.iso), fine: r.fine, coarse: COARSE_OF_FINE[r.fine] || 0, anchor: r.anchor, cat: r.imp.cat,
+        linkText: scenLink(r, an), move, moveText, va: r.vsAnchor, vo: r.vsOutside };
+    });
+
+    // Summary lines.
+    const moved = m < 0 ? `falls by ${Math.abs(state.move)}%` : `rises by ${Math.abs(state.move)}%`;
+    const pegs = s.rows.filter((r) => r.imp.cat === "one" && r.vsAnchor != null).map((r) => Math.abs(r.vsAnchor));
+    const medPeg = L.median(pegs);
+    let sum = `<p><b>The ${an} ${moved} against the rest of the world in ${y}.</b> The rule carries ${plural(c.carried, "country", "countries")} along: ` +
+      `${c.one} one for one, ${c.band} inside a band, and ${c.crawl} along a crawling peg.` +
+      (c.via ? ` ${plural(c.via, "country follows", "countries follow")} through another currency that itself tracks the ${an}.` : "") + "</p>";
+    sum += `<p>The rule leaves ${plural(c.untouched, "country", "countries")} untouched: ${c.ref} float or keep a wide band with the ${an} as a reference only, and ${c.other} track another currency or none.` +
+      (c.basket ? ` ${c.basket === 1 ? "1 country ties its currency" : c.basket + " countries tie their currencies"} to a basket that contains the ${an}.` : "") +
+      (c.nodata ? ` ${plural(c.nodata, "country has", "countries have")} no entry for ${y}.` : "") + "</p>";
+    sum += "<p>" + (s.anchorVsOutside == null ? `The rates file has no figure for the ${an} in ${y}.`
+      : `The record for ${y}: the ${an} ${s.anchorVsOutside < 0 ? "fell" : "rose"} ${fmtPct(Math.abs(s.anchorVsOutside)).replace("+", "")} against the median currency outside its bloc (${plural(s.voters, "currency", "currencies")} in the median).`) +
+      (medPeg != null ? ` The median one-for-one country ended the year ${fmtPct(medPeg).replace("+", "")} away from where it began against the ${an} (${plural(pegs.length, "country", "countries")} with a rate on record).` : "") + "</p>";
+    sum += `<p class="fine">Both record columns measure the change in a currency's value from the end of the previous December to the end of December ${y}, from the monthly rates of the Bank for International Settlements. A plus sign means that the currency gained value. ` +
+      "The outside median is the neutral base, and it is a convention of this page: every currency that the rule does not tie to the anchor has one vote, the euro votes once, and countries without a currency of their own, currencies in free fall, and dual markets do not vote.</p>";
+    d3.select("#scen-sum").html(sum);
+
+    // Filter and sort.
+    const carried = { one: 1, band: 1, crawl: 1 }, untouched = { ref: 1, other: 1 };
+    let list = rows.filter((r) => (state.freg === "all" || String(r.coarse) === state.freg) &&
+      (state.flink === "all" || (state.flink === "carried" && carried[r.cat]) || (state.flink === "untouched" && untouched[r.cat]) || (state.flink === "basket" && r.cat === "basket")));
+    const desc = state.sort.startsWith("-"), key = state.sort.replace(/^-/, "");
+    const val = { name: (r) => r.name, regime: (r) => r.fine, anchor: (r) => (r.anchor == null ? null : anchorText(r.anchor)),
+      link: (r) => CAT_ORDER[r.cat], move: (r) => r.move, va: (r) => r.va, vo: (r) => r.vo }[key] || ((r) => r.name);
+    list.sort((p, q) => {
+      const a = val(p), b = val(q);
+      if (a == null || b == null) return (a == null) - (b == null) || p.name.localeCompare(q.name);  // empty cells stay last
+      const cmp = typeof a === "string" ? a.localeCompare(b) : a - b;
+      return (desc ? -cmp : cmp) || p.name.localeCompare(q.name);
+    });
+
+    const lab = (v) => (typeof v === "function" ? v(y, an) : v);
+    const head = SCEN_COLS.map((col) => `<th class="${col.num ? "num" : ""}" aria-sort="${key === col.k ? (desc ? "descending" : "ascending") : "none"}">` +
+      `<button type="button" data-k="${col.k}">${lab(col.label)}${col.sub ? `<span class="sub">${lab(col.sub)}</span>` : ""}<span class="arrow">${key === col.k ? (desc ? "▼" : "▲") : ""}</span></button></th>`).join("");
+    const none = '<span class="na">none</span>', norate = '<span class="na">no rate</span>';
+    const body = list.map((r) => `<tr class="${r.iso === state.country ? "sel" : ""}">` +
+      `<td><a href="#" data-iso="${r.iso}">${r.name}</a></td>` +
+      `<td><span class="sw" style="background:${COARSE[r.coarse].color}"></span>${COARSE[r.coarse].label}${r.fine ? `<span class="sub">Class ${r.fine}: ${FINE[r.fine]}</span>` : ""}</td>` +
+      `<td>${cap(anchorText(r.anchor))}</td>` +
+      `<td class="c-${r.cat}">${r.linkText}</td>` +
+      `<td class="num">${r.moveText || none}</td>` +
+      `<td class="num">${r.cat === "self" ? '<span class="na">the anchor</span>' : fmtPct(r.va) || norate}</td>` +
+      `<td class="num">${fmtPct(r.vo) || norate}</td></tr>`).join("");
+    const box = d3.select("#scen-table");
+    const keep = box.node().scrollTop;
+    box.html(`<table class="scen-t"><caption>${plural(list.length, "country", "countries")} shown of ${rows.length}</caption><thead><tr>${head}</tr></thead><tbody>${body ||
+      '<tr><td colspan="7">No country matches both filters.</td></tr>'}</tbody></table>`);
+    box.node().scrollTop = keep;
+    box.selectAll("th button").on("click", function () {
+      const k = this.dataset.k;
+      state.sort = state.sort === k ? "-" + k : k; render();
+    });
     box.selectAll("a").on("click", function (ev) { ev.preventDefault(); select(this.dataset.iso); });
   }
 
@@ -315,7 +603,8 @@
 
   /* ---------- controls ---------- */
   function select(iso) { state.country = iso; render(); }
-  d3.selectAll(".seg button").on("click", function () { state.layer = this.dataset.layer; state.focus = null; render(); });
+  d3.selectAll("#layer-seg button").on("click", function () { state.layer = this.dataset.layer; state.focus = null; render(); });
+  d3.selectAll("#view-seg button").on("click", function () { state.view = this.dataset.view; state.focus = null; render(); });
   const slider = d3.select("#year").on("input", function () { state.year = +this.value; render(); });
   d3.select("#table-toggle").on("click", () => { state.table = !state.table; render(); });
   const byName = {};
@@ -336,24 +625,49 @@
 
   function readHash() {
     const p = new URLSearchParams(location.hash.slice(1));
+    // A hash states the whole view, so anything it leaves out returns to its default.
+    Object.assign(state, { year: END, layer: "regime", country: null, base: "USD", view: "map", anchor: "USD", move: -10, freg: "all", flink: "all", sort: "name" });
     const y = +p.get("y"); if (y >= START && y <= END) state.year = y;
     if (p.get("l") === "anchor") state.layer = "anchor";
     if (p.get("c") && countries[p.get("c")]) state.country = p.get("c");
     if (BASES[p.get("b")]) state.base = p.get("b");
+    if (["map", "net", "table"].includes(p.get("v"))) state.view = p.get("v");
+    if (ANCHOR_CODES.includes(p.get("a"))) state.anchor = p.get("a");
+    const mv = Math.round(+p.get("m")); if (mv && Math.abs(mv) <= 90) state.move = mv;
+    if (REGIME_FILTER.some((d) => d[0] === p.get("fr"))) state.freg = p.get("fr");
+    if (LINK_FILTER.some((d) => d[0] === p.get("fl"))) state.flink = p.get("fl");
+    if (p.get("s") && SCEN_COLS.some((d) => d.k === p.get("s").replace(/^-/, ""))) state.sort = p.get("s");
   }
   function writeHash() {
     const p = new URLSearchParams({ y: state.year, l: state.layer });
     if (state.country) p.set("c", state.country);
     if (state.base !== "USD") p.set("b", state.base);
+    if (state.view !== "map") p.set("v", state.view);
+    if (state.anchor !== "USD") p.set("a", state.anchor);
+    if (state.move !== -10) p.set("m", state.move);
+    if (state.freg !== "all") p.set("fr", state.freg);
+    if (state.flink !== "all") p.set("fl", state.flink);
+    if (state.sort !== "name") p.set("s", state.sort);
     history.replaceState(null, "", "#" + p.toString());
   }
 
   function render() {
     slider.property("value", state.year);
     d3.select("#year-out").text(state.year);
-    d3.selectAll(".seg button").classed("on", function () { return this.dataset.layer === state.layer; });
-    paintMap(); paintLegend(); paintTable(); paintCard(); writeHash();
+    d3.selectAll("#layer-seg button").classed("on", function () { return this.dataset.layer === state.layer; });
+    d3.selectAll("#view-seg button").classed("on", function () { return this.dataset.view === state.view; })
+      .attr("aria-pressed", function () { return this.dataset.view === state.view; });
+    const v = state.view, hide = (sel, off) => d3.select(sel).attr("hidden", off ? true : null);
+    hide("#view-map", v !== "map"); hide("#view-net", v !== "net"); hide("#view-table", v !== "table");
+    hide("#layer-seg", v !== "map"); hide("#table-toggle", v !== "map");
+    hide("#legend", v === "table"); hide("#net-key", v !== "net"); hide("#layer-note", v === "table");
+    if (v === "map") paintMap();
+    if (v !== "table") paintLegend();
+    if (v === "net") paintNet();
+    if (v === "table") paintScenario();
+    paintTable(); paintCard(); writeHash();
   }
   window.addEventListener("hashchange", () => { readHash(); render(); });
+  readHash();
   render();
 })();

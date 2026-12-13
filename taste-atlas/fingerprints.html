@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taste atlas: fingerprints</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="fingerprints.css">
+<link rel="stylesheet" href="../site-chrome.css">
+</head>
+<body>
+<header class="site-mast"><div class="site-wrap">
+  <a class="site-brand" href="../index.html">Chanyeol Paul Kim</a>
+  <nav><a href="../profile.html">Profile</a><a href="../resume.html">Resume</a><a class="here" href="../works.html">Works</a><a href="../interests.html">Interests</a></nav>
+</div></header>
+
+<header class="top">
+  <div class="brand">
+    <h1>Taste atlas</h1>
+    <p class="sub" id="sub">Every item as a row of descriptor scores, one column per category.</p>
+  </div>
+  <div class="controls">
+    <nav class="views" aria-label="View"><a href="index.html">Glyphs</a><a href="fingerprints.html" class="on" aria-current="page">Fingerprints</a><a href="terrain.html">Terrain</a></nav>
+    <label class="pick">Order rows by
+      <select id="sort"></select>
+    </label>
+    <label class="search"><span class="vh">Start from an item</span>
+      <input id="search" list="names" placeholder="Start from a name" autocomplete="off">
+      <datalist id="names"></datalist>
+    </label>
+  </div>
+</header>
+
+<main class="layout" id="layout">
+  <section class="stage">
+    <p class="how">Each row is one item, and each square is one of its descriptor scores. A bigger square means a stronger score. Pick a row and every column reorders so that the closest matches sit directly under your pick, with an outline on each descriptor where the match and your pick both score 3 or more.</p>
+    <div class="legend" id="legend"></div>
+    <div class="matrix" id="matrix" aria-label="Fingerprint of every item, grouped by category"></div>
+  </section>
+  <aside class="card" id="card" aria-live="polite"></aside>
+</main>
+
+<footer class="foot">
+  <p>Distance is the root-mean-square difference over the descriptors that both items have a score for, computed in the page from <code>data/atlas.json</code>. A dash means the item has no score on that descriptor, and the comparison skips it.</p>
+  <p>Nobody tasted or smelled anything for these scores. Claude read published pages (Wine Folly, the International Bartenders Association, importers, reviewers, perfume houses, and note listings) and applied a fixed rubric for each category on 2026-12-12. Each card links its pages and carries a label: sourced, partial, or unverified. Five cocktails have no International Bartenders Association page, so their recipes come from PUNCH and Difford's Guide. A 0 means that the pages never mention the trait, and a 5 means that it dominates the description, the recipe, or the note list. The four rubrics measure that in different ways, so a match across categories is a match of descriptions. Sweet is the loosest scale: it tracks sugar in a wine or a cocktail, and flavor words in a coffee. Nearness is the root-mean-square difference over the descriptors two items share. A perfume has no sweet, bitter, or acid score, so it is compared on the other nine.</p>
+</footer>
+<script src="fingerprints.js"></script>
+<script>
+// Carry the selected item to the other views.
+document.querySelectorAll(".views a").forEach(a => a.addEventListener("click", () => {
+  const i = new URLSearchParams(location.hash.slice(1)).get("i");
+  a.hash = i ? "i=" + i : "";
+}));
+</script>
+<footer class="site-foot"><div class="site-wrap">
+    <span>© 2026 Chanyeol Paul Kim</span>
+    <a href="mailto:cpkim0821@gmail.com">cpkim0821@gmail.com</a>
+    <span>
+    <a href="https://github.com/paul821" target="_blank" rel="noopener">GitHub</a> ·
+    <a href="https://www.linkedin.com/in/paul821/" target="_blank" rel="noopener">LinkedIn</a> ·
+    <a href="https://www.instagram.com/paulkcpaul/" target="_blank" rel="noopener">Instagram</a> ·
+    <a href="https://cpkim0821.substack.com" target="_blank" rel="noopener">Substack</a> ·
+    <a href="https://soundcloud.com/flower_from_mud" target="_blank" rel="noopener">SoundCloud</a>
+    </span>
+</div></footer>
+</body>
+</html>

@@ -3,564 +3,2088 @@
   "s": "plato",
   "t": "aristotle",
   "rel": "taught",
-  "basis": "Aristotle studied at Plato's Academy for about twenty years. He criticizes the Forms in Nicomachean Ethics I.6."
- },
- {
-  "s": "confucius",
-  "t": "mencius",
-  "rel": "influenced",
-  "basis": "Mencius 2A2: \"What I wish to do is learn to be like Confucius.\""
+  "basis": "Aristotle went to Athens at about seventeen and studied in Plato's Academy, where he remained associated with it for years. He criticizes the Forms in Nicomachean Ethics I.6.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/aristotle/",
+  "loc": "Life"
  },
  {
   "s": "plato",
   "t": "augustine",
   "rel": "influenced",
-  "basis": "Confessions VII describes how the \"books of the Platonists\" turned Augustine toward an immaterial God."
+  "basis": "In Confessions VII, Augustine says he was given certain books of the Platonists in Latin, and he reads in them a doctrine close to the opening of John's Gospel.",
+  "check": "sourced",
+  "url": "https://www.gutenberg.org/cache/epub/3296/pg3296.txt",
+  "loc": "Book VII"
  },
  {
   "s": "aristotle",
   "t": "aquinas",
   "rel": "influenced",
-  "basis": "The Summa Theologiae cites Aristotle throughout as \"the Philosopher\"."
- },
- {
-  "s": "augustine",
-  "t": "aquinas",
-  "rel": "influenced",
-  "basis": "Augustine is the church father cited most often in the Summa Theologiae."
- },
- {
-  "s": "augustine",
-  "t": "descartes",
-  "rel": "influenced",
-  "basis": "Arnauld points out in the Fourth Objections that the cogito repeats Augustine's argument."
- },
- {
-  "s": "hobbes",
-  "t": "aristotle",
-  "rel": "argued",
-  "basis": "Leviathan ch. 17 denies that humans are political by nature, and ch. 46 attacks \"Aristotelity\"."
+  "basis": "Aquinas wrote commentaries on all of Aristotle's principal works, and his own synthesis builds on Aristotle.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/aquinas/",
+  "loc": "Life and Works, introduction"
  },
  {
   "s": "epicurus",
   "t": "marx",
   "rel": "influenced",
-  "basis": "Marx wrote his doctoral dissertation (1841) on Democritus and Epicurus."
+  "basis": "Marx wrote his doctoral dissertation in 1841 on the difference between the Democritean and Epicurean philosophy of nature.",
+  "check": "sourced",
+  "url": "https://www.marxists.org/archive/marx/works/1841/dr-theses/index.htm",
+  "loc": "Title page"
+ },
+ {
+  "s": "democritus",
+  "t": "epicurus",
+  "rel": "influenced",
+  "basis": "Epicurus took over the atomist system of atoms and void that Democritus and Leucippus had worked out.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/epicurus/",
+  "loc": "Physical Theory"
+ },
+ {
+  "s": "socrates",
+  "t": "plato",
+  "rel": "influenced",
+  "basis": "Plato made Socrates the main speaker of nearly all his dialogues and reports his trial speech in the Apology.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/plato/",
+  "loc": "Socrates"
+ },
+ {
+  "s": "plato",
+  "t": "plotinus",
+  "rel": "influenced",
+  "basis": "Plotinus is regarded as the founder of late antique Platonism, a school that claimed to inherit Plato's thought.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/plotinus/",
+  "loc": "Introduction"
+ },
+ {
+  "s": "epictetus",
+  "t": "marcus-aurelius",
+  "rel": "influenced",
+  "basis": "In Meditations, Book 1, Marcus Aurelius thanks his Stoic teachers, and Epictetus is the one Stoic whose writings he singles out there.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/marcus-aurelius/",
+  "loc": "Life and Works"
+ },
+ {
+  "s": "socrates",
+  "t": "zeno",
+  "rel": "influenced",
+  "basis": "Zeno took up philosophy in Athens after he read about Socrates in Xenophon's Memorabilia and asked a bookseller where such men lived.",
+  "check": "sourced",
+  "url": "https://www.gutenberg.org/cache/epub/57342/pg57342.txt",
+  "loc": "Diogenes Laertius, Book VII, Life of Zeno, III"
+ },
+ {
+  "s": "zeno",
+  "t": "epictetus",
+  "rel": "influenced",
+  "basis": "Epictetus taught the Stoic philosophy that Zeno had founded, and the influence of Zeno's Cynic teachers still shows in his work.",
+  "check": "sourced",
+  "url": "https://iep.utm.edu/stoicism/",
+  "loc": "section 1b, Greek Stoicism"
+ },
+ {
+  "s": "plato",
+  "t": "cicero",
+  "rel": "influenced",
+  "basis": "Cicero considered Plato the greatest of all philosophers. He took up the dialogue form partly for that reason and modeled his Republic and Laws loosely on Plato's.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/cicero/",
+  "loc": "section 3, Dialogue and the Sceptical Stance; section 4"
+ },
+ {
+  "s": "cicero",
+  "t": "epicurus",
+  "rel": "argued",
+  "basis": "In On the Laws, Cicero attacks the Epicurean theory that justice is an agreement made for the sake of advantage.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/cicero/",
+  "loc": "section 5.3, The Laws"
+ },
+ {
+  "s": "cicero",
+  "t": "augustine",
+  "rel": "influenced",
+  "basis": "Augustine says that Cicero's Hortensius, a book now lost, changed his feelings at eighteen and made him long for wisdom.",
+  "check": "sourced",
+  "url": "https://www.gutenberg.org/cache/epub/3296/pg3296.txt",
+  "loc": "Confessions, Book III; the Stanford entry on Augustine, section 4, gives his age"
+ },
+ {
+  "s": "parmenides",
+  "t": "plato",
+  "rel": "influenced",
+  "basis": "Plato describes the Forms in language that echoes Parmenides on Being, and he wrote a dialogue in which Parmenides questions the young Socrates.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/parmenides/",
+  "loc": "3.4 The Aspectual Interpretation Prevailing in Antiquity; 1. Life and Writings"
+ },
+ {
+  "s": "heraclitus",
+  "t": "plato",
+  "rel": "influenced",
+  "basis": "Plato heard Heraclitus's philosophy from Cratylus and seems to have used it as his model for the sensible world.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/heraclitus/",
+  "loc": "7. Influence"
+ },
+ {
+  "s": "heraclitus",
+  "t": "zeno",
+  "rel": "influenced",
+  "basis": "The Stoics, the school that Zeno founded, took Heraclitus's physics as the inspiration for their own and read him as teaching that fire periodically destroys the world.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/heraclitus/",
+  "loc": "7. Influence"
+ },
+ {
+  "s": "zeno",
+  "t": "seneca",
+  "rel": "influenced",
+  "basis": "Seneca wrote as a Stoic. He says that he accepts the views of Zeno and Chrysippus because the arguments lead there, and he calls earlier Stoics his guides and not his masters.",
+  "check": "sourced",
+  "url": "https://iep.utm.edu/seneca/",
+  "loc": "section a, Seneca and Stoicism"
+ },
+ {
+  "s": "epicurus",
+  "t": "seneca",
+  "rel": "influenced",
+  "basis": "Seneca drew on Epicurus, the main adversary of his own school, so willingly that some readers have called him eclectic.",
+  "check": "sourced",
+  "url": "https://iep.utm.edu/seneca/",
+  "loc": "section a, Seneca and Stoicism"
+ },
+ {
+  "s": "sextus-empiricus",
+  "t": "epicurus",
+  "rel": "argued",
+  "basis": "Epicurus took perception as a criterion of truth. Sextus replies to the Epicureans and the Stoics that the intellect has access only to its impressions and cannot tell which of them are faithful to the world.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/sextus-empiricus/",
+  "loc": "4.1 The criterion of truth"
+ },
+ {
+  "s": "confucius",
+  "t": "mencius",
+  "rel": "influenced",
+  "basis": "In Mengzi 2A2 Mencius says that nobody since the beginning of humanity has been greater than Confucius, and the entry says that he counted himself a follower.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/mencius/",
+  "loc": "introductory discussion of Confucius (2A2)"
+ },
+ {
+  "s": "buddha",
+  "t": "schopenhauer",
+  "rel": "influenced",
+  "basis": "In the supplements to The World as Will and Idea, Schopenhauer says that by the standard of his own philosophy he would have to rank Buddhism above the other religions.",
+  "check": "sourced",
+  "url": "https://www.gutenberg.org/cache/epub/40097/pg40097.txt",
+  "loc": "ch. XVII, On Man's Need of Metaphysics"
+ },
+ {
+  "s": "buddha",
+  "t": "parfit",
+  "rel": "influenced",
+  "basis": "An appendix of Reasons and Persons compares Parfit's view of the self with the view of the Buddha.",
+  "check": "unverified",
+  "url": "",
+  "loc": ""
+ },
+ {
+  "s": "buddha",
+  "t": "nagarjuna",
+  "rel": "influenced",
+  "basis": "Nagarjuna argues against a substantial self much as the Buddha had argued, and his own view agrees with the Buddha's account of a person as a changing array of five aggregates.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/nagarjuna/",
+  "loc": "3.3 Personal identity"
+ },
+ {
+  "s": "buddha",
+  "t": "vasubandhu",
+  "rel": "influenced",
+  "basis": "Vasubandhu argues that no Buddhist should accept a self over and above the five aggregates in which, according to the Buddha, a person consists.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/vasubandhu/",
+  "loc": "2.1 Disproof of the Self"
+ },
+ {
+  "s": "vasubandhu",
+  "t": "dharmakirti",
+  "rel": "influenced",
+  "basis": "Dharmakirti took over from Vasubandhu and other earlier writers an argument that everything is momentary, and he reused Vasubandhu's argument that accounts of atoms contradict themselves.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/dharmakiirti/",
+  "loc": "1. Metaphysics; 1.3 Two arguments for momentariness"
+ },
+ {
+  "s": "shankara",
+  "t": "vasubandhu",
+  "rel": "argued",
+  "basis": "Shankara criticizes the view, which the entry assigns to Vasubandhu and Dharmakirti among others, that one cognition can reveal both itself and its object. He also rejects Yogacara idealism.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/shankara/",
+  "loc": "3.2 Self-Illumination of Consciousness; 2. Metaphysics"
+ },
+ {
+  "s": "shankara",
+  "t": "dharmakirti",
+  "rel": "argued",
+  "basis": "Shankara criticizes the view, held by Dharmakirti among other Buddhists, that a cognition reveals itself at the same time as its object.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/shankara/",
+  "loc": "3.2 Self-Illumination of Consciousness"
+ },
+ {
+  "s": "shankara",
+  "t": "nagarjuna",
+  "rel": "argued",
+  "basis": "Shankara rejects as nihilistic the conclusion that everything is empty of essential existence, a conclusion he assigns to Madhyamaka, the school of Nagarjuna.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/shankara/",
+  "loc": "2.1 Existence, Reality, and Causation",
+  "note": "The passage criticizes the Madhyamaka position as Shankara construes it. The entry does not say that he names Nagarjuna there."
+ },
+ {
+  "s": "mencius",
+  "t": "mozi",
+  "rel": "argued",
+  "basis": "Mencius saw the teachings of Mozi and Yang Zhu as the two great threats to the Confucian tradition. He charged that impartial caring amounts to having no father.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/mencius/",
+  "loc": "4. Mencius and His Philosophical Opponents, citing Mengzi 3B9"
+ },
+ {
+  "s": "xunzi",
+  "t": "mencius",
+  "rel": "argued",
+  "basis": "The chapter of the Xunzi on human nature is framed as an argument with Mencius and calls the nature of human beings the opposite of good.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/xunzi/",
+  "loc": "2. Human Nature"
+ },
+ {
+  "s": "xunzi",
+  "t": "mozi",
+  "rel": "argued",
+  "basis": "Xunzi answers the Mohist charge that music is wasteful. He says that Mo Di and his followers look only at the material cost.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/xunzi/",
+  "loc": "3. Modes of Moral Self-Cultivation: Ritual and Music"
+ },
+ {
+  "s": "xunzi",
+  "t": "han-feizi",
+  "rel": "taught",
+  "basis": "The Stanford entry lists Han Fei among Xunzi's former students, beside Li Si and Zhang Cang.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/xunzi/",
+  "loc": "9. Xunzi's Reception after His Death"
+ },
+ {
+  "s": "mozi",
+  "t": "han-feizi",
+  "rel": "influenced",
+  "basis": "The Mohist notion of fa, a model or standard, influenced Xunzi and his student Han Fei, who became a leading figure of the school named after the word.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/mohism/",
+  "loc": "The Concept of Fa (Models)"
+ },
+ {
+  "s": "laozi",
+  "t": "han-feizi",
+  "rel": "influenced",
+  "basis": "Two chapters of the Han Feizi, 21 and 22, explain and illustrate sayings of Laozi. They can be regarded as the earliest surviving commentary on the book.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/laozi/",
+  "loc": "4. Commentaries"
+ },
+ {
+  "s": "han-feizi",
+  "t": "confucius",
+  "rel": "argued",
+  "basis": "Han Fei attacks the followers of Confucius and Mozi as moralizers who mislead rulers with their arguments.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/chinese-legalism/",
+  "loc": "6. Assault on Culture and Learning"
+ },
+ {
+  "s": "zhuangzi",
+  "t": "mozi",
+  "rel": "argued",
+  "basis": "Zhuangzi used his views about language to undermine the utilitarian alternative to Confucianism that Mozi had offered.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/zhuangzi/",
+  "loc": "introduction"
+ },
+ {
+  "s": "zhuangzi",
+  "t": "xunzi",
+  "rel": "influenced",
+  "basis": "Xunzi took the terms emptiness, unity, and tranquility, his three attributes of the mind, from earlier discourse and above all from the Zhuangzi.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/xunzi/",
+  "loc": "8. The Heart-Mind"
+ },
+ {
+  "s": "mencius",
+  "t": "zhu-xi",
+  "rel": "influenced",
+  "basis": "Zhu Xi was inspired as a boy by the claim of Mencius that anyone can become a sage, and he followed Mencius in holding that people are basically good. He made the Mengzi one of his Four Books.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/zhu-xi/",
+  "loc": "1. Life and Works; 2. Philosophy of Human Nature and Approach to Self-Cultivation"
+ },
+ {
+  "s": "confucius",
+  "t": "zhu-xi",
+  "rel": "influenced",
+  "basis": "Zhu Xi edited the Analects of Confucius and wrote a commentary on it as one of the Four Books.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/zhu-xi/",
+  "loc": "introduction"
+ },
+ {
+  "s": "wang-yangming",
+  "t": "zhu-xi",
+  "rel": "argued",
+  "basis": "Wang was a leading critic of Zhu Xi's orthodoxy. He studied Zhu's commentaries, tried to investigate things as he took Zhu to advise, and gave up looking for the pattern in external things.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/wang-yangming/",
+  "loc": "introduction; 1. Life"
+ },
+ {
+  "s": "mencius",
+  "t": "wang-yangming",
+  "rel": "influenced",
+  "basis": "Wang learned the Mengzi as one of the Four Books, and the Neo-Confucians, Wang among them, adopted the view of Mencius that human nature is good.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/wang-yangming/",
+  "loc": "1. Life; 2. Intellectual Context"
+ },
+ {
+  "s": "zhu-xi",
+  "t": "toegye",
+  "rel": "influenced",
+  "basis": "T'oegye's diagrams of sage learning set out Zhu Xi's main teachings, and one of them adapts Zhu Xi's text on elementary learning.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/korean-confucianism/",
+  "loc": "4. Sage Learning and The Four-Seven Debate"
+ },
+ {
+  "s": "ramanuja",
+  "t": "shankara",
+  "rel": "argued",
+  "basis": "Shankara holds that moral duty is an evil for someone who seeks liberation. Ramanuja holds that a person should go on with prescribed duties, and he argues against the Advaita doctrine of pure consciousness.",
+  "check": "sourced",
+  "url": "https://iep.utm.edu/ramanuja/",
+  "loc": "6.b Foundations of Ethics; 2.c"
+ },
+ {
+  "s": "augustine",
+  "t": "anselm",
+  "rel": "influenced",
+  "basis": "Anselm's proof of God develops the argument of On Free Choice of the Will, book 2, and his theory of freedom puts Augustine's thought on will and grace into a system. The Anselm entry places his judgments of value in the Platonic tradition that came to him through Augustine.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/augustine/",
+  "loc": "11. Legacy"
+ },
+ {
+  "s": "augustine",
+  "t": "eriugena",
+  "rel": "influenced",
+  "basis": "Augustine heads the Latin Fathers whom Eriugena treats as authorities, and the Literal Commentary on Genesis taught him how to read the creation account. Eriugena also argued against Gottschalk's reading of Augustine on predestination.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/scottus-eriugena/",
+  "loc": "2. Eriugena's Sources; 2.3 Augustine; 1.2 Theological Controversy over Predestination"
+ },
+ {
+  "s": "augustine",
+  "t": "bonaventure",
+  "rel": "influenced",
+  "basis": "The Journey of the Mind to God follows the route that Augustine charted, from the outer world to the mind and from the mind to God. Gilson read Bonaventure as the thinker who completed medieval Augustinianism.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/bonaventure/",
+  "loc": "1. Life and Works; 2. Philosophy, Faith, and Theology"
+ },
+ {
+  "s": "augustine",
+  "t": "aquinas",
+  "rel": "influenced",
+  "basis": "In Summa Theologiae I q.84 a.6 Aquinas takes up Augustine's claim that pure truth does not come from the bodily senses and answers that we need the light of the agent intellect. The entry reads this as Aquinas recasting Augustine's illumination in Aristotle's terms.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/illumination/",
+  "loc": "5. Thomas Aquinas"
+ },
+ {
+  "s": "augustine",
+  "t": "descartes",
+  "rel": "influenced",
+  "basis": "Augustine argues that a person who is deceived must exist, and the entry judges that this argument probably inspired the cogito. Readers in the seventeenth century soon recognized the cogito as an idea of Augustine's.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/augustine/",
+  "loc": "5.1 Skepticism and Certainty; 11. Legacy",
+  "note": "The first version cited Arnauld's Fourth Objections for this link. No fetched page confirmed that passage, so the basis now rests on the Stanford entry."
+ },
+ {
+  "s": "boethius",
+  "t": "abelard",
+  "rel": "influenced",
+  "basis": "Abelard was deeply indebted to the logical commentaries of Boethius, his study of the topics and hypothetical syllogisms in Boethius led him toward propositional logic, and his first theological work takes the treatise on the Trinity as its model.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/boethius/",
+  "loc": "8. Boethius's Influence and Importance"
+ },
+ {
+  "s": "boethius",
+  "t": "aquinas",
+  "rel": "influenced",
+  "basis": "Aquinas was among the later users of the logical commentaries, and he wrote commentaries on the first and third of the theological treatises.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/boethius/",
+  "loc": "8. Boethius's Influence and Importance"
+ },
+ {
+  "s": "kindi",
+  "t": "farabi",
+  "rel": "influenced",
+  "basis": "The circle of al-Kindi produced the Arabic translations of Aristotle's Metaphysics and of Plotinus that later philosophers read, and the entry counts al-Farabi among those who carried on al-Kindi's project of doing philosophy from Greek texts.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/al-kindi/",
+  "loc": "6. Legacy",
+  "note": "Al-Farabi never names al-Kindi, so the link rests on the shared project and the translations and on no acknowledged debt."
+ },
+ {
+  "s": "farabi",
+  "t": "avicenna",
+  "rel": "influenced",
+  "basis": "Avicenna followed al-Farabi, one of his two Peripatetic predecessors in Baghdad, in making the Posterior Analytics the center of logical practice.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/ibn-sina/",
+  "loc": "3. Logic and Empiricism"
+ },
+ {
+  "s": "farabi",
+  "t": "maimonides",
+  "rel": "influenced",
+  "basis": "Maimonides cites al-Farabi in the Guide more often than any other Islamic thinker, and in a letter to Ibn Tibbon he ranks al-Farabi's philosophy above Avicenna's.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/maimonides-islamic/",
+  "loc": "2. Overview of Maimonides' Islamic Philosophical Backdrop"
+ },
+ {
+  "s": "avicenna",
+  "t": "albert",
+  "rel": "influenced",
+  "basis": "Albert adopts the account of metaphysics that he finds in Aristotle and Avicenna, on which its subject is being as being, and he read the Metaphysics with the help of Avicenna and Averroes.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/albert-great/",
+  "loc": "6. Metaphysics"
+ },
+ {
+  "s": "avicenna",
+  "t": "aquinas",
+  "rel": "influenced",
+  "basis": "Aquinas adopts Avicenna's thesis that logic studies second intentions, and he cites Avicenna's Metaphysics in the debate on the eternity of the world.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/arabic-islamic-influence/",
+  "loc": "3. Logic; 4.1 Eternity of the World"
+ },
+ {
+  "s": "avicenna",
+  "t": "scotus",
+  "rel": "influenced",
+  "basis": "Scotus adopted Avicenna's concept of a form of corporeality, and he is among the Latin writers who took over Avicenna's thesis on the subject matter of logic.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/arabic-islamic-influence/",
+  "loc": "3. Logic; 4. Natural Philosophy"
+ },
+ {
+  "s": "ghazali",
+  "t": "avicenna",
+  "rel": "argued",
+  "basis": "The Incoherence of the Philosophers criticizes twenty positions of the philosophers, and its first and longest discussion attacks the arguments of Avicenna and al-Farabi for an eternal world. Al-Ghazali singles out three teachings of Avicenna's philosophy as both false and a danger to religion.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/al-ghazali/",
+  "loc": "3. Al-Ghazali's Refutations of falsafa and Isma'ilism"
+ },
+ {
+  "s": "averroes",
+  "t": "ghazali",
+  "rel": "argued",
+  "basis": "The Incoherence of the Incoherence is a direct response to al-Ghazali, and the Decisive Treatise takes his legal ruling against metaphysics as its implicit target. Averroes also rejects al-Ghazali's occasionalism.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/ibn-rushd/",
+  "loc": "1.2 Works; 4. Natural Philosophy; 6.2 Law"
+ },
+ {
+  "s": "averroes",
+  "t": "avicenna",
+  "rel": "argued",
+  "basis": "Averroes's commentary on the Posterior Analytics criticizes Avicenna and al-Farabi severely, and Avicenna's views are often the target of his logic, as in the dispute over whether a proof from effects counts as a demonstration.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/ibn-rushd/",
+  "loc": "2. Logic and Methodology"
+ },
+ {
+  "s": "averroes",
+  "t": "aquinas",
+  "rel": "influenced",
+  "basis": "Aquinas relied on Averroes as the Commentator in most matters of reading Aristotle, and he rejected those readings where they conflicted with Church teaching. He wrote with unusual heat against the doctrine of a single intellect for all humankind.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/ibn-rushd/",
+  "loc": "9.3 Latin",
+  "note": "The pair could also be recorded as a link in which Aquinas argued against Averroes on the unity of the intellect. The line records the influence because Aquinas relied on the commentaries throughout."
+ },
+ {
+  "s": "averroes",
+  "t": "gersonides",
+  "rel": "influenced",
+  "basis": "Jews in Provence learned Aristotle through the Hebrew translations of Averroes's commentaries, and Gersonides quotes Averroes and presents an Aristotle whom Averroes and Maimonides mediate.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/gersonides/",
+  "loc": "2. Biography"
+ },
+ {
+  "s": "maimonides",
+  "t": "aquinas",
+  "rel": "influenced",
+  "basis": "The entry names Aquinas first among the thinkers whom Maimonides influenced. Both hold that reason can demonstrate neither the creation nor the eternity of the world.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/maimonides/",
+  "loc": "opening paragraph; 5. Creation"
+ },
+ {
+  "s": "maimonides",
+  "t": "spinoza",
+  "rel": "influenced",
+  "basis": "Spinoza takes his cue for the intellectual love of God from Maimonides's view of human happiness. He also holds, in contrast with Maimonides, that scripture aims at obedience and teaches no philosophy.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/spinoza/",
+  "loc": "2.5 Virtue and Happiness; 3.1 On Religion and Scripture",
+  "note": "The two thinkers sit in different traditions. The integrator should confirm the id spinoza."
+ },
+ {
+  "s": "gersonides",
+  "t": "maimonides",
+  "rel": "argued",
+  "basis": "Gersonides was dissatisfied with Maimonides's treatment of creation and argued that creation from eternal matter can be demonstrated. He also denied Maimonides's claim that God's knowledge leaves its objects contingent. The entry adds that Maimonides was his chief Jewish influence.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/gersonides/",
+  "loc": "2. Biography; 3. Major Works; 4. Major Themes in Milhamot Ha-shem"
+ },
+ {
+  "s": "anselm",
+  "t": "bonaventure",
+  "rel": "influenced",
+  "basis": "Bonaventure frames the question of God's existence in Anselm's terms, as whether the divine being is so true that it cannot be thought not to be, and he keeps Anselm's argument as one of his three routes to God.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/bonaventure/",
+  "loc": "5. God"
+ },
+ {
+  "s": "anselm",
+  "t": "scotus",
+  "rel": "influenced",
+  "basis": "Scotus rests one argument for univocal predication on Anselm's rule that God has every attribute that it is in every respect better to have than to lack, and he names such attributes pure perfections.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/duns-scotus/",
+  "loc": "2.1 Some methodological preliminaries"
+ },
+ {
+  "s": "aquinas",
+  "t": "anselm",
+  "rel": "argued",
+  "basis": "Aquinas denies that Anselm's argument has any force as a proof of God's existence.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/aquinas/",
+  "loc": "2. God"
+ },
+ {
+  "s": "albert",
+  "t": "aquinas",
+  "rel": "taught",
+  "basis": "Albert met Aquinas in Paris in 1245 and taught him there, and in 1248 Aquinas went with him to Cologne, where Albert founded and led the Dominican school.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/albert-great/",
+  "loc": "1. Life"
+ },
+ {
+  "s": "scotus",
+  "t": "aquinas",
+  "rel": "argued",
+  "basis": "Scotus argues against Aquinas's doctrine of analogy and for univocal predication. He turns Aquinas's own premise against him, since if all our concepts come from creatures, no source remains for a concept that is merely analogous.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/duns-scotus/",
+  "loc": "2.1 Some methodological preliminaries"
+ },
+ {
+  "s": "ockham",
+  "t": "scotus",
+  "rel": "argued",
+  "basis": "Ockham argues against Scotus that no form of the whole exists in addition to the matter and the substantial forms of a material substance, and he holds that the realist theories of universals current in his time are incoherent.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/ockham/",
+  "loc": "4.4 Material Substances and Artifacts; 4.2 The Rejection of Universals",
+  "note": "The entry on Ockham does not name Scotus in its section on universals. The section on material substances is the place where it names him as the target."
+ },
+ {
+  "s": "ockham",
+  "t": "buridan",
+  "rel": "influenced",
+  "basis": "Buridan had access to Ockham's Summa of Logic, and his own Summulae draws on Ockham's nominalist logic, although he never mentions Ockham by name.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/buridan/",
+  "loc": "2. Writings"
+ },
+ {
+  "s": "augustine",
+  "t": "pascal",
+  "rel": "influenced",
+  "basis": "Pascal took from Augustine his view of fallen human nature and of grace as a gift of God, and his account of free will owes much to him.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/pascal/",
+  "loc": "2. Nature and Grace; 3. Free Will"
+ },
+ {
+  "s": "augustine",
+  "t": "malebranche",
+  "rel": "influenced",
+  "basis": "Malebranche read Augustine at the Oratory and based his doctrine that we see all things in God on Augustine's theory of illumination.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/malebranche/",
+  "loc": "1. Life and Works; 2. Ideas and the Vision in God"
+ },
+ {
+  "s": "hobbes",
+  "t": "aristotle",
+  "rel": "argued",
+  "basis": "Leviathan ch. 17 explains why bees and ants, which Aristotle counts as political creatures, need no sovereign while humans do, and ch. 46 dismisses the schools' Aristotelity as a substitute for philosophy.",
+  "check": "sourced",
+  "url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+  "loc": "Part II ch. 17; Part IV ch. 46"
  },
  {
   "s": "descartes",
   "t": "spinoza",
   "rel": "influenced",
-  "basis": "Spinoza's first book was an exposition, Principles of Cartesian Philosophy (1663)."
+  "basis": "Spinoza's only book published under his own name in his lifetime was a critical exposition of Descartes's Principles of Philosophy.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/spinoza/",
+  "loc": "section 1, Life and works"
  },
  {
   "s": "hobbes",
   "t": "spinoza",
   "rel": "influenced",
-  "basis": "Theological-Political Treatise ch. 16 builds on Hobbes's state of nature. Letter 50 states where Spinoza differs."
+  "basis": "Hobbes is a main source of Spinoza's political thought. Spinoza takes up his account of natural right and changes it, and Dutch followers of Hobbes also shaped his views.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/spinoza-political/",
+  "loc": "section 1.2, Intellectual Background; section 2.1"
  },
  {
   "s": "locke",
   "t": "descartes",
   "rel": "argued",
-  "basis": "Book I of the Essay rejects innate ideas."
+  "basis": "Book I of the Essay rejects innate ideas.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/locke/",
+  "loc": "Locke read Boyle before Descartes; Essay Book I (volume 1, Gutenberg 10615) argues against innate ideas"
  },
  {
   "s": "spinoza",
   "t": "leibniz",
   "rel": "influenced",
-  "basis": "Leibniz visited Spinoza in 1676 and read the Ethics in manuscript."
+  "basis": "Leibniz met Spinoza in Amsterdam between 18 and 21 November 1676, and they discussed the unpublished Ethics.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/leibniz/",
+  "loc": "section 1, Life"
  },
  {
   "s": "leibniz",
   "t": "locke",
   "rel": "argued",
-  "basis": "The New Essays answer Locke's Essay chapter by chapter."
+  "basis": "The New Essays are Leibniz's book-length commentary on Locke's Essay and open by siding with Plato on innate ideas.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/leibniz/",
+  "loc": "section 6, New Essays on innate ideas"
  },
  {
   "s": "rousseau",
   "t": "hobbes",
   "rel": "argued",
-  "basis": "Discourse on Inequality, Part I, says Hobbes read the vices of society back into natural man."
+  "basis": "Discourse on Inequality, Part I, says Hobbes read the vices of society back into natural man.",
+  "check": "sourced",
+  "url": "https://www.gutenberg.org/cache/epub/11136/pg11136.txt",
+  "loc": "Part I (Hobbes would have it that man is naturally void of fear)"
  },
  {
   "s": "berkeley",
   "t": "locke",
   "rel": "argued",
-  "basis": "The Introduction to the Principles attacks Locke's abstract ideas, and the main text attacks his material substance."
+  "basis": "The Introduction to the Principles criticizes Locke's abstract general ideas in sec. 13, and sec. 25 is headed Refutation of Locke.",
+  "check": "sourced",
+  "url": "https://www.gutenberg.org/cache/epub/4723/pg4723.txt",
+  "loc": "Introduction sec. 13; Part I sec. 25"
  },
  {
   "s": "locke",
   "t": "hume",
   "rel": "influenced",
-  "basis": "The Introduction to the Treatise names Locke first among those who put the science of man on a new footing."
+  "basis": "The Introduction to the Treatise names Locke first among those who put the science of man on a new footing.",
+  "check": "sourced",
+  "url": "https://www.gutenberg.org/cache/epub/4705/pg4705.txt",
+  "loc": "Introduction (Locke named among those who put the science of man on a new footing)"
  },
  {
   "s": "berkeley",
   "t": "hume",
   "rel": "influenced",
-  "basis": "Treatise I.i.7 calls Berkeley's account of general ideas one of the greatest discoveries of recent years."
+  "basis": "Treatise I.i.7 calls Berkeley's account of general ideas one of the greatest discoveries of recent years.",
+  "check": "sourced",
+  "url": "https://www.gutenberg.org/cache/epub/4705/pg4705.txt",
+  "loc": "Book I, part i, section 7 (greatest and most valuable discoveries of late years in the republic of letters)"
  },
  {
   "s": "hume",
   "t": "descartes",
   "rel": "argued",
-  "basis": "Enquiry sec. 12 argues that Cartesian doubt, once entered, could never be left."
+  "basis": "Enquiry sec. 12 criticizes the universal doubt, inculcated by Descartes, that is supposed to come before all study.",
+  "check": "sourced",
+  "url": "https://www.gutenberg.org/cache/epub/9662/pg9662.txt",
+  "loc": "Section XII"
  },
  {
   "s": "hume",
   "t": "kant",
   "rel": "influenced",
-  "basis": "Prolegomena, Preface: Hume \"first interrupted my dogmatic slumber\"."
+  "basis": "In the Prolegomena Kant says that Hume's suggestion gave his investigations in speculative philosophy a new direction.",
+  "check": "sourced",
+  "url": "https://www.gutenberg.org/cache/epub/52821/pg52821.txt",
+  "loc": "Introduction",
+  "quote": {
+   "text": "first interrupted my dogmatic slumber",
+   "work": "Prolegomena to Any Future Metaphysics, Introduction",
+   "translation": "edition edited by Paul Carus",
+   "url": "https://www.gutenberg.org/cache/epub/52821/pg52821.txt",
+   "loc": "Introduction"
+  }
  },
  {
   "s": "leibniz",
   "t": "kant",
   "rel": "influenced",
-  "basis": "Kant was trained in the Leibniz-Wolff school and answers Leibniz in the Amphiboly chapter of the first Critique."
+  "basis": "Kant's early works start from the Leibniz-Wolffian school and depart from it, though not radically.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/kant/",
+  "loc": "section 1, pre-critical works"
  },
  {
   "s": "rousseau",
   "t": "kant",
   "rel": "influenced",
-  "basis": "Kant's notes of 1764-65: \"Rousseau set me right\", teaching him to honor ordinary people."
+  "basis": "The Stanford entry names Rousseau, beside Hume and Hutcheson, among the writers whose work Kant took up in the 1760s.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/kant/",
+  "loc": "section 1, Life"
  },
  {
   "s": "hume",
   "t": "bentham",
   "rel": "influenced",
-  "basis": "A Fragment on Government: on reading Treatise Book III, \"I felt as if scales had fallen from my eyes.\""
- },
- {
-  "s": "bentham",
-  "t": "mill",
-  "rel": "influenced",
-  "basis": "Mill's Autobiography ch. 3 describes reading Bentham at fifteen as the turning point of his thinking."
+  "basis": "Bentham says that when he read in Hume's Treatise that virtue rests on utility, he felt as if scales had fallen from his eyes. He took the word utility from Hume.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/bentham/",
+  "loc": "section 1, Life and Writings"
  },
  {
   "s": "kant",
   "t": "hegel",
   "rel": "influenced",
-  "basis": "Hegel's system starts from Kant's critical philosophy and rejects its unknowable thing in itself."
+  "basis": "Hegel came out of the idealism that began with Kant's critical philosophy. He agrees with Kant that awareness of an object requires self-awareness, and he criticizes Kant on metaphysics.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/hegel/",
+  "loc": "section 1, Life, Work, and Influence; sections 2.4 and 3.1.1"
  },
  {
   "s": "spinoza",
   "t": "hegel",
   "rel": "influenced",
-  "basis": "Lectures on the History of Philosophy: to begin philosophy one must first be a Spinozist."
+  "basis": "In his lectures on the history of philosophy, Hegel says that thought has to begin from the standpoint of Spinoza before it can go further.",
+  "check": "sourced",
+  "url": "https://www.marxists.org/reference/archive/hegel/works/hp/hpspinoz.htm",
+  "loc": "Section Two, chapter on Spinoza"
  },
  {
   "s": "kant",
   "t": "schopenhauer",
   "rel": "influenced",
-  "basis": "The appendix to The World as Will and Representation is a critique of Kant by a writer who claims to be his heir."
- },
- {
-  "s": "buddha",
-  "t": "schopenhauer",
-  "rel": "influenced",
-  "basis": "The World as Will and Representation II ch. 17 gives Buddhism first place among religions."
- },
- {
-  "s": "schopenhauer",
-  "t": "hegel",
-  "rel": "argued",
-  "basis": "The preface to the second edition of The World as Will and Representation calls Hegel a charlatan."
- },
- {
-  "s": "hegel",
-  "t": "marx",
-  "rel": "influenced",
-  "basis": "Capital, afterword to the second edition: Marx calls himself the pupil of \"that mighty thinker\" and turns the dialectic right side up."
- },
- {
-  "s": "marx",
-  "t": "bentham",
-  "rel": "argued",
-  "basis": "Capital I ch. 24 calls Bentham \"a genius in the way of bourgeois stupidity\"."
- },
- {
-  "s": "kierkegaard",
-  "t": "hegel",
-  "rel": "argued",
-  "basis": "The Concluding Unscientific Postscript argues that an existing person cannot live inside a finished system."
- },
- {
-  "s": "hegel",
-  "t": "dewey",
-  "rel": "influenced",
-  "basis": "Dewey, \"From Absolutism to Experimentalism\" (1930): Hegel \"left a permanent deposit in my thinking\"."
- },
- {
-  "s": "schopenhauer",
-  "t": "nietzsche",
-  "rel": "influenced",
-  "basis": "Nietzsche's third Untimely Meditation is \"Schopenhauer as Educator\" (1874)."
+  "basis": "Schopenhauer accepts Kant's limits on human knowledge and keeps the thing in itself. He criticizes the rest in an appendix to The World as Will and Representation.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/schopenhauer/",
+  "loc": "sections 2 and 3, Schopenhauer's Critique of Kant"
  },
  {
   "s": "spinoza",
   "t": "nietzsche",
   "rel": "influenced",
-  "basis": "Postcard to Overbeck, 30 July 1881: \"I have a precursor, and what a precursor!\""
- },
- {
-  "s": "nietzsche",
-  "t": "plato",
-  "rel": "argued",
-  "basis": "Beyond Good and Evil, Preface, calls Plato's pure spirit and the good in itself the worst of errors."
- },
- {
-  "s": "schopenhauer",
-  "t": "freud",
-  "rel": "influenced",
-  "basis": "Freud, \"On the History of the Psycho-Analytic Movement\" (1914), grants that Schopenhauer anticipated repression."
- },
- {
-  "s": "schopenhauer",
-  "t": "wittgenstein",
-  "rel": "influenced",
-  "basis": "Von Wright's biographical sketch reports that Wittgenstein's first philosophy was a Schopenhauerian idealism."
+  "basis": "Nietzsche names Spinoza among eight dead thinkers with whom he must come to terms and to whom he will listen.",
+  "check": "sourced",
+  "url": "https://www.gutenberg.org/cache/epub/37841/pg37841.txt",
+  "loc": "Human, All Too Human II, Miscellaneous Maxims and Opinions"
  },
  {
   "s": "kant",
   "t": "peirce",
   "rel": "influenced",
-  "basis": "Peirce said that he read the Critique of Pure Reason for two hours a day for more than three years."
- },
- {
-  "s": "peirce",
-  "t": "james",
-  "rel": "influenced",
-  "basis": "James credits Peirce with the principle of pragmatism in \"Philosophical Conceptions and Practical Results\" (1898)."
- },
- {
-  "s": "mill",
-  "t": "james",
-  "rel": "influenced",
-  "basis": "Pragmatism (1907) is dedicated to the memory of John Stuart Mill."
- },
- {
-  "s": "peirce",
-  "t": "dewey",
-  "rel": "taught",
-  "basis": "Dewey attended Peirce's logic lectures at Johns Hopkins in the early 1880s."
- },
- {
-  "s": "james",
-  "t": "dewey",
-  "rel": "influenced",
-  "basis": "Dewey, \"From Absolutism to Experimentalism\": James's Principles of Psychology gave his thinking a new direction."
- },
- {
-  "s": "james",
-  "t": "wundt",
-  "rel": "argued",
-  "basis": "Principles of Psychology ch. 7 mocks the German laboratory method as one that taxes patience to the utmost."
- },
- {
-  "s": "james",
-  "t": "russell",
-  "rel": "influenced",
-  "basis": "The Analysis of Mind, Lecture I, adopts James's view that consciousness is not a thing. Russell had attacked James's theory of truth in 1908."
- },
- {
-  "s": "leibniz",
-  "t": "russell",
-  "rel": "influenced",
-  "basis": "Russell's first philosophical monograph was A Critical Exposition of the Philosophy of Leibniz (1900)."
- },
- {
-  "s": "russell",
-  "t": "wittgenstein",
-  "rel": "taught",
-  "basis": "Wittgenstein studied with Russell at Cambridge from 1911 to 1913."
+  "basis": "Peirce studied the Critique of Pure Reason for three years as a young man. He thought its logic childish, and he kept reading and respecting the book all his life.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/peirce/",
+  "loc": "section 1, Brief Biography"
  },
  {
   "s": "hume",
   "t": "popper",
   "rel": "influenced",
-  "basis": "The Logic of Scientific Discovery sec. 1 starts from Hume's problem of induction."
- },
- {
-  "s": "popper",
-  "t": "plato",
-  "rel": "argued",
-  "basis": "The Open Society and Its Enemies, volume 1, is \"The Spell of Plato\"."
- },
- {
-  "s": "popper",
-  "t": "marx",
-  "rel": "argued",
-  "basis": "The Open Society and Its Enemies, volume 2, rejects Marx's claim to predict the course of history."
- },
- {
-  "s": "popper",
-  "t": "freud",
-  "rel": "argued",
-  "basis": "Conjectures and Refutations ch. 1 gives psychoanalysis as a theory that no observation could refute."
- },
- {
-  "s": "popper",
-  "t": "wittgenstein",
-  "rel": "argued",
-  "basis": "Unended Quest sec. 26 gives Popper's account of their confrontation at Cambridge in October 1946."
+  "basis": "Popper accepts Hume's criticism of induction. He concludes that science does not use induction at all and tests its theories by trying to refute them.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/popper/",
+  "loc": "section 3, The Problem of Demarcation"
  },
  {
   "s": "descartes",
   "t": "husserl",
   "rel": "influenced",
-  "basis": "Husserl named his 1929 Paris lectures the Cartesian Meditations."
- },
- {
-  "s": "husserl",
-  "t": "heidegger",
-  "rel": "taught",
-  "basis": "Heidegger was Husserl's assistant at Freiburg, and Being and Time is dedicated to him."
- },
- {
-  "s": "kierkegaard",
-  "t": "heidegger",
-  "rel": "influenced",
-  "basis": "Being and Time sec. 40 credits Kierkegaard with the deepest analysis of anxiety."
- },
- {
-  "s": "nietzsche",
-  "t": "heidegger",
-  "rel": "influenced",
-  "basis": "Heidegger lectured on Nietzsche from 1936 to 1940 and published the lectures in two volumes."
- },
- {
-  "s": "husserl",
-  "t": "sartre",
-  "rel": "influenced",
-  "basis": "Sartre spent 1933-34 in Berlin studying Husserl, and The Transcendence of the Ego came out of that year."
- },
- {
-  "s": "heidegger",
-  "t": "sartre",
-  "rel": "influenced",
-  "basis": "Being and Nothingness reworks Being and Time. Heidegger rejected the reading in the Letter on Humanism (1947)."
- },
- {
-  "s": "sartre",
-  "t": "beauvoir",
-  "rel": "influenced",
-  "basis": "The Second Sex uses the vocabulary of Being and Nothingness. The influence ran both ways across fifty years."
- },
- {
-  "s": "sartre",
-  "t": "freud",
-  "rel": "argued",
-  "basis": "Being and Nothingness I.2 argues that Freud's censor must know what it hides, which makes repression bad faith."
- },
- {
-  "s": "sartre",
-  "t": "camus",
-  "rel": "argued",
-  "basis": "The two broke in 1952 over the review of The Rebel in Les Temps modernes."
- },
- {
-  "s": "nietzsche",
-  "t": "camus",
-  "rel": "influenced",
-  "basis": "The Rebel gives a chapter to Nietzsche, and The Myth of Sisyphus starts from his diagnosis of nihilism."
- },
- {
-  "s": "camus",
-  "t": "kierkegaard",
-  "rel": "argued",
-  "basis": "The Myth of Sisyphus calls the leap of faith \"philosophical suicide\"."
- },
- {
-  "s": "marx",
-  "t": "sartre",
-  "rel": "influenced",
-  "basis": "Critique of Dialectical Reason (1960) calls Marxism the philosophy of the age that cannot be gone beyond."
- },
- {
-  "s": "nietzsche",
-  "t": "foucault",
-  "rel": "influenced",
-  "basis": "Foucault's last interview (1984): \"I am simply Nietzschean.\""
- },
- {
-  "s": "heidegger",
-  "t": "foucault",
-  "rel": "influenced",
-  "basis": "The same interview: \"Heidegger has always been for me the essential philosopher.\""
- },
- {
-  "s": "foucault",
-  "t": "sartre",
-  "rel": "argued",
-  "basis": "In a 1966 interview Foucault called the Critique of Dialectical Reason the effort of a nineteenth-century man to think the twentieth century."
- },
- {
-  "s": "chomsky",
-  "t": "foucault",
-  "rel": "argued",
-  "basis": "Their televised debate of 1971 turned on whether there is a human nature."
+  "basis": "Husserl credits Descartes with turning philosophy toward the first person, and he named his Cartesian Meditations after him. He also rejects nearly all of Descartes's doctrines.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/husserl/",
+  "loc": "section 3, The transcendental turn; section 1 names the book"
  },
  {
   "s": "kant",
   "t": "rawls",
   "rel": "influenced",
-  "basis": "A Theory of Justice sec. 40 gives \"the Kantian interpretation of justice as fairness\"."
- },
- {
-  "s": "rawls",
-  "t": "bentham",
-  "rel": "argued",
-  "basis": "A Theory of Justice sec. 5 sets out classical utilitarianism in order to replace it."
+  "basis": "Rawls belongs to the social contract tradition of Locke, Rousseau, and Kant. He reads his difference principle in Kant's terms, as a refusal to treat people as means only.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/original-position/",
+  "loc": "section 6.4, Stability, Publicity, and Self-Respect; the Rawls entry, section 4.6, names the tradition"
  },
  {
   "s": "locke",
   "t": "nozick",
   "rel": "influenced",
-  "basis": "Anarchy, State, and Utopia ch. 2 starts from Locke's state of nature."
- },
- {
-  "s": "nozick",
-  "t": "rawls",
-  "rel": "argued",
-  "basis": "Anarchy, State, and Utopia ch. 7 answers A Theory of Justice."
- },
- {
-  "s": "buddha",
-  "t": "parfit",
-  "rel": "influenced",
-  "basis": "Reasons and Persons, Appendix J, is \"Buddha's View\"."
+  "basis": "Nozick starts from rights that people hold in a state of nature, as Locke does, and argues from them to a minimal state.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/nozick-political/",
+  "loc": "section 2.1, State of Nature Rights"
  },
  {
   "s": "kant",
   "t": "parfit",
   "rel": "influenced",
-  "basis": "On What Matters gives its longest part to rebuilding Kant's formulas."
- },
- {
-  "s": "dennett",
-  "t": "descartes",
-  "rel": "argued",
-  "basis": "Consciousness Explained ch. 5 rejects the \"Cartesian theater\"."
- },
- {
-  "s": "dennett",
-  "t": "skinner",
-  "rel": "argued",
-  "basis": "\"Skinner Skinned\", in Brainstorms (1978)."
- },
- {
-  "s": "pavlov",
-  "t": "watson",
-  "rel": "influenced",
-  "basis": "Watson's 1915 presidential address was \"The Place of the Conditioned Reflex in Psychology\"."
- },
- {
-  "s": "watson",
-  "t": "wundt",
-  "rel": "argued",
-  "basis": "\"Psychology as the Behaviorist Views It\" (1913) rejects the introspective method of Wundt's school."
- },
- {
-  "s": "pavlov",
-  "t": "skinner",
-  "rel": "influenced",
-  "basis": "Skinner, \"A Case History in Scientific Method\" (1956): Pavlov gave him the rule to control the conditions and see the order."
- },
- {
-  "s": "watson",
-  "t": "skinner",
-  "rel": "influenced",
-  "basis": "Skinner's autobiography reports that he bought Watson's Behaviorism before starting graduate school."
- },
- {
-  "s": "russell",
-  "t": "skinner",
-  "rel": "influenced",
-  "basis": "Skinner's autobiography credits Russell's Philosophy (1927), which took Watson seriously, with turning him to behaviorism."
- },
- {
-  "s": "skinner",
-  "t": "freud",
-  "rel": "argued",
-  "basis": "\"Critique of Psychoanalytic Concepts and Theories\" (1954) treats Freud's mental apparatus as an explanatory fiction."
- },
- {
-  "s": "chomsky",
-  "t": "skinner",
-  "rel": "argued",
-  "basis": "Chomsky's review of Verbal Behavior (Language, 1959)."
+  "basis": "Parfit argues in On What Matters that the best version of Kant's moral theory agrees with rule consequentialism and with contractualism.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/contractualism/",
+  "loc": "section 5, The convergence argument"
  },
  {
   "s": "descartes",
   "t": "chomsky",
   "rel": "influenced",
-  "basis": "Chomsky's Cartesian Linguistics (1966) claims the rationalists as forerunners of generative grammar."
+  "basis": "Chomsky takes up the older idea that people are born with mental structure, and he names Descartes and Leibniz as its inspiration.",
+  "check": "sourced",
+  "url": "https://iep.utm.edu/chomsky/",
+  "loc": "section 3b"
  },
  {
-  "s": "chomsky",
-  "t": "piaget",
-  "rel": "argued",
-  "basis": "Their 1975 debate at Royaumont was published as Language and Learning (1980)."
+  "s": "hume",
+  "t": "smith",
+  "rel": "influenced",
+  "basis": "Smith's moral theory owes a great deal to Hume. He keeps the idea of sympathy and changes it, so that we imagine ourselves in another person's place.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/smith-moral-political/",
+  "loc": "section 2, Summary of Smith's Moral Philosophy"
  },
  {
-  "s": "vygotsky",
-  "t": "piaget",
+  "s": "smith",
+  "t": "marx",
+  "rel": "influenced",
+  "basis": "In his 1844 manuscripts Marx quotes The Wealth of Nations at length and uses Smith's own account of wages against the system that Smith described.",
+  "check": "sourced",
+  "url": "https://www.marxists.org/archive/marx/works/1844/manuscripts/wages.htm",
+  "loc": "Wages of Labour"
+ },
+ {
+  "s": "smith",
+  "t": "wollstonecraft",
+  "rel": "influenced",
+  "basis": "Wollstonecraft cites The Theory of Moral Sentiments in A Vindication of the Rights of Woman to support her argument.",
+  "check": "sourced",
+  "url": "https://iep.utm.edu/smith/",
+  "loc": "section 1b, Smith's Writings"
+ },
+ {
+  "s": "bacon",
+  "t": "aristotle",
   "rel": "argued",
-  "basis": "Thought and Language ch. 2 reinterprets Piaget's egocentric speech as speech on its way inward."
+  "basis": "Bacon named his New Organon after Aristotle's logical works, which he wanted to replace, and he compared the Aristotelians to spiders that spin webs out of themselves.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/francis-bacon/",
+  "loc": "2. Criticism of Earlier Philosophy; 4.2 The New Organon"
+ },
+ {
+  "s": "machiavelli",
+  "t": "spinoza",
+  "rel": "influenced",
+  "basis": "At the start of the Political Treatise, Spinoza repeats Machiavelli's criticism of utopian theory, and he takes from Machiavelli the idea of balancing the interests of rival parties.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/spinoza-political/",
+  "loc": "1.2 Intellectual Background"
+ },
+ {
+  "s": "descartes",
+  "t": "malebranche",
+  "rel": "influenced",
+  "basis": "Malebranche combined the views of Descartes and Augustine. He rejected Descartes's claim that the eternal truths depend on God's free will.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/malebranche/",
+  "loc": "introduction; 2. Ideas and the Vision in God"
+ },
+ {
+  "s": "leibniz",
+  "t": "malebranche",
+  "rel": "argued",
+  "basis": "Leibniz agrees that created substances do not strictly interact, and he objects that Malebranche's appeal to God to explain the appearance of interaction calls in a miracle.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/malebranche/",
+  "loc": "4. Occasionalism"
+ },
+ {
+  "s": "malebranche",
+  "t": "berkeley",
+  "rel": "influenced",
+  "basis": "Berkeley worked out his immaterialism partly as a critical response to Malebranche, and he owes to him the answer about why bodies have hidden mechanisms.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/berkeley/",
+  "loc": "1. Life and philosophical works; 3.2.2 Hidden structures and internal mechanisms"
+ },
+ {
+  "s": "malebranche",
+  "t": "hume",
+  "rel": "influenced",
+  "basis": "Scholars widely agree that Hume's account of the passions has antecedents in Malebranche, though Hume also rejects crucial parts of Malebranche's system.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/hume/",
+  "loc": "3. The Passions"
+ },
+ {
+  "s": "reid",
+  "t": "hume",
+  "rel": "argued",
+  "basis": "Reid criticizes Locke, Berkeley, and above all Hume. He argues that Hume's theory of ideas leaves our words for connection and power without meaning.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/reid/",
+  "loc": "introduction; 2.2 Conception and Self-Knowledge"
+ },
+ {
+  "s": "reid",
+  "t": "locke",
+  "rel": "argued",
+  "basis": "Reid built his theory of personal identity in opposition to Locke, who made sameness of person depend on psychological continuity.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/reid/",
+  "loc": "5. Memory and Personal Identity"
+ },
+ {
+  "s": "reid",
+  "t": "moore",
+  "rel": "influenced",
+  "basis": "The link that Reid drew between ordinary language and common sense had a great influence on Moore.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/reid/",
+  "loc": "1.1 Common Sense and First Principles"
+ },
+ {
+  "s": "rousseau",
+  "t": "wollstonecraft",
+  "rel": "influenced",
+  "basis": "Rousseau strongly influenced Wollstonecraft's theory of knowledge. The Vindication of the Rights of Woman criticizes his Emile.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/wollstonecraft/",
+  "loc": "3. Moral and Political Writings; 4. Wollstonecraft the Philosopher"
+ },
+ {
+  "s": "kant",
+  "t": "fichte",
+  "rel": "influenced",
+  "basis": "Fichte began to teach Kant's philosophy in 1790 and built his own system from it. Kant helped to get his first book published in 1792.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/johann-fichte/",
+  "loc": "introduction; 1. Life and Work"
+ },
+ {
+  "s": "montesquieu",
+  "t": "hobbes",
+  "rel": "argued",
+  "basis": "Montesquieu says that Hobbes is unreasonable to give the first human beings a desire to subdue one another, because the idea of domination is too complex for them to have had at first.",
+  "check": "sourced",
+  "url": "https://www.gutenberg.org/cache/epub/27573/pg27573.txt",
+  "loc": "Esprit des lois, Book I, chapter 2 (French text)"
+ },
+ {
+  "s": "bentham",
+  "t": "mill",
+  "rel": "influenced",
+  "basis": "In chapter 3 of his Autobiography Mill says that reading Dumont's French edition of Bentham's writings was an epoch in his life and one of the turning points in his mental history.",
+  "check": "sourced",
+  "url": "https://www.gutenberg.org/cache/epub/10378/pg10378-images.html",
+  "loc": "Chapter III",
+  "quote": {
+   "text": "The reading of this book was an epoch in my life; one of the turning points in my mental history.",
+   "work": "Autobiography, ch. 3",
+   "translation": "original English",
+   "url": "https://www.gutenberg.org/cache/epub/10378/pg10378-images.html",
+   "loc": "Chapter III"
+  }
+ },
+ {
+  "s": "schopenhauer",
+  "t": "hegel",
+  "rel": "argued",
+  "basis": "In the preface to the second edition of The World as Will and Idea, Schopenhauer attacks the Hegelians, saying that minds trained in the nonsense of Hegelism cannot follow Kant.",
+  "check": "sourced",
+  "url": "https://www.gutenberg.org/cache/epub/38427/pg38427-images.html",
+  "loc": "Preface to the Second Edition",
+  "quote": {
+   "text": "strained and ruined by the nonsense of Hegelism",
+   "work": "The World as Will and Idea, Preface to the Second Edition",
+   "translation": "Haldane and Kemp translation",
+   "url": "https://www.gutenberg.org/cache/epub/38427/pg38427-images.html",
+   "loc": "Preface to the Second Edition"
+  }
+ },
+ {
+  "s": "hegel",
+  "t": "marx",
+  "rel": "influenced",
+  "basis": "In the afterword to the second German edition of Capital, Marx says that he openly declared himself a pupil of Hegel, whose dialectic he wanted to turn right side up to reach its rational kernel.",
+  "check": "sourced",
+  "url": "https://www.marxists.org/archive/marx/works/1867-c1/p3.htm",
+  "loc": "Afterword to the Second German Edition (1873)",
+  "quote": {
+   "text": "I therefore openly avowed myself the pupil of that mighty thinker",
+   "work": "Capital, vol. 1, Afterword to the Second German Edition",
+   "translation": "English edition hosted by marxists.org",
+   "url": "https://www.marxists.org/archive/marx/works/1867-c1/p3.htm",
+   "loc": "Afterword to the Second German Edition (1873)"
+  }
  },
  {
   "s": "marx",
-  "t": "vygotsky",
-  "rel": "influenced",
-  "basis": "\"The Historical Meaning of the Crisis in Psychology\" (1927) says psychology needs its own Capital."
- },
- {
-  "s": "freud",
-  "t": "jung",
-  "rel": "influenced",
-  "basis": "The two worked together from 1907. Jung broke with Freud's theory of libido in Symbols of Transformation (1912)."
- },
- {
-  "s": "nietzsche",
-  "t": "jung",
-  "rel": "influenced",
-  "basis": "Jung held a seminar on Thus Spoke Zarathustra from 1934 to 1939."
- },
- {
-  "s": "frankl",
-  "t": "freud",
+  "t": "bentham",
   "rel": "argued",
-  "basis": "Man's Search for Meaning, Part II, sets the will to meaning against Freud's pleasure principle."
- },
- {
-  "s": "nietzsche",
-  "t": "frankl",
-  "rel": "influenced",
-  "basis": "Man's Search for Meaning quotes Nietzsche twice: \"He who has a why to live for can bear almost any how.\""
- },
- {
-  "s": "maslow",
-  "t": "freud",
-  "rel": "argued",
-  "basis": "Toward a Psychology of Being: Freud supplied the sick half of psychology, and the healthy half remains to be written."
+  "basis": "In a footnote to chapter 24 of Capital, volume 1, Marx calls Bentham an arch-Philistine and says he would call him a genius in the way of bourgeois stupidity.",
+  "check": "sourced",
+  "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch24.htm",
+  "loc": "Chapter 24, section 5, footnote 50",
+  "quote": {
+   "text": "I should call Mr. Jeremy a genius in the way of bourgeois stupidity.",
+   "work": "Capital, vol. 1, ch. 24",
+   "translation": "English edition hosted by marxists.org",
+   "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch24.htm",
+   "loc": "footnote 50"
+  }
  },
  {
   "s": "kierkegaard",
-  "t": "rogers",
-  "rel": "influenced",
-  "basis": "On Becoming a Person ch. 8 takes its title, \"To Be That Self Which One Truly Is\", from Kierkegaard."
+  "t": "hegel",
+  "rel": "argued",
+  "basis": "Kierkegaard opposed system-building and is often read as an arch opponent of Hegel, though the SEP entry notes that recent scholarship takes his main target to be the Danish Hegelians of his day and finds some of his ideas to be developments of Hegel's.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/kierkegaard/",
+  "loc": "1. Life and Works"
  },
  {
-  "s": "rogers",
-  "t": "skinner",
+  "s": "hegel",
+  "t": "dewey",
+  "rel": "influenced",
+  "basis": "The SEP entry on Dewey reports that neo-Hegelian idealism was one of his main influences in graduate school and that Hegel's personal influence on him was profound, though scholars debate how much of it his mature philosophy kept.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/dewey/",
+  "loc": "1. Life (graduate studies)"
+ },
+ {
+  "s": "schopenhauer",
+  "t": "nietzsche",
+  "rel": "influenced",
+  "basis": "The SEP entry reports that Nietzsche was drawn to Schopenhauer's philosophy before he turned to philosophy full time and later published an essay on Schopenhauer among his Untimely Meditations.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/nietzsche/",
+  "loc": "1. Life and Works"
+ },
+ {
+  "s": "nietzsche",
+  "t": "plato",
   "rel": "argued",
-  "basis": "Their symposium \"Some Issues Concerning the Control of Human Behavior\" (Science, 1956)."
+  "basis": "In the Preface to Beyond Good and Evil Nietzsche calls Plato's invention of Pure Spirit and the Good in Itself the worst and most dangerous error of dogmatic philosophy to date.",
+  "check": "sourced",
+  "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html",
+  "loc": "Preface",
+  "quote": {
+   "text": "Plato's invention of Pure Spirit and the Good in Itself",
+   "work": "Beyond Good and Evil, Preface",
+   "translation": "Helen Zimmern translation (Project Gutenberg)",
+   "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html",
+   "loc": "Preface"
+  }
+ },
+ {
+  "s": "schopenhauer",
+  "t": "wittgenstein",
+  "rel": "influenced",
+  "basis": "The SEP entry on Wittgenstein says that the Tractatus shows Schopenhauerian influences alongside its development of Russell and Frege's conceptions of logic and language.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/wittgenstein/",
+  "loc": "the Tractatus section"
+ },
+ {
+  "s": "mill",
+  "t": "james",
+  "rel": "influenced",
+  "basis": "James dedicates Pragmatism to the memory of John Stuart Mill, from whom he says he first learned the pragmatic openness of mind.",
+  "check": "sourced",
+  "url": "https://www.gutenberg.org/cache/epub/5116/pg5116-images.html",
+  "loc": "Dedication"
+ },
+ {
+  "s": "kierkegaard",
+  "t": "heidegger",
+  "rel": "influenced",
+  "basis": "The SEP entry on Heidegger says that his account of falling draws on Kierkegaard and that he takes the term repetition from Kierkegaard for the individual taking over of inherited possibilities.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/heidegger/",
+  "loc": "Being and Time (inauthenticity and repetition)"
+ },
+ {
+  "s": "nietzsche",
+  "t": "heidegger",
+  "rel": "influenced",
+  "basis": "The SEP entry on Heidegger reports that after his resignation as Rector he lectured extensively on Nietzsche, whom he counts among the most important metaphysical thinkers.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/heidegger/",
+  "loc": "later work (lectures on Nietzsche)"
+ },
+ {
+  "s": "nietzsche",
+  "t": "camus",
+  "rel": "influenced",
+  "basis": "The SEP entry on Camus says that Sartre connected Camus with Nietzsche in reviewing The Stranger and that Camus relies on Nietzsche's discussion of hope in Pandora's box in Nuptials.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/camus/",
+  "loc": "early works and reception"
+ },
+ {
+  "s": "marx",
+  "t": "sartre",
+  "rel": "influenced",
+  "basis": "Sartre's last systematic work, the Critique of Dialectical Reason (1960), is his existentialist Marxism, according to the SEP entry.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/sartre/",
+  "loc": "6. Existentialist Marxism: Critique of Dialectical Reason"
+ },
+ {
+  "s": "nietzsche",
+  "t": "foucault",
+  "rel": "influenced",
+  "basis": "The SEP entry on Foucault says that he meant the term genealogy to evoke Nietzsche's genealogy of morals and that his genealogy follows Nietzsche in bringing the body into the focus of history.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/foucault/",
+  "loc": "genealogy (Discipline and Punish)"
  },
  {
   "s": "bentham",
   "t": "kahneman",
   "rel": "influenced",
-  "basis": "Kahneman, Wakker, and Sarin, \"Back to Bentham? Explorations of Experienced Utility\" (1997)."
+  "basis": "Kahneman, Wakker, and Sarin published \"Back to Bentham? Explorations of Experienced Utility\" in the Quarterly Journal of Economics in 1997, which names Bentham in its title as the source of the concept of experienced utility.",
+  "check": "sourced",
+  "url": "https://api.crossref.org/works/10.1162/003355397555235",
+  "loc": "title and journal record (DOI 10.1162/003355397555235)"
+ },
+ {
+  "s": "schelling",
+  "t": "hegel",
+  "rel": "argued",
+  "basis": "Schelling's late positive philosophy includes a critique of Hegel, and the SEP entry gives it its own section.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/schelling/",
+  "loc": "5. Positive and Negative Philosophy, and the Critique of Hegel"
+ },
+ {
+  "s": "fichte",
+  "t": "schelling",
+  "rel": "influenced",
+  "basis": "The SEP entry says that the unexplained status of the transcendental subject in Kant initially united Schelling and Fichte, and that Schelling worked out his early position in relation to Fichte's Wissenschaftslehre of 1794.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/schelling/",
+  "loc": "2. Transcendental Philosophy and Naturphilosophie"
+ },
+ {
+  "s": "comte",
+  "t": "mill",
+  "rel": "influenced",
+  "basis": "The SEP entry on Comte gives a section to the friendship with Mill and reports that Mill and Littr\u00e9, who admired the early Course of Positive Philosophy, later disavowed the System of Positive Polity.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/comte/",
+  "loc": "4.4 Comte and Mill"
+ },
+ {
+  "s": "feuerbach",
+  "t": "marx",
+  "rel": "influenced",
+  "basis": "The SEP entry on Marx says that Marx's ideas about alienation were greatly influenced by Feuerbach's critical writings on religion, above all The Essence of Christianity (1841).",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/marx/",
+  "loc": "1.2 Religion and Work"
+ },
+ {
+  "s": "dilthey",
+  "t": "hegel",
+  "rel": "argued",
+  "basis": "The SEP entry says that Dilthey admired Hegel's recognition of the historical dimension of philosophical thought and rejected the speculative and metaphysical way Hegel developed it.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/dilthey/",
+  "loc": "1.1 Brief Overview of Dilthey's Philosophical Development"
+ },
+ {
+  "s": "bentham",
+  "t": "sidgwick",
+  "rel": "influenced",
+  "basis": "The SEP entry on Sidgwick says that The Methods of Ethics (1874) marked the culmination of the classical utilitarian tradition of Bentham and the two Mills.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/sidgwick/",
+  "loc": "opening paragraph"
+ },
+ {
+  "s": "fichte",
+  "t": "nishida",
+  "rel": "influenced",
+  "basis": "Under the influence of Fichte and Schopenhauer, Nishida for a time treated absolute will as the highest form of self-awareness.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/nishida-kitaro/",
+  "loc": "2.2 Self-Awareness"
+ },
+ {
+  "s": "hegel",
+  "t": "nishida",
+  "rel": "influenced",
+  "basis": "Nishida later adapted Hegel's concrete universal, and the language of dialectics grew more prominent in his work from the late 1920s.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/nishida-kitaro/",
+  "loc": "2.1 Pure Experience; 8.2 Stages in Nishida's Thought"
+ },
+ {
+  "s": "engels",
+  "t": "schelling",
+  "rel": "argued",
+  "basis": "Engels published two anonymous pamphlets in 1842 against Schelling's Berlin lectures and defended Hegel's project in them.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/engels/",
+  "loc": "1.1 Early work and collaboration with Marx"
+ },
+ {
+  "s": "feuerbach",
+  "t": "engels",
+  "rel": "influenced",
+  "basis": "Feuerbach's attempt to push Hegel's project past its limits inspired the young Engels, who then extended the critique to the categories of political economy.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/engels/",
+  "loc": "1.1 Early work and collaboration with Marx"
+ },
+ {
+  "s": "peirce",
+  "t": "james",
+  "rel": "influenced",
+  "basis": "In Pragmatism, James names the pragmatic method as Peirce's principle of 1878, from \"How to Make Our Ideas Clear\", which he revived in an address.",
+  "check": "sourced",
+  "url": "https://www.gutenberg.org/cache/epub/5116/pg5116-images.html",
+  "loc": "Lecture II, What Pragmatism Means"
+ },
+ {
+  "s": "peirce",
+  "t": "dewey",
+  "rel": "taught",
+  "basis": "Dewey was among the students of Peirce's logic teaching at Johns Hopkins University, where Peirce taught from 1879 to 1884.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/peirce/",
+  "loc": "1. Brief Biography"
+ },
+ {
+  "s": "james",
+  "t": "dewey",
+  "rel": "influenced",
+  "basis": "Dewey taught James's Principles of Psychology (1890) in the 1890s, and the SEP entry credits that book with modeling the account of the conscious self that Dewey used.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/dewey/",
+  "loc": "2. Psychology"
+ },
+ {
+  "s": "james",
+  "t": "wundt",
+  "rel": "argued",
+  "basis": "In the Principles of Psychology, James says the laboratory method of the German psychologists, Wundt among them, taxes patience to the utmost and suits a people who are not easily bored.",
+  "check": "sourced",
+  "url": "https://www.gutenberg.org/cache/epub/57628/pg57628-images.html",
+  "loc": "ch. VII, The Methods of Investigation"
+ },
+ {
+  "s": "james",
+  "t": "russell",
+  "rel": "influenced",
+  "basis": "In the Preface to The Analysis of Mind, Russell develops the view of James and the American new realists that the stuff of the world is neither mental nor material.",
+  "check": "sourced",
+  "url": "https://www.gutenberg.org/cache/epub/2529/pg2529-images.html",
+  "loc": "Preface"
+ },
+ {
+  "s": "russell",
+  "t": "wittgenstein",
+  "rel": "taught",
+  "basis": "Wittgenstein went to Cambridge in 1911 to study with Russell, and Russell took him on as a student there from 1911 to 1913.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/wittgenstein/",
+  "loc": "1. Biographical Sketch"
+ },
+ {
+  "s": "popper",
+  "t": "plato",
+  "rel": "argued",
+  "basis": "Popper charged in The Open Society and Its Enemies that Plato was the philosophical champion of the closed society and laid the groundwork for totalitarianism.",
+  "check": "sourced",
+  "url": "https://iep.utm.edu/popp-pol/",
+  "loc": "the discussion of Plato in the Open Society"
+ },
+ {
+  "s": "popper",
+  "t": "marx",
+  "rel": "argued",
+  "basis": "Popper was a Marxist as a teenager, then dropped it, and the Open Society critiques historicism, the claim that history follows laws that allow prediction.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/popper/",
+  "loc": "8. Social and Political Thought, and Influences on Popper's Thought"
+ },
+ {
+  "s": "popper",
+  "t": "freud",
+  "rel": "argued",
+  "basis": "Popper contrasted the allegedly scientific theories of Freud and Adler with Einstein's relativity, because psychoanalysis could not be refuted by any observation.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/popper/",
+  "loc": "1. Life and 3. The Problem of Demarcation"
+ },
+ {
+  "s": "popper",
+  "t": "wittgenstein",
+  "rel": "argued",
+  "basis": "The SEP entry says Popper considered Wittgenstein his nemesis and disliked the linguistic focus of post-war British philosophy that Wittgenstein shaped.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/popper/",
+  "loc": "1. Life"
+ },
+ {
+  "s": "rawls",
+  "t": "bentham",
+  "rel": "argued",
+  "basis": "Rawls set out to oppose utilitarianism, whose classical form is the theory of Bentham and Mill, as the main rival of justice as fairness.",
+  "check": "sourced",
+  "url": "https://iep.utm.edu/rawls/",
+  "loc": "b. Utilitarianism as the Principal Opponent"
+ },
+ {
+  "s": "nozick",
+  "t": "rawls",
+  "rel": "argued",
+  "basis": "Nozick pressed the anti-consequentialist side of A Theory of Justice further and concluded that only a minimal state is legitimate.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/nozick-political/",
+  "loc": "opening paragraph"
+ },
+ {
+  "s": "dennett",
+  "t": "descartes",
+  "rel": "argued",
+  "basis": "Dennett and Kinsbourne (1992) reject the Cartesian Theater, a place where the temporal sequence of experience is projected internally.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/materialism-eliminative/",
+  "loc": "passage on moderate eliminativists"
+ },
+ {
+  "s": "quine",
+  "t": "carnap",
+  "rel": "argued",
+  "basis": "Quine's essays against the analytic-synthetic distinction and Carnap's Principle of Tolerance rest on holism, which Quine uses to argue that the Principle of Tolerance is unjustified.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/quine/",
+  "loc": "3. The Analytic-Synthetic Distinction and the Argument Against It"
+ },
+ {
+  "s": "frege",
+  "t": "wittgenstein",
+  "rel": "influenced",
+  "basis": "On Frege's advice, Wittgenstein went to Cambridge in 1911 to study with Russell.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/wittgenstein/",
+  "loc": "1. Biographical Sketch"
+ },
+ {
+  "s": "james",
+  "t": "calkins",
+  "rel": "taught",
+  "basis": "Calkins began the serious study of psychology with James in 1890, and after the other students dropped out of the seminar she worked with him alone.",
+  "check": "sourced",
+  "url": "https://psychclassics.yorku.ca/Calkins/murchison.htm",
+  "loc": "Autobiography, section I"
+ },
+ {
+  "s": "russell",
+  "t": "leibniz",
+  "rel": "argued",
+  "basis": "Russell wrote a book on Leibniz in 1900. He thought that the Monadology read like a fairy tale, coherent perhaps but arbitrary, and called the arguments for God the weakest part of the philosophy.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/russell/",
+  "loc": "section 6, Russell's Atheism; the Stanford entry on Leibniz, section 5.1, reports the remark on monads"
+ },
+ {
+  "s": "james",
+  "t": "nishida",
+  "rel": "influenced",
+  "basis": "Nishida's notion of pure experience shows the influence of William James, and he borrowed the term field of consciousness from him.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/nishida-kitaro/",
+  "loc": "2.1 Pure Experience; 3.2 Analogies to the Logic of Place"
+ },
+ {
+  "s": "moore",
+  "t": "russell",
+  "rel": "influenced",
+  "basis": "Russell says that he and Moore rebelled against Kant and Hegel near the end of 1898, and that Moore led the way while he followed.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/russell/",
+  "loc": "3. Russell's Work in Analytic Philosophy"
+ },
+ {
+  "s": "moore",
+  "t": "kant",
+  "rel": "argued",
+  "basis": "Moore argues that Kant's idea of practical reason blurs a psychological faculty with what is true and objective, so morality cannot rest on it.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/moore/",
+  "loc": "2. The Refutation of Idealism"
+ },
+ {
+  "s": "wittgenstein",
+  "t": "kripke",
+  "rel": "influenced",
+  "basis": "In Wittgenstein on Rules and Private Language (1982), Kripke presents a skeptical argument about meaning that he draws from the Philosophical Investigations.",
+  "check": "sourced",
+  "url": "https://iep.utm.edu/kripke/",
+  "loc": "introduction",
+  "note": "Kripke says that he presents the argument as it struck him, and that Wittgenstein might not approve of many of the formulations."
+ },
+ {
+  "s": "frege",
+  "t": "carnap",
+  "rel": "taught",
+  "basis": "Carnap took every course that Frege offered at Jena, and they gave him his first contact with logic.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/carnap/",
+  "loc": "2.1 Beginnings"
+ },
+ {
+  "s": "husserl",
+  "t": "heidegger",
+  "rel": "taught",
+  "basis": "Heidegger became Husserl's assistant at Freiburg in 1919, and the two held seminars together. Heidegger dedicated Being and Time to him.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/heidegger/",
+  "loc": "section 1, Life and Work"
+ },
+ {
+  "s": "husserl",
+  "t": "levinas",
+  "rel": "taught",
+  "basis": "Levinas travelled to Freiburg in 1928-29 to study with Husserl and published his thesis on Husserl's theory of intuition in 1930.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/levinas/",
+  "loc": "section 1, Life and Career"
+ },
+ {
+  "s": "husserl",
+  "t": "sartre",
+  "rel": "influenced",
+  "basis": "Sartre met phenomenology around 1933 and spent the following year in Berlin to study Husserl's method. His essay on intentionality and The Transcendence of the Ego came out of that stay.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/sartre/",
+  "loc": "section 1, Life and Works, and section 2, Transcendence of the Ego"
+ },
+ {
+  "s": "husserl",
+  "t": "merleau-ponty",
+  "rel": "influenced",
+  "basis": "Merleau-Ponty attended Husserl's Sorbonne lectures of 1929, and in April 1939 he was the first outside visitor to the Husserl Archives in Louvain, where he read the unpublished manuscripts.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/merleau-ponty/",
+  "loc": "section 1, Life and Works"
+ },
+ {
+  "s": "husserl",
+  "t": "ricoeur",
+  "rel": "influenced",
+  "basis": "Ricoeur began to study Husserl before the Second World War and translated Ideas I in a German prison camp, writing in the margins of the book.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/ricoeur/",
+  "loc": "opening paragraph, and section 1, Biographical Sketch"
+ },
+ {
+  "s": "heidegger",
+  "t": "sartre",
+  "rel": "influenced",
+  "basis": "Sartre reread Heidegger closely in the late 1930s and turned to the study of being-in-the-world. Being and Nothingness speaks of human reality, which is Sartre's rendering of Heidegger's Dasein.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/sartre/",
+  "loc": "section 3, Imagination, Phenomenology and Literature, and section 4.1, Negation and Freedom",
+  "note": "The first version of this line reported Heidegger's reply to Sartre in the Letter on Humanism. No fetched page states it, so the claim was removed."
+ },
+ {
+  "s": "heidegger",
+  "t": "arendt",
+  "rel": "taught",
+  "basis": "Arendt went to Marburg in 1924 to study with Heidegger, and the encounter had a lasting influence on her thought.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/arendt/",
+  "loc": "section 1, Biographical Sketch"
+ },
+ {
+  "s": "heidegger",
+  "t": "gadamer",
+  "rel": "taught",
+  "basis": "Gadamer belonged to Heidegger's circle at Marburg and worked as his unpaid assistant. Heidegger had the most important and lasting effect on his philosophical development.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/gadamer/",
+  "loc": "section 1, Biographical Sketch"
+ },
+ {
+  "s": "heidegger",
+  "t": "marcuse",
+  "rel": "taught",
+  "basis": "Marcuse read Being and Time in 1927 and returned to Freiburg in 1928 to study with Heidegger, where he worked as Heidegger's assistant.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/marcuse/",
+  "loc": "section 1, Biography"
+ },
+ {
+  "s": "heidegger",
+  "t": "derrida",
+  "rel": "influenced",
+  "basis": "Derrida read Heidegger closely in the early 1960s, and he seems to have taken the word deconstruction from the destruction of the history of ontology in Being and Time.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/derrida/",
+  "loc": "section 1, Life and Works, and section 5, Deconstruction"
+ },
+ {
+  "s": "heidegger",
+  "t": "foucault",
+  "rel": "influenced",
+  "basis": "Heidegger was one of Foucault's major interests as a student, and one of Foucault's earliest works introduced a book by the Heideggerian psychiatrist Ludwig Binswanger. The Order of Things credits Nietzsche and Heidegger with a deeper sense of time.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/foucault/",
+  "loc": "section 2, Intellectual Background, and section 3.2.4, The Analytic of Finitude",
+  "note": "The first version quoted Foucault's last interview on Heidegger. The quotation could not be checked against a fetched primary text, so it was removed."
+ },
+ {
+  "s": "levinas",
+  "t": "heidegger",
+  "rel": "argued",
+  "basis": "Levinas attended Heidegger's seminar in 1928-29 and later directed his most sustained criticisms at Heidegger's fundamental ontology. He gave ethics the place of first philosophy that Heidegger had given to ontology.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/levinas/",
+  "loc": "opening paragraph, section 1, and section 2.3.2, Time, Transcendence, and Sociality",
+  "note": "Heidegger also influenced Levinas, who attended his seminar and reworked his ontology. The line records the criticism, which is the relation that defines Levinas's project."
+ },
+ {
+  "s": "levinas",
+  "t": "derrida",
+  "rel": "influenced",
+  "basis": "Derrida read Levinas closely in the early 1960s and published the long essay Violence and Metaphysics on him in 1964. The essay questions Levinas and began a lifelong friendship between the two.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/derrida/",
+  "loc": "section 1, Life and Works"
+ },
+ {
+  "s": "jaspers",
+  "t": "arendt",
+  "rel": "taught",
+  "basis": "Arendt went to Heidelberg in 1926 to study with Jaspers and completed her dissertation on Augustine's concept of love under his supervision in 1929.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/arendt/",
+  "loc": "section 1, Biographical Sketch"
+ },
+ {
+  "s": "jaspers",
+  "t": "ricoeur",
+  "rel": "influenced",
+  "basis": "Ricoeur studied the work of Jaspers as a prisoner of war in Germany, and his first books after the war draw on that study.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/ricoeur/",
+  "loc": "opening paragraph, and section 1, Biographical Sketch"
+ },
+ {
+  "s": "sartre",
+  "t": "beauvoir",
+  "rel": "influenced",
+  "basis": "The two met in 1929 while they prepared for the agr\u00e9gation, and each served as the other's first reader and critic for the rest of their lives.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/beauvoir/",
+  "loc": "section 1, Life and Works, and section 2, Beauvoir the Philosopher",
+  "note": "An older view made Beauvoir a follower who adopted Sartre's philosophy. Current scholarship rejects it, on the evidence of her diaries and memoirs, and treats the influence as mutual. The line records the link in one direction only because the format allows one line per pair."
+ },
+ {
+  "s": "sartre",
+  "t": "freud",
+  "rel": "argued",
+  "basis": "Being and Nothingness argues that Freud's censor has to know the truth in order to repress it, so the censor repeats the paradox of self-deception that it was meant to solve.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/sartre/",
+  "loc": "section 4.2, Bad Faith and the Critique of Freudian Psychoanalysis"
+ },
+ {
+  "s": "sartre",
+  "t": "camus",
+  "rel": "argued",
+  "basis": "Francis Jeanson's criticism of The Rebel set off the rupture between the two friends. Sartre and Camus then became the leading voices of the pro-Communist and the anti-Communist left.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/camus/",
+  "loc": "opening paragraph, and section 1, The Paradoxes of Camus's Absurdist Philosophy"
+ },
+ {
+  "s": "sartre",
+  "t": "fanon",
+  "rel": "influenced",
+  "basis": "Black Skin, White Masks takes up Sartre's account of the gaze and discusses his Anti-Semite and Jew, which Fanon finds inadequate to anti-Black racism. Sartre wrote the foreword to The Wretched of the Earth.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/frantz-fanon/",
+  "loc": "section 1, The Problem of Blackness, and section 4, The Wretched of the Earth"
+ },
+ {
+  "s": "merleau-ponty",
+  "t": "sartre",
+  "rel": "argued",
+  "basis": "Adventures of the Dialectic (1955) made public Merleau-Ponty's criticism of Sartre's politics, which he called ultrabolshevism. The two had founded Les Temps Modernes together in 1945, and Sartre appears among the major influences on his thought.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/merleau-ponty/",
+  "loc": "opening paragraph, and section 1, Life and Works"
+ },
+ {
+  "s": "merleau-ponty",
+  "t": "beauvoir",
+  "rel": "influenced",
+  "basis": "The Second Sex reworks Merleau-Ponty's phenomenology of embodiment in its account of the erotic encounter.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/beauvoir/",
+  "loc": "section 7, The Second Sex"
+ },
+ {
+  "s": "merleau-ponty",
+  "t": "foucault",
+  "rel": "taught",
+  "basis": "Foucault attended Merleau-Ponty's lectures and shared his interest in the limits of language and in Saussure's account of linguistic sense.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/foucault/",
+  "loc": "section 2, Intellectual Background"
+ },
+ {
+  "s": "camus",
+  "t": "kierkegaard",
+  "rel": "argued",
+  "basis": "The Myth of Sisyphus is written against the existentialists. Camus says that Kierkegaard senses the absurd and then seeks a cure by making it an attribute of a God whom he embraces.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/camus/",
+  "loc": "section 3.3, Criticism of Existentialists"
+ },
+ {
+  "s": "camus",
+  "t": "husserl",
+  "rel": "argued",
+  "basis": "The longest analysis in the same chapter of The Myth of Sisyphus is of Husserl's phenomenology. Camus praises Husserl's early notion of intentionality and criticizes the later search in Ideas for essences outside time.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/camus/",
+  "loc": "section 3.3, Criticism of Existentialists"
+ },
+ {
+  "s": "foucault",
+  "t": "sartre",
+  "rel": "argued",
+  "basis": "Foucault defined himself against Sartre. He rejected the choice of the individual subject as the starting point of every analysis, and he rejected Sartre's role as an intellectual who judges society by universal principles.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/foucault/",
+  "loc": "section 2, Intellectual Background",
+  "note": "The first version cited a 1966 interview on the Critique of Dialectical Reason. No fetched page reports it, so the basis now rests on the encyclopedia's account."
+ },
+ {
+  "s": "foucault",
+  "t": "butler",
+  "rel": "influenced",
+  "basis": "Gender Trouble takes over the argument of The History of Sexuality that a supposedly neutral science of sex helped to constitute the categories it claimed to explain.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/foucault/",
+  "loc": "section 3.5, History of Modern Sexuality"
+ },
+ {
+  "s": "beauvoir",
+  "t": "butler",
+  "rel": "influenced",
+  "basis": "Butler wrote two early articles on The Second Sex, in 1986 and 1989, and the encyclopedia names Butler among the later thinkers in whose work Beauvoir's legacy shows.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/beauvoir/",
+  "loc": "section 14, Influence and Current Scholarship, and the Bibliography"
+ },
+ {
+  "s": "derrida",
+  "t": "husserl",
+  "rel": "argued",
+  "basis": "Derrida wrote his master's thesis on Husserl, and Voice and Phenomenon (1967) criticizes Husserl's principle that evidence rests on an intuition in which the object is present.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/derrida/",
+  "loc": "section 1, Life and Works, and section 3, Basic Argumentation and its Implications"
+ },
+ {
+  "s": "derrida",
+  "t": "foucault",
+  "rel": "argued",
+  "basis": "Derrida took part in a seminar that Foucault taught, and his essay Cogito and the History of Madness (1963) criticized Foucault's reading of Descartes. The essay caused a break between them that never fully healed.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/derrida/",
+  "loc": "section 1, Life and Works"
+ },
+ {
+  "s": "derrida",
+  "t": "gadamer",
+  "rel": "argued",
+  "basis": "In his encounter with Gadamer, Derrida denied the primacy of understanding and the possibility of agreement on which hermeneutics rests.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/gadamer/",
+  "loc": "section 3.3, The Linguisticality of Understanding"
+ },
+ {
+  "s": "deleuze",
+  "t": "hegel",
+  "rel": "argued",
+  "basis": "Deleuze held that the philosophy he was taught gave identity a privilege over difference, and he set out to hasten a departure from Hegel, whom he took as the chief example of that privilege.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/deleuze/",
+  "loc": "section 2, Deleuze's Readings of Other Philosophers"
+ },
+ {
+  "s": "fanon",
+  "t": "hegel",
+  "rel": "argued",
+  "basis": "The seventh chapter of Black Skin, White Masks reads Hegel's dialectic of recognition critically. Fanon resists a recognition that is measured by a colonial standard.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/frantz-fanon/",
+  "loc": "section 1, The Problem of Blackness"
+ },
+ {
+  "s": "benjamin",
+  "t": "adorno",
+  "rel": "influenced",
+  "basis": "Benjamin's writings were a decisive influence on Adorno's idea of what philosophy has to be in the present, which Adorno set out in 1931.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/benjamin/",
+  "loc": "opening paragraph",
+  "note": "The encyclopedia entry on Adorno adds that he wrote his Habilitation in close intellectual friendship with Benjamin (https://plato.stanford.edu/entries/adorno/, section 1)."
+ },
+ {
+  "s": "adorno",
+  "t": "heidegger",
+  "rel": "argued",
+  "basis": "In the 1960s Adorno was the most prominent challenger of Heidegger's philosophy of existence. His inaugural lecture of 1931 already rejects fundamental ontology for its implicit idealism.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/adorno/",
+  "loc": "opening paragraph, and section 2, Early Writings"
+ },
+ {
+  "s": "adorno",
+  "t": "habermas",
+  "rel": "taught",
+  "basis": "Habermas was Adorno's assistant at the Institute for Social Research in Frankfurt for three years from 1956. He later objected that Dialectic of Enlightenment equates all reason with instrumental reason.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/habermas/",
+  "loc": "section 1.1, Biographical Introduction",
+  "note": "The remark on Dialectic of Enlightenment rests on https://plato.stanford.edu/entries/adorno/ section 3."
+ },
+ {
+  "s": "habermas",
+  "t": "gadamer",
+  "rel": "argued",
+  "basis": "In writings of the late 1960s and early 1970s Habermas challenged the conservative implications that he saw in Gadamer's defense of authority and tradition.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/gadamer/",
+  "loc": "section 3.4, Tradition, Critique, and the Habermas Debate"
+ },
+ {
+  "s": "habermas",
+  "t": "rawls",
+  "rel": "argued",
+  "basis": "Habermas argued in his debate with Rawls that a dialogical test of norms is superior to a monological one. He treats justice as the supreme moral value, where the later Rawls treats it as a political value.",
+  "check": "sourced",
+  "url": "https://plato.stanford.edu/entries/habermas/",
+  "loc": "section 3.5, The Return of Habermas's Kantianism, and section 3.6, Dialogical vs. Monological Morality"
+ },
+ {
+  "s": "wundt",
+  "t": "titchener",
+  "rel": "taught",
+  "basis": "Titchener took his doctorate under Wundt at Leipzig in 1892 and then ran the laboratory at Cornell.",
+  "check": "sourced",
+  "url": "https://vlp.mpiwg-berlin.mpg.de/people/data?id=per317",
+  "loc": "Entry for Titchener, degrees and career"
+ },
+ {
+  "s": "pavlov",
+  "t": "watson",
+  "rel": "influenced",
+  "basis": "Pavlov's work on conditioned reflexes influenced Watson, who took over its terms for human behavior and used conditioning in his 1920 study of a small child.",
+  "check": "sourced",
+  "url": "https://psychclassics.yorku.ca/Watson/intro.htm",
+  "loc": "Paragraph 5"
+ },
+ {
+  "s": "pavlov",
+  "t": "skinner",
+  "rel": "influenced",
+  "basis": "In A Case History in Scientific Method, Skinner says that he got from Pavlov the clue to control the conditions and look for order.",
+  "check": "sourced",
+  "url": "https://www.appstate.edu/~steelekm/classes/psy3214/Documents/Skinner1956.pdf",
+  "loc": "Passage on the silent release box",
+  "quote": {
+   "text": "control your conditions and you will see order",
+   "work": "A Case History in Scientific Method (1956)",
+   "translation": "original English",
+   "url": "https://www.appstate.edu/~steelekm/classes/psy3214/Documents/Skinner1956.pdf",
+   "loc": "Passage on the silent release box"
+  }
+ },
+ {
+  "s": "freud",
+  "t": "jung",
+  "rel": "influenced",
+  "basis": "Jung joined Freud as a follower and later founded a rival school, which disappointed Freud.",
+  "check": "sourced",
+  "url": "https://iep.utm.edu/freud/",
+  "loc": "1. Life"
+ },
+ {
+  "s": "freud",
+  "t": "adler",
+  "rel": "influenced",
+  "basis": "Adler joined Freud as a follower and later founded a rival school. In his own book he credits Freud's method with tracing nervous illness back to childhood and rejects the sexual theory of its cause.",
+  "check": "sourced",
+  "url": "https://iep.utm.edu/freud/",
+  "loc": "1. Life; Adler's own account is in The Practice and Theory of Individual Psychology, chapter II"
+ },
+ {
+  "s": "freud",
+  "t": "maslow",
+  "rel": "influenced",
+  "basis": "Maslow says that his theory of motivation fuses several traditions, and he names the dynamic psychology of Freud and Adler as one of them. He also complains that psychoanalysts neglect the need for esteem.",
+  "check": "sourced",
+  "url": "https://psychclassics.yorku.ca/Maslow/motivation.htm",
+  "loc": "Introduction; II. The Basic Needs, the esteem needs"
+ },
+ {
+  "s": "adler",
+  "t": "maslow",
+  "rel": "influenced",
+  "basis": "Maslow credits Adler and his followers with stressing the need for esteem, and he names Adler among the sources of his theory.",
+  "check": "sourced",
+  "url": "https://psychclassics.yorku.ca/Maslow/motivation.htm",
+  "loc": "Introduction; II. The Basic Needs, the esteem needs"
+ },
+ {
+  "s": "adler",
+  "t": "frankl",
+  "rel": "influenced",
+  "basis": "Frankl attended the meetings of Adler's circle in Vienna as its youngest member. He was excluded in 1927 after he criticized central tenets of individual psychology.",
+  "check": "sourced",
+  "url": "https://www.viktorfrankl.org/biography.html",
+  "loc": "Entries for 1924 and 1927"
+ },
+ {
+  "s": "freud",
+  "t": "frankl",
+  "rel": "influenced",
+  "basis": "Frankl wrote to Freud as a schoolboy, and Freud had one of his manuscripts published. Frankl later built logotherapy on the basis of psychoanalysis and of Adler's individual psychology.",
+  "check": "sourced",
+  "url": "https://www.viktorfrankl.org/biography.html",
+  "loc": "Entry for 1918-1923; the basis is stated on the Institute's logotherapy page"
+ },
+ {
+  "s": "wertheimer",
+  "t": "maslow",
+  "rel": "influenced",
+  "basis": "Maslow says that his theory takes its holism from Wertheimer, Goldstein, and Gestalt psychology.",
+  "check": "sourced",
+  "url": "https://psychclassics.yorku.ca/Maslow/motivation.htm",
+  "loc": "Introduction"
+ },
+ {
+  "s": "titchener",
+  "t": "watson",
+  "rel": "argued",
+  "basis": "In 1914 Titchener answered Watson's manifesto. He accepted the study of behavior and denied that it could replace a psychology of experience.",
+  "check": "sourced",
+  "url": "https://psychclassics.yorku.ca/Titchener/watson.htm",
+  "loc": "On \"Psychology as the Behaviorist Views It\""
+ },
+ {
+  "s": "thorndike",
+  "t": "watson",
+  "rel": "influenced",
+  "basis": "Thorndike's animal experiments were among the results that persuaded Watson that behavior could give psychology the reliable findings that introspection had not.",
+  "check": "sourced",
+  "url": "https://iep.utm.edu/behaviorism/",
+  "loc": "John B. Watson: Early Behaviorism"
+ },
+ {
+  "s": "watson",
+  "t": "skinner",
+  "rel": "influenced",
+  "basis": "Skinner says that Bertrand Russell's articles on Watson's behaviorism started his interest in behavior, and that he took Watson seriously.",
+  "check": "sourced",
+  "url": "https://www.appstate.edu/~steelekm/classes/psy3214/Documents/Skinner1956.pdf",
+  "loc": "Opening reminiscences"
+ },
+ {
+  "s": "ebbinghaus",
+  "t": "tolman",
+  "rel": "influenced",
+  "basis": "Tolman opens his case for a new behaviorism by saying that introspection has looked less and less adequate since Ebbinghaus's experiments on memory.",
+  "check": "sourced",
+  "url": "https://psychclassics.yorku.ca/Tolman/formula.htm",
+  "loc": "Opening paragraphs"
+ },
+ {
+  "s": "lewin",
+  "t": "aristotle",
+  "rel": "argued",
+  "basis": "Lewin says that the psychology of his day still forms its concepts as Aristotle's physics did, and he asks it to follow Galileo.",
+  "check": "sourced",
+  "url": "https://archive.org/download/dli.ernet.234139/234139-A%20Dynamic%20Theory%20Of%20Personality_djvu.txt",
+  "loc": "Chapter I, The Conflict between Aristotelian and Galileian Modes of Thought"
+ },
+ {
+  "s": "bowlby",
+  "t": "freud",
+  "rel": "argued",
+  "basis": "Bowlby says that Freud held a form of the view that a baby values its mother because she meets its bodily needs. He replaces that view with inborn responses that bind child and mother.",
+  "check": "sourced",
+  "url": "https://psychology.psy.sunysb.edu/attachment/online/Bowlby_1958_childs%20tie.pdf",
+  "loc": "Review of theories and statement of the hypothesis"
+ },
+ {
+  "s": "bowlby",
+  "t": "harlow",
+  "rel": "influenced",
+  "basis": "Harlow names Bowlby as an exception among writers on love because Bowlby recognized a need for close contact besides hunger and thirst.",
+  "check": "sourced",
+  "url": "https://psychclassics.yorku.ca/Harlow/love.htm",
+  "loc": "Opening discussion of theories of affection"
+ },
+ {
+  "s": "erikson",
+  "t": "freud",
+  "rel": "argued",
+  "basis": "Erikson argued against Freud's stress on processes inside the mind and gave society an equal part with body and mind in development.",
+  "check": "sourced",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4797195/fullTextXML",
+  "loc": "Discussion of how societies shape the crises of adult development"
+ },
+ {
+  "s": "rogers",
+  "t": "freud",
+  "rel": "argued",
+  "basis": "In 1957 Rogers set his view of human nature as constructive and trustworthy against Freud's.",
+  "check": "sourced",
+  "url": "https://www.redalyc.org/pdf/3577/357733920017.pdf",
+  "loc": "Abstract and opening paragraphs (Portuguese translation)"
+ },
+ {
+  "s": "rogers",
+  "t": "skinner",
+  "rel": "argued",
+  "basis": "The two took part in a symposium, Some Issues Concerning the Control of Human Behavior, which the journal Science published in 1956.",
+  "check": "sourced",
+  "url": "https://cetapsrepository.letras.up.pt/id/cetaps/99184",
+  "loc": "Citation in the repository record"
+ },
+ {
+  "s": "bandura",
+  "t": "skinner",
+  "rel": "argued",
+  "basis": "Bandura and his coauthors say that imitation can produce new behavior without the step-by-step reinforcement that Skinner proposed.",
+  "check": "sourced",
+  "url": "https://psychclassics.yorku.ca/Bandura/bobo.htm",
+  "loc": "Discussion"
+ },
+ {
+  "s": "chomsky",
+  "t": "skinner",
+  "rel": "argued",
+  "basis": "Chomsky reviewed Skinner's Verbal Behavior in 1959 and rejected the thesis that outside stimuli and past reinforcement explain what people say.",
+  "check": "sourced",
+  "url": "https://chomsky.info/1967____/",
+  "loc": "Section I"
+ },
+ {
+  "s": "chomsky",
+  "t": "foucault",
+  "rel": "argued",
+  "basis": "The two debated human nature in 1971 under the title Human Nature: Justice versus Power. Foucault said that he mistrusted the notion of human nature on which Chomsky relied.",
+  "check": "sourced",
+  "url": "https://chomsky.info/1971xxxx/",
+  "loc": "Debate transcript"
+ },
+ {
+  "s": "piaget",
+  "t": "chomsky",
+  "rel": "argued",
+  "basis": "Piaget agrees with Chomsky that language rests on logic, and he doubts that reason is innate. He asks research on children to decide the matter.",
+  "check": "sourced",
+  "url": "https://www.marxists.org/reference/subject/philosophy/works/fr/piaget.htm",
+  "loc": "Genetic Epistemology, lecture 1, passage on Chomsky and the positivists"
+ },
+ {
+  "s": "vygotsky",
+  "t": "piaget",
+  "rel": "argued",
+  "basis": "Piaget thinks that a child's egocentric speech dies off. Vygotsky answers that it does useful work and turns into inner speech.",
+  "check": "sourced",
+  "url": "https://www.marxists.org/archive/vygotsky/works/words/ch02.htm",
+  "loc": "Chapter 2, sections on egocentric speech"
+ },
+ {
+  "s": "tversky",
+  "t": "kahneman",
+  "rel": "influenced",
+  "basis": "Kahneman says that the work for which he received the Nobel Prize was done jointly with Tversky during a long and close collaboration.",
+  "check": "sourced",
+  "url": "https://www.nobelprize.org/uploads/2018/06/kahnemann-lecture.pdf",
+  "loc": "Opening paragraph"
  }
 ]

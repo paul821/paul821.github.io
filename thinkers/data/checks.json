@@ -1,0 +1,274 @@
+{
+ "total": {
+  "dates": {
+   "sourced": 145,
+   "unverified": 3
+  },
+  "works": {
+   "sourced": 349,
+   "unverified": 1
+  },
+  "positions": {
+   "sourced": 547,
+   "unverified": 0
+  },
+  "links": {
+   "sourced": 224,
+   "unverified": 1
+  },
+  "ideas": {
+   "sourced": 133,
+   "unverified": 0
+  },
+  "terms": {
+   "sourced": 156,
+   "unverified": 0
+  },
+  "quotations": {
+   "sourced": 42,
+   "unverified": 0
+  }
+ },
+ "by_tradition": {
+  "ancient": {
+   "dates": {
+    "sourced": 11,
+    "unverified": 3
+   },
+   "works": {
+    "sourced": 25,
+    "unverified": 0
+   },
+   "positions": {
+    "sourced": 72,
+    "unverified": 0
+   },
+   "links": {
+    "sourced": 19,
+    "unverified": 0
+   },
+   "ideas": {
+    "sourced": 14,
+    "unverified": 0
+   },
+   "terms": {
+    "sourced": 3,
+    "unverified": 0
+   },
+   "quotations": {
+    "sourced": 2,
+    "unverified": 0
+   }
+  },
+  "asian": {
+   "dates": {
+    "sourced": 18,
+    "unverified": 0
+   },
+   "works": {
+    "sourced": 40,
+    "unverified": 0
+   },
+   "positions": {
+    "sourced": 55,
+    "unverified": 0
+   },
+   "links": {
+    "sourced": 23,
+    "unverified": 1
+   },
+   "ideas": {
+    "sourced": 18,
+    "unverified": 0
+   },
+   "terms": {
+    "sourced": 44,
+    "unverified": 0
+   },
+   "quotations": {
+    "sourced": 7,
+    "unverified": 0
+   }
+  },
+  "medieval": {
+   "dates": {
+    "sourced": 18,
+    "unverified": 0
+   },
+   "works": {
+    "sourced": 50,
+    "unverified": 0
+   },
+   "positions": {
+    "sourced": 84,
+    "unverified": 0
+   },
+   "links": {
+    "sourced": 30,
+    "unverified": 0
+   },
+   "ideas": {
+    "sourced": 18,
+    "unverified": 0
+   },
+   "terms": {
+    "sourced": 27,
+    "unverified": 0
+   },
+   "quotations": {
+    "sourced": 7,
+    "unverified": 0
+   }
+  },
+  "early-modern": {
+   "dates": {
+    "sourced": 17,
+    "unverified": 0
+   },
+   "works": {
+    "sourced": 38,
+    "unverified": 0
+   },
+   "positions": {
+    "sourced": 123,
+    "unverified": 0
+   },
+   "links": {
+    "sourced": 41,
+    "unverified": 0
+   },
+   "ideas": {
+    "sourced": 17,
+    "unverified": 0
+   },
+   "terms": {
+    "sourced": 2,
+    "unverified": 0
+   },
+   "quotations": {
+    "sourced": 2,
+    "unverified": 0
+   }
+  },
+  "nineteenth": {
+   "dates": {
+    "sourced": 14,
+    "unverified": 0
+   },
+   "works": {
+    "sourced": 35,
+    "unverified": 0
+   },
+   "positions": {
+    "sourced": 56,
+    "unverified": 0
+   },
+   "links": {
+    "sourced": 26,
+    "unverified": 0
+   },
+   "ideas": {
+    "sourced": 14,
+    "unverified": 0
+   },
+   "terms": {
+    "sourced": 9,
+    "unverified": 0
+   },
+   "quotations": {
+    "sourced": 12,
+    "unverified": 0
+   }
+  },
+  "analytic": {
+   "dates": {
+    "sourced": 15,
+    "unverified": 0
+   },
+   "works": {
+    "sourced": 41,
+    "unverified": 1
+   },
+   "positions": {
+    "sourced": 60,
+    "unverified": 0
+   },
+   "links": {
+    "sourced": 22,
+    "unverified": 0
+   },
+   "ideas": {
+    "sourced": 0,
+    "unverified": 0
+   },
+   "terms": {
+    "sourced": 1,
+    "unverified": 0
+   },
+   "quotations": {
+    "sourced": 1,
+    "unverified": 0
+   }
+  },
+  "continental": {
+   "dates": {
+    "sourced": 20,
+    "unverified": 0
+   },
+   "works": {
+    "sourced": 56,
+    "unverified": 0
+   },
+   "positions": {
+    "sourced": 49,
+    "unverified": 0
+   },
+   "links": {
+    "sourced": 37,
+    "unverified": 0
+   },
+   "ideas": {
+    "sourced": 20,
+    "unverified": 0
+   },
+   "terms": {
+    "sourced": 48,
+    "unverified": 0
+   },
+   "quotations": {
+    "sourced": 7,
+    "unverified": 0
+   }
+  },
+  "psychology": {
+   "dates": {
+    "sourced": 32,
+    "unverified": 0
+   },
+   "works": {
+    "sourced": 64,
+    "unverified": 0
+   },
+   "positions": {
+    "sourced": 48,
+    "unverified": 0
+   },
+   "links": {
+    "sourced": 26,
+    "unverified": 0
+   },
+   "ideas": {
+    "sourced": 32,
+    "unverified": 0
+   },
+   "terms": {
+    "sourced": 22,
+    "unverified": 0
+   },
+   "quotations": {
+    "sourced": 4,
+    "unverified": 0
+   }
+  }
+ }
+}

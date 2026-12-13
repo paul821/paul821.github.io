@@ -8,7 +8,7 @@
   const { S, I, R, OUT } = Sim;
   const RUNS = 200;
 
-  const DEFAULTS = { m: "sir", net: "ws", n: 300, k: 6, p: 0.05, b: 0.3, g: 0.3, f: 0.3, sm: "1", s: 1, st: null, B: 10, a: [] };
+  const DEFAULTS = { m: "sir", net: "ba", n: 300, k: 4, p: 0.05, b: 0.3, g: 0.3, f: 0.3, sm: "1", s: 1, st: null, B: 10, a: [] };
   let cfg, net, pos, run, timer = null, cmp = null, hist = null, histJob = 0, clickMode = "start", hover = -1;
 
   // ---------- address bar ----------
@@ -305,8 +305,8 @@
     const maxK = Math.max(...net.adj.map((a) => a.length));
     $("net-stats").textContent = `${net.n} nodes and ${net.links} links: ${fmt(net.meanK)} links per node on average, and ${maxK} at the most-connected node.`;
     $("net-hint").textContent = { er: "Every pair of nodes is linked with the same probability.",
-      ws: "A ring in which each node links to its nearest neighbours. A share p of the links is moved to random nodes, and each moved link is a shortcut across the ring.",
-      ba: "Nodes joined one at a time and preferred to link to nodes that already had many links, which produces a few hubs.",
+      ws: "A ring in which each node links to its nearest neighbours. A share p of the links is moved to random nodes, and each moved link is a shortcut across the ring. Real networks are rarely rings. Theorists use the ring because it shows exactly what each shortcut does.",
+      ba: "Nodes joined one at a time and preferred to link to nodes that already had many links, which produces a few hubs. Contact and friendship networks share this feature: a few people have many more links than most.",
       grid: "A square lattice. Each node links to the 4 nodes beside it, or to all 8 around it when k is 8 or more." }[cfg.net];
     $("start-hint").innerHTML = cfg.st === null
       ? `The seed chose node ${startNode(cfg.s, null)}, marked with a ring. Click a node to choose another.`

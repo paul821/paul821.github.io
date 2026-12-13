@@ -8,25 +8,35 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../site-chrome.css">
 </head>
 <body>
+<header class="site-mast"><div class="site-wrap">
+  <a class="site-brand" href="../index.html">Chanyeol Paul Kim</a>
+  <nav><a href="../profile.html">Profile</a><a href="../resume.html">Resume</a><a class="here" href="../works.html">Works</a><a href="../interests.html">Interests</a></nav>
+</div></header>
+
 <header class="top">
   <div class="brand">
     <h1>Color lab</h1>
-    <p class="sub">One color on three color wheels, the colors that go with it, and whether text in it can be read.</p>
+    <p class="sub">Pick one color and see how other colors relate to it. Use the answer for clothes or for a screen.</p>
+  </div>
+  <div class="modes" id="mode" role="group" aria-label="What you are doing">
+    <button type="button" data-v="outfit"><b>Style an outfit</b><span>Start from colors people wear, put two to four together, and read how they differ.</span></button>
+    <button type="button" data-v="screen"><b>Build a screen palette</b><span>Check whether text stands out enough from its background, save colors, and export them as CSS variables, the form in which a web page stores its colors.</span></button>
   </div>
   <div class="controls">
     <div class="seg" id="wheel" role="group" aria-label="Color wheel">
       <button type="button" data-v="ryb">Painter's wheel</button>
       <button type="button" data-v="hsl">Screen wheel</button>
-      <button type="button" data-v="ok">OKLCH</button>
+      <button type="button" data-v="ok">Perceptual wheel</button>
     </div>
     <label class="pick">Seen with
       <select id="vision">
         <option value="none">typical vision</option>
-        <option value="protan">protanopia (no red cones)</option>
-        <option value="deutan">deuteranopia (no green cones)</option>
-        <option value="tritan">tritanopia (no blue cones)</option>
+        <option value="protan">protanopia (red-sensitive cones missing)</option>
+        <option value="deutan">deuteranopia (green-sensitive cones missing)</option>
+        <option value="tritan">tritanopia (blue-sensitive cones missing)</option>
       </select></label>
   </div>
 </header>
@@ -34,7 +44,7 @@
 <main class="layout">
   <section class="stage">
     <div class="wheel-wrap">
-      <canvas id="canvas" width="560" height="560" tabindex="0" aria-label="Color wheel. Drag to choose a hue and a strength, or use the arrow keys."></canvas>
+      <canvas id="canvas" width="560" height="560" tabindex="0" aria-label="Color wheel. Drag to choose a hue and how vivid it is, or use the arrow keys."></canvas>
     </div>
     <p class="note" id="wheel-note"></p>
     <label class="row"><span>Lightness</span><output id="o-l"></output>
@@ -43,49 +53,107 @@
       <div class="chip" id="chip"></div>
       <div>
         <label class="hex">Hex code <input id="hex" size="8" maxlength="7" autocomplete="off" spellcheck="false"></label>
+        <p class="near" id="near"></p>
         <dl id="values"></dl>
       </div>
     </div>
   </section>
 
   <aside class="panel" aria-live="polite">
-    <h2>Harmonies on this wheel</h2>
+    <div data-part="outfit">
+      <h2>Wardrobe</h2>
+      <p class="note">Click a color to select it on the wheel. If a garment in the outfit below is outlined in blue, the click also puts the color on that garment. Each swatch shows the value that Wikipedia lists for the color name. Those values are screen colors, and several are more vivid than cloth sold under the same name, so treat a swatch as a starting point and adjust it on the wheel to match the garment you own. The four denim washes are this lab's own estimate, because the lab found no published values for denim. Each wash keeps the hue of indigo dye at a different lightness.</p>
+      <div id="wardrobe"></div>
+
+      <h2>Outfit</h2>
+      <p class="note">Choose two to four garments. Click a garment to outline it, then click a wardrobe color, or press "Use the wheel color" to give it the color selected on the wheel. The figure is a sketch. Its areas are a rough guide to how much of each color shows, and nobody measured them.</p>
+      <div class="outfit">
+        <div class="fig" id="fig" aria-hidden="true"></div>
+        <div class="slots">
+          <div id="slots"></div>
+          <div class="btns">
+            <button type="button" class="plain" id="usewheel">Use the wheel color</button>
+            <button type="button" class="plain" id="clearoutfit">Clear the outfit</button>
+          </div>
+        </div>
+      </div>
+
+      <h3>How these colors relate</h3>
+      <p class="note">Two colors can differ in three ways. Hue is the color family, such as red, green, or blue. Lightness is how close a color is to white. Vividness is how far a color is from grey. The lab reports each difference and says what is known about its effect.</p>
+      <p class="note" id="vision-note" hidden>The words and numbers describe the true colors. The swatches and the figure show them as seen with the vision chosen at the top of the page.</p>
+      <div id="relations"></div>
+      <details class="how">
+        <summary>How the lab measures this</summary>
+        <p>The lab converts each color to OKLCH, a way to describe a color with three numbers. Lightness runs from 0 (black) to 1 (white). Chroma measures vividness as the distance from grey, so a grey has a chroma of 0, and the most vivid color a standard screen shows has a chroma of about 0.32. Hue is the angle around the color wheel, from 0 to 360 degrees, so two hues can sit at most 180 degrees apart.</p>
+        <p>A lightness gap under 0.10 counts as small and a gap of 0.30 or more counts as large, which is a tenth and three tenths of the full range. Vividness uses the same two fractions of 0.34, the chroma at the rim of this lab's wheel, so a gap under 0.034 is small and a gap of 0.102 or more is large. A color with chroma under 0.034 counts as near grey, and the lab does not compare its hue with anything. These cut points are the lab's own choice. No study set them.</p>
+        <p>Hue gaps take their names from the combinations listed further down the page. Two colors within 15 degrees share a hue. From 15 to 45 degrees they are neighbours (the analogous combination, built on 30 degrees). From 105 to 135 they are a third of the wheel apart (the triad, 120). From 135 to 165 they are close to opposite (the split complement, 150). From 165 to 180 they are opposite (the complement). A gap from 45 to 105 degrees has no name.</p>
+        <p>The lab measures every hue gap on the perceptual wheel. The sources measured hue in other ways. Chevreul's color diagram follows the painter's model of red, yellow, and blue, and Schloss and Palmer counted steps between eight hues of the Munsell color system. A pair that this lab calls opposite can therefore sit somewhat off opposite in their terms, and the section "The complement on each wheel" shows how far the wheels disagree.</p>
+        <p>For scale, the CSS Color Module Level 4, the web standard that defines OKLCH for browsers, gives 0.02 as one just-noticeable difference in OKLCH.</p>
+      </details>
+
+      <h3>A color for the next garment</h3>
+      <div id="suggest"></div>
+      <p class="note">The contrast ratio, the number with "passes" and "fails", is under "Build a screen palette". It measures whether text stands out from its background on a screen, and it says nothing about clothes.</p>
+    </div>
+
+    <h2>What each combination does</h2>
     <p class="note" id="harm-note"></p>
     <div id="harmonies"></div>
+    <p class="note">The evidence has limits. Schloss and Palmer showed 48 people pairs of colored squares on a screen, one small square inside a larger one. Their ratings describe colored squares, and no source here shows that the ratings carry over to cloth on a body. The same authors report that single-color preferences explained only a small part of pair preferences, so a liked color does not guarantee a liked pair. Lines marked as convention come from design handbooks as Wikipedia summarizes them, and no source here tested them.</p>
 
     <h2>The complement on each wheel</h2>
-    <p class="note">"Opposite" depends on the wheel. A painter's opposite of red is green, a screen's is cyan, and OKLCH's is a teal that leans toward blue.</p>
+    <p class="note">"Opposite" depends on the wheel. On the painter's wheel the opposite of red is green, on the screen wheel it is cyan, and on the perceptual wheel it is a blue-green. The three wheels disagree because each one spaces the hues by a different rule. The traditional pairs of painters are red with green, blue with orange, and yellow with purple, which is the painter's wheel. Compare the three swatches and keep the one your eye prefers.</p>
     <div class="swatches" id="complements"></div>
 
-    <h2>Contrast</h2>
-    <div class="pair">
-      <label>Text <select id="fg"></select></label>
-      <label>Background <select id="bg"></select></label>
-    </div>
-    <div class="sample" id="sample"><p class="s-big">Large text reads like this.</p><p>Body text reads like this, at the size of a paragraph.</p></div>
-    <div id="verdict"></div>
+    <div data-part="screen">
+      <h2>For screens and slides: can this text be read?</h2>
+      <p class="note">The contrast ratio answers one question, which is whether text or a graphic stands out enough from its background on a screen or a projected slide. It compares the luminance of two colors, which is how bright each one is on a scale from 0 for black to 1 for white, and it reports the comparison as a ratio from 1 to 1 (the same brightness) up to 21 to 1 (black on white). A higher ratio means a wider gap in brightness between the letters and the background. The pass marks come from the Web Content Accessibility Guidelines 2.2, the accessibility standard of the World Wide Web Consortium, which states that it covers people with low vision among other groups. The ratio uses brightness alone, so a red and a green of equal brightness score 1 to 1. It does not judge whether two colors look good together, on a page or in an outfit.</p>
+      <div class="pair">
+        <label>Text <select id="fg"></select></label>
+        <label>Background <select id="bg"></select></label>
+      </div>
+      <div class="sample" id="sample"><p class="s-big">Large text reads like this.</p><p>Body text reads like this, at the size of a paragraph.</p></div>
+      <div id="verdict"></div>
 
-    <h2>Palette</h2>
-    <div class="swatches" id="palette"></div>
-    <div class="btns">
-      <button type="button" class="plain" id="add">Add the selected color</button>
-      <button type="button" class="plain" id="copycss">Copy as CSS variables</button>
-      <button type="button" class="plain" id="clear">Clear</button>
+      <h2>Palette</h2>
+      <div class="swatches" id="palette"></div>
+      <div class="btns">
+        <button type="button" class="plain" id="add">Add the selected color</button>
+        <button type="button" class="plain" id="copycss">Copy as CSS variables</button>
+        <button type="button" class="plain" id="clear">Clear</button>
+      </div>
+      <pre id="css"></pre>
     </div>
-    <pre id="css"></pre>
   </aside>
 </main>
 <div class="toast" id="toast" hidden></div>
 
 <footer class="foot">
-  <p>OKLCH follows Björn Ottosson's OKLab (2020), a space built so that equal steps look about equally large. Contrast
-  follows the Web Content Accessibility Guidelines 2.2. Color-blindness views use the matrices of Machado, Oliveira, and
-  Fernandes (2009) for a complete loss of one cone type. The painter's wheel describes pigment mixing and has no exact
-  formula, so the lab uses a common approximation: red, orange, yellow, green, blue, and violet at equal sixths. The
-  blank part of the OKLCH wheel holds colors that a standard screen cannot show.</p>
+  <h2>Sources</h2>
+  <ul>
+    <li>How colors change each other. Michel Eugène Chevreul published <i>De la loi du contraste simultané des couleurs</i> in 1839 and named the effect simultaneous contrast, which he defined as the tendency of a color to appear to shift toward the opposite of its neighbour, in hue and in darkness. Summary at <a href="https://en.wikipedia.org/wiki/Michel_Eug%C3%A8ne_Chevreul">Wikipedia, Michel Eugène Chevreul</a>. The step from that definition to "two opposites each look stronger" is this lab's inference. <a href="https://en.wikipedia.org/wiki/Complementary_colors">Wikipedia, Complementary colors</a> agrees with it in two places: it states that two highly chromatic complementary colors placed next to each other create a strong contrast, and it reports that the Impressionist painters held that orange placed next to blue made both colors brighter. The same page gives the traditional painter's pairs.</li>
+    <li>Which pairs people like. Karen Schloss and Stephen Palmer, "Aesthetic response to color combinations: preference, harmony, and similarity," <i>Attention, Perception, &amp; Psychophysics</i> 73 (2011), 551 to 571, <a href="https://doi.org/10.3758/s13414-010-0027-0">doi.org/10.3758/s13414-010-0027-0</a>. The lab read the open-access full text that <a href="https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3037488/fullTextXML">Europe PMC serves</a> (article PMC3037488). Forty-eight people rated pairs made from 32 colors, shown on a screen as a small square inside a larger one. Ratings of preference and of harmony were highest for pairs of the same hue and fell as the hue difference grew, and they did not rise for opposite hues. Preference for a pair rose with its lightness contrast. Pairs rated as harmonious were less saturated. A single color was liked more as its hue contrast with the background rose. The authors defined harmony as how strongly the two colors seem to belong together, whether or not the viewer likes the pair.</li>
+    <li>Conventions. The names and angles of the combinations, the term "near neutral" for a color without strong chromatic content, the complement used as an accent color, and the descriptions of the triad and the split complement come from <a href="https://en.wikipedia.org/wiki/Color_scheme">Wikipedia, Color scheme</a> and <a href="https://en.wikipedia.org/wiki/Harmony_(color)">Wikipedia, Harmony (color)</a>. Wikipedia marks several of those sentences as lacking a citation, and this page labels each one as a convention.</li>
+    <li>Contrast. <a href="https://www.w3.org/TR/WCAG22/">Web Content Accessibility Guidelines 2.2</a>, success criteria <a href="https://www.w3.org/TR/WCAG22/#contrast-minimum">1.4.3</a>, <a href="https://www.w3.org/TR/WCAG22/#contrast-enhanced">1.4.6</a>, and <a href="https://www.w3.org/TR/WCAG22/#non-text-contrast">1.4.11</a>, with the definitions of <a href="https://www.w3.org/TR/WCAG22/#dfn-contrast-ratio">contrast ratio</a>, <a href="https://www.w3.org/TR/WCAG22/#dfn-relative-luminance">relative luminance</a>, and <a href="https://www.w3.org/TR/WCAG22/#dfn-large-scale">large text</a>.</li>
+    <li>Wardrobe colors. Each value is the one Wikipedia lists for the color name. Hover over a swatch for its page. Light grey is the value that the Shades of gray page lists under silver, with the descriptive name light gray. Mint green and pale green share one value on the Shades of green page. The pages are <span id="src-list"></span>. The denim washes take their hue from the indigo dye value on the Navy blue page. <a href="https://en.wikipedia.org/wiki/Denim">Wikipedia, Denim</a> states that in the most common denim the dyed threads dominate the outer face of the cloth.</li>
+    <li>The just-noticeable difference of 0.02 in OKLCH comes from the <a href="https://www.w3.org/TR/css-color-4/#gamut-mapping">CSS Color Module Level 4</a>.</li>
+    <li>OKLCH is the hue-and-chroma form of OKLab, which Björn Ottosson published in 2020 as a color space designed to predict perceived lightness, chroma, and hue (<a href="https://bottosson.github.io/posts/oklab/">A perceptual color space for image processing</a>). The color-blindness views use the matrices that Machado, Oliveira, and Fernandes published in 2009, at the highest severity, which <a href="https://www.inf.ufrgs.br/~oliveira/pubs_files/CVD_Simulation/CVD_Simulation.html">their page</a> equates with dichromacy. The painter's wheel describes pigment mixing and has no exact formula, so the lab uses its own approximation, with red, orange, yellow, green, blue, and violet at equal sixths. The blank part of the perceptual wheel holds colors that a standard screen cannot show.</li>
+    <li>The lab fetched every source above on 12 December 2026.</li>
+  </ul>
 </footer>
 
 <script src="color.js"></script>
 <script src="app.js"></script>
+<footer class="site-foot"><div class="site-wrap">
+    <span>© 2026 Chanyeol Paul Kim</span>
+    <a href="mailto:cpkim0821@gmail.com">cpkim0821@gmail.com</a>
+    <span>
+    <a href="https://github.com/paul821" target="_blank" rel="noopener">GitHub</a> ·
+    <a href="https://www.linkedin.com/in/paul821/" target="_blank" rel="noopener">LinkedIn</a> ·
+    <a href="https://www.instagram.com/paulkcpaul/" target="_blank" rel="noopener">Instagram</a> ·
+    <a href="https://cpkim0821.substack.com" target="_blank" rel="noopener">Substack</a> ·
+    <a href="https://soundcloud.com/flower_from_mud" target="_blank" rel="noopener">SoundCloud</a>
+    </span>
+</div></footer>
 </body>
 </html>

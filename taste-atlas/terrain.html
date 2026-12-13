@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taste atlas: flavor terrain</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="terrain.css">
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+} }
+</script>
+<link rel="stylesheet" href="../site-chrome.css">
+</head>
+<body>
+<header class="site-mast"><div class="site-wrap">
+  <a class="site-brand" href="../index.html">Chanyeol Paul Kim</a>
+  <nav><a href="../profile.html">Profile</a><a href="../resume.html">Resume</a><a class="here" href="../works.html">Works</a><a href="../interests.html">Interests</a></nav>
+</div></header>
+
+<header class="top">
+  <div class="brand">
+    <h1>Taste atlas</h1>
+    <p class="sub" id="sub">A terrain of flavor. Items that taste alike stand close together.</p>
+  </div>
+  <div class="controls">
+    <nav class="views" aria-label="View"><a href="index.html">Glyphs</a><a href="fingerprints.html">Fingerprints</a><a href="terrain.html" class="on" aria-current="page">Terrain</a></nav>
+    <div class="seg" id="views" role="group" aria-label="View">
+      <button data-v="3d">Tilted</button>
+      <button data-v="flat">From above</button>
+    </div>
+    <label class="search"><span class="vh">Find an item by name</span>
+      <input id="search" list="names" placeholder="Find by name" autocomplete="off">
+      <datalist id="names"></datalist>
+    </label>
+  </div>
+</header>
+
+<main class="layout">
+  <section class="stage">
+    <div class="bar">
+      <div class="cats" id="cats" role="group" aria-label="Categories shown"></div>
+      <label>Height <select id="height"></select></label>
+      <button class="plain" id="reset">Reset view</button>
+    </div>
+    <div class="view" id="view">
+      <canvas id="gl" aria-label="Terrain of every item on the taste map"></canvas>
+      <div class="labels" id="labels" aria-hidden="true"></div>
+      <p class="msg" id="msg" hidden></p>
+    </div>
+    <div class="legend" id="legend"></div>
+    <p class="note" id="note"></p>
+  </section>
+  <aside class="card" id="card" aria-live="polite"></aside>
+</main>
+
+<footer class="foot" id="foot"></footer>
+
+<div id="tip" class="tip" hidden></div>
+<script type="module" src="terrain.js"></script>
+<script>
+// Carry the selected item to the other views.
+document.querySelectorAll(".views a").forEach(a => a.addEventListener("click", () => {
+  const i = new URLSearchParams(location.hash.slice(1)).get("i");
+  a.hash = i ? "i=" + i : "";
+}));
+</script>
+<footer class="site-foot"><div class="site-wrap">
+    <span>© 2026 Chanyeol Paul Kim</span>
+    <a href="mailto:cpkim0821@gmail.com">cpkim0821@gmail.com</a>
+    <span>
+    <a href="https://github.com/paul821" target="_blank" rel="noopener">GitHub</a> ·
+    <a href="https://www.linkedin.com/in/paul821/" target="_blank" rel="noopener">LinkedIn</a> ·
+    <a href="https://www.instagram.com/paulkcpaul/" target="_blank" rel="noopener">Instagram</a> ·
+    <a href="https://cpkim0821.substack.com" target="_blank" rel="noopener">Substack</a> ·
+    <a href="https://soundcloud.com/flower_from_mud" target="_blank" rel="noopener">SoundCloud</a>
+    </span>
+</div></footer>
+</body>
+</html>

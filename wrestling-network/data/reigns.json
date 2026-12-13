@@ -1,11 +1,14 @@
 {
- "built": "2026-12-07",
+ "built": "2026-12-13",
  "titles": [
   {
    "slug": "wwe-championship",
    "promo": "WWE",
+   "group": "WWE",
+   "tier": "world",
    "name": "WWE Championship",
    "page": "List of WWE Champions",
+   "source": "https://en.wikipedia.org/wiki/List_of_WWE_Champions",
    "was": "also the WWE World Heavyweight Championship (2016)",
    "reigns": [
     {
@@ -325,7 +328,7 @@
      ],
      "start": "2026-09-11",
      "end": null,
-     "days": 87,
+     "days": 93,
      "event": "SmackDown"
     }
    ]
@@ -333,8 +336,11 @@
   {
    "slug": "wwe-universal",
    "promo": "WWE",
+   "group": "WWE",
+   "tier": "world",
    "name": "Universal Championship",
    "page": "WWE Universal Championship",
+   "source": "https://en.wikipedia.org/wiki/WWE_Universal_Championship",
    "was": "",
    "reigns": [
     {
@@ -482,8 +488,11 @@
   {
    "slug": "wwe-world-heavyweight",
    "promo": "WWE",
+   "group": "WWE",
+   "tier": "world",
    "name": "World Heavyweight Championship",
    "page": "World Heavyweight Championship (WWE)",
+   "source": "https://en.wikipedia.org/wiki/World_Heavyweight_Championship_(WWE)",
    "was": "",
    "reigns": [
     {
@@ -583,7 +592,7 @@
      ],
      "start": "2026-04-19",
      "end": null,
-     "days": 232,
+     "days": 238,
      "event": "WrestleMania 42 Night 2"
     }
    ]
@@ -591,8 +600,11 @@
   {
    "slug": "wwe-intercontinental",
    "promo": "WWE",
+   "group": "WWE",
+   "tier": "secondary",
    "name": "Intercontinental Championship",
    "page": "List of WWE Intercontinental Champions",
+   "source": "https://en.wikipedia.org/wiki/List_of_WWE_Intercontinental_Champions",
    "was": "",
    "reigns": [
     {
@@ -617,7 +629,9 @@
     },
     {
      "holder": "Zack Ryder",
-     "ids": [],
+     "ids": [
+      "ryder"
+     ],
      "start": "2016-04-03",
      "end": "2016-04-04",
      "days": 1,
@@ -815,7 +829,9 @@
     },
     {
      "holder": "Jeff Hardy",
-     "ids": [],
+     "ids": [
+      "hardy"
+     ],
      "start": "2020-08-21",
      "end": "2020-09-27",
      "days": 37,
@@ -843,7 +859,9 @@
     },
     {
      "holder": "Apollo Crews",
-     "ids": [],
+     "ids": [
+      "crews"
+     ],
      "start": "2021-04-11",
      "end": "2021-08-13",
      "days": 124,
@@ -871,7 +889,9 @@
     },
     {
      "holder": "Ricochet",
-     "ids": [],
+     "ids": [
+      "ricochet"
+     ],
      "start": "2022-03-04",
      "end": "2022-06-10",
      "days": 98,
@@ -959,7 +979,9 @@
     },
     {
      "holder": "Penta",
-     "ids": [],
+     "ids": [
+      "penta"
+     ],
      "start": "2026-03-02",
      "end": "2026-08-02",
      "days": 153,
@@ -967,7 +989,9 @@
     },
     {
      "holder": "Chad Gable",
-     "ids": [],
+     "ids": [
+      "gable"
+     ],
      "start": "2026-08-02",
      "end": "2026-11-02",
      "days": 92,
@@ -975,10 +999,12 @@
     },
     {
      "holder": "Ethan Page",
-     "ids": [],
+     "ids": [
+      "ethanpage"
+     ],
      "start": "2026-11-02",
      "end": null,
-     "days": 35,
+     "days": 41,
      "event": "Raw"
     }
    ]
@@ -986,13 +1012,18 @@
   {
    "slug": "wwe-united-states",
    "promo": "WWE",
+   "group": "WWE",
+   "tier": "secondary",
    "name": "United States Championship",
    "page": "List of WWE United States Champions",
+   "source": "https://en.wikipedia.org/wiki/List_of_WWE_United_States_Champions",
    "was": "",
    "reigns": [
     {
      "holder": "Alberto Del Rio",
-     "ids": [],
+     "ids": [
+      "delrio"
+     ],
      "start": "2015-10-25",
      "end": "2016-01-11",
      "days": 78,
@@ -1000,7 +1031,9 @@
     },
     {
      "holder": "Kalisto",
-     "ids": [],
+     "ids": [
+      "kalisto"
+     ],
      "start": "2016-01-11",
      "end": "2016-01-12",
      "days": 1,
@@ -1008,7 +1041,9 @@
     },
     {
      "holder": "Alberto Del Rio",
-     "ids": [],
+     "ids": [
+      "delrio"
+     ],
      "start": "2016-01-12",
      "end": "2016-01-24",
      "days": 12,
@@ -1016,7 +1051,9 @@
     },
     {
      "holder": "Kalisto",
-     "ids": [],
+     "ids": [
+      "kalisto"
+     ],
      "start": "2016-01-24",
      "end": "2016-05-22",
      "days": 119,
@@ -1114,7 +1151,9 @@
     },
     {
      "holder": "Baron Corbin",
-     "ids": [],
+     "ids": [
+      "corbin"
+     ],
      "start": "2017-10-08",
      "end": "2017-12-17",
      "days": 70,
@@ -1132,7 +1171,9 @@
     },
     {
      "holder": "Bobby Roode",
-     "ids": [],
+     "ids": [
+      "roode"
+     ],
      "start": "2018-01-16",
      "end": "2018-03-11",
      "days": 54,
@@ -1160,7 +1201,9 @@
     },
     {
      "holder": "Jeff Hardy",
-     "ids": [],
+     "ids": [
+      "hardy"
+     ],
      "start": "2018-04-16",
      "end": "2018-07-15",
      "days": 90,
@@ -1198,7 +1241,9 @@
     },
     {
      "holder": "R-Truth",
-     "ids": [],
+     "ids": [
+      "truth"
+     ],
      "start": "2019-01-29",
      "end": "2019-03-05",
      "days": 35,
@@ -1236,7 +1281,9 @@
     },
     {
      "holder": "Ricochet",
-     "ids": [],
+     "ids": [
+      "ricochet"
+     ],
      "start": "2019-06-23",
      "end": "2019-07-14",
      "days": 21,
@@ -1264,7 +1311,9 @@
     },
     {
      "holder": "Andrade",
-     "ids": [],
+     "ids": [
+      "andrade"
+     ],
      "start": "2019-12-26",
      "end": "2020-05-25",
      "days": 151,
@@ -1272,7 +1321,9 @@
     },
     {
      "holder": "Apollo Crews",
-     "ids": [],
+     "ids": [
+      "crews"
+     ],
      "start": "2020-05-25",
      "end": "2020-08-30",
      "days": 97,
@@ -1330,7 +1381,9 @@
     },
     {
      "holder": "Theory",
-     "ids": [],
+     "ids": [
+      "theory"
+     ],
      "start": "2022-04-18",
      "end": "2022-07-02",
      "days": 75,
@@ -1358,7 +1411,9 @@
     },
     {
      "holder": "Austin Theory",
-     "ids": [],
+     "ids": [
+      "theory"
+     ],
      "start": "2022-11-26",
      "end": "2023-08-11",
      "days": 258,
@@ -1376,7 +1431,9 @@
     },
     {
      "holder": "Logan Paul",
-     "ids": [],
+     "ids": [
+      "logan"
+     ],
      "start": "2023-11-04",
      "end": "2024-08-03",
      "days": 273,
@@ -1384,7 +1441,9 @@
     },
     {
      "holder": "LA Knight",
-     "ids": [],
+     "ids": [
+      "knight"
+     ],
      "start": "2024-08-03",
      "end": "2024-11-30",
      "days": 119,
@@ -1402,7 +1461,9 @@
     },
     {
      "holder": "LA Knight",
-     "ids": [],
+     "ids": [
+      "knight"
+     ],
      "start": "2025-03-07",
      "end": "2025-04-19",
      "days": 43,
@@ -1440,7 +1501,9 @@
     },
     {
      "holder": "Ilja Dragunov",
-     "ids": [],
+     "ids": [
+      "dragunov"
+     ],
      "start": "2025-10-17",
      "end": "2025-12-19",
      "days": 63,
@@ -1448,7 +1511,9 @@
     },
     {
      "holder": "Carmelo Hayes",
-     "ids": [],
+     "ids": [
+      "hayes"
+     ],
      "start": "2025-12-19",
      "end": "2026-03-27",
      "days": 98,
@@ -1466,7 +1531,9 @@
     },
     {
      "holder": "Trick Williams",
-     "ids": [],
+     "ids": [
+      "trick"
+     ],
      "start": "2026-04-19",
      "end": "2026-08-02",
      "days": 105,
@@ -1474,7 +1541,9 @@
     },
     {
      "holder": "Baron Corbin",
-     "ids": [],
+     "ids": [
+      "corbin"
+     ],
      "start": "2026-08-02",
      "end": "2026-09-06",
      "days": 35,
@@ -1482,10 +1551,12 @@
     },
     {
      "holder": "Trick Williams",
-     "ids": [],
+     "ids": [
+      "trick"
+     ],
      "start": "2026-09-06",
      "end": null,
-     "days": 92,
+     "days": 98,
      "event": "Sunday Night's Main Event"
     }
    ]
@@ -1493,8 +1564,11 @@
   {
    "slug": "wwe-womens",
    "promo": "WWE",
+   "group": "WWE",
+   "tier": "world",
    "name": "WWE Women's Championship",
    "page": "List of WWE Women's Champions",
+   "source": "https://en.wikipedia.org/wiki/List_of_WWE_Women's_Champions",
    "was": "the Raw Women's Championship until 2023",
    "reigns": [
     {
@@ -1609,7 +1683,9 @@
     },
     {
      "holder": "Nia Jax",
-     "ids": [],
+     "ids": [
+      "nia"
+     ],
      "start": "2018-04-08",
      "end": "2018-06-17",
      "days": 70,
@@ -1697,7 +1773,9 @@
     },
     {
      "holder": "Nikki A.S.H.",
-     "ids": [],
+     "ids": [
+      "nikki"
+     ],
      "start": "2021-07-19",
      "end": "2021-08-21",
      "days": 33,
@@ -1775,7 +1853,9 @@
     },
     {
      "holder": "Nia Jax",
-     "ids": [],
+     "ids": [
+      "nia"
+     ],
      "start": "2024-08-03",
      "end": "2025-01-03",
      "days": 153,
@@ -1783,7 +1863,9 @@
     },
     {
      "holder": "Tiffany Stratton",
-     "ids": [],
+     "ids": [
+      "tiffany"
+     ],
      "start": "2025-01-03",
      "end": "2025-11-01",
      "days": 302,
@@ -1811,7 +1893,9 @@
     },
     {
      "holder": "Chelsea Green",
-     "ids": [],
+     "ids": [
+      "chelsea"
+     ],
      "start": "2026-08-02",
      "end": "2026-11-07",
      "days": 97,
@@ -1819,10 +1903,12 @@
     },
     {
      "holder": "Tiffany Stratton",
-     "ids": [],
+     "ids": [
+      "tiffany"
+     ],
      "start": "2026-11-07",
      "end": null,
-     "days": 30,
+     "days": 36,
      "event": "Crown Jewel"
     }
    ]
@@ -1830,8 +1916,11 @@
   {
    "slug": "wwe-womens-world",
    "promo": "WWE",
+   "group": "WWE",
+   "tier": "world",
    "name": "Women's World Championship",
    "page": "List of Women's World Champions (WWE)",
+   "source": "https://en.wikipedia.org/wiki/List_of_Women's_World_Champions_(WWE)",
    "was": "the SmackDown Women's Championship until 2023",
    "reigns": [
     {
@@ -1856,7 +1945,9 @@
     },
     {
      "holder": "Naomi",
-     "ids": [],
+     "ids": [
+      "naomi"
+     ],
      "start": "2017-02-12",
      "end": "2017-02-21",
      "days": 9,
@@ -1874,7 +1965,9 @@
     },
     {
      "holder": "Naomi",
-     "ids": [],
+     "ids": [
+      "naomi"
+     ],
      "start": "2017-04-02",
      "end": "2017-08-20",
      "days": 140,
@@ -1882,7 +1975,9 @@
     },
     {
      "holder": "Natalya",
-     "ids": [],
+     "ids": [
+      "natalya"
+     ],
      "start": "2017-08-20",
      "end": "2017-11-14",
      "days": 86,
@@ -1900,7 +1995,9 @@
     },
     {
      "holder": "Carmella",
-     "ids": [],
+     "ids": [
+      "carmella"
+     ],
      "start": "2018-04-10",
      "end": "2018-08-19",
      "days": 131,
@@ -2128,7 +2225,9 @@
     },
     {
      "holder": "Naomi",
-     "ids": [],
+     "ids": [
+      "naomi"
+     ],
      "start": "2025-07-13",
      "end": "2025-08-18",
      "days": 36,
@@ -2136,7 +2235,9 @@
     },
     {
      "holder": "Stephanie Vaquer",
-     "ids": [],
+     "ids": [
+      "vaquer"
+     ],
      "start": "2025-09-20",
      "end": "2026-04-18",
      "days": 210,
@@ -2154,7 +2255,9 @@
     },
     {
      "holder": "Stephanie Vaquer",
-     "ids": [],
+     "ids": [
+      "vaquer"
+     ],
      "start": "2026-09-12",
      "end": "2026-10-10",
      "days": 28,
@@ -2167,7 +2270,7 @@
      ],
      "start": "2026-10-10",
      "end": null,
-     "days": 58,
+     "days": 64,
      "event": "Money in the Bank"
     }
    ]
@@ -2175,8 +2278,11 @@
   {
    "slug": "wwe-world-tag",
    "promo": "WWE",
+   "group": "WWE",
+   "tier": "tag",
    "name": "World Tag Team Championship",
    "page": "List of World Tag Team Champions (WWE)",
+   "source": "https://en.wikipedia.org/wiki/List_of_World_Tag_Team_Champions_(WWE)",
    "was": "the Raw Tag Team Championship until 2024",
    "reigns": [
     {
@@ -2214,7 +2320,9 @@
     },
     {
      "holder": "The Hardy Boyz (Jeff Hardy and Matt Hardy)",
-     "ids": [],
+     "ids": [
+      "hardy"
+     ],
      "start": "2017-04-02",
      "end": "2017-06-04",
      "days": 63,
@@ -2296,7 +2404,10 @@
     },
     {
      "holder": "The B-Team (Bo Dallas and Curtis Axel)",
-     "ids": [],
+     "ids": [
+      "bodallas",
+      "axel"
+     ],
      "start": "2018-07-15",
      "end": "2018-09-03",
      "days": 50,
@@ -2326,7 +2437,9 @@
     },
     {
      "holder": "AOP (Akam and Rezar)",
-     "ids": [],
+     "ids": [
+      "aop"
+     ],
      "start": "2018-11-05",
      "end": "2018-12-10",
      "days": 35,
@@ -2334,7 +2447,10 @@
     },
     {
      "holder": "Bobby Roode and Chad Gable",
-     "ids": [],
+     "ids": [
+      "roode",
+      "gable"
+     ],
      "start": "2018-12-10",
      "end": "2019-02-11",
      "days": 63,
@@ -2352,7 +2468,9 @@
     },
     {
      "holder": "Curt Hawkins and Zack Ryder",
-     "ids": [],
+     "ids": [
+      "ryder"
+     ],
      "start": "2019-04-07",
      "end": "2019-06-10",
      "days": 64,
@@ -2392,7 +2510,8 @@
     {
      "holder": "Dolph Ziggler and Robert Roode",
      "ids": [
-      "ziggler"
+      "ziggler",
+      "roode"
      ],
      "start": "2019-09-15",
      "end": "2019-10-14",
@@ -2401,7 +2520,9 @@
     },
     {
      "holder": "The Viking Raiders (Erik and Ivar)",
-     "ids": [],
+     "ids": [
+      "raiders"
+     ],
      "start": "2019-10-14",
      "end": "2020-01-20",
      "days": 98,
@@ -2420,7 +2541,9 @@
     },
     {
      "holder": "The Street Profits (Montez Ford and Angelo Dawkins)",
-     "ids": [],
+     "ids": [
+      "profits"
+     ],
      "start": "2020-03-02",
      "end": "2020-10-12",
      "days": 224,
@@ -2482,7 +2605,9 @@
     },
     {
      "holder": "Alpha Academy (Chad Gable and Otis)",
-     "ids": [],
+     "ids": [
+      "gable"
+     ],
      "start": "2022-01-10",
      "end": "2022-03-07",
      "days": 56,
@@ -2557,7 +2682,8 @@
     {
      "holder": "Awesome Truth (The Miz and R-Truth)",
      "ids": [
-      "miz"
+      "miz",
+      "truth"
      ],
      "start": "2024-04-06",
      "end": "2024-06-24",
@@ -2576,7 +2702,9 @@
     },
     {
      "holder": "War Raiders (Erik and Ivar)",
-     "ids": [],
+     "ids": [
+      "raiders"
+     ],
      "start": "2024-12-16",
      "end": "2025-04-19",
      "days": 124,
@@ -2606,7 +2734,8 @@
     {
      "holder": "AJ Styles and Dragon Lee",
      "ids": [
-      "aj"
+      "aj",
+      "dragonlee"
      ],
      "start": "2025-10-20",
      "end": "2025-12-29",
@@ -2627,6 +2756,8 @@
     {
      "holder": "The Vision (Austin Theory and Logan Paul/Bron Breakker)",
      "ids": [
+      "theory",
+      "logan",
       "bron"
      ],
      "start": "2026-03-30",
@@ -2636,7 +2767,9 @@
     },
     {
      "holder": "The Street Profits (Montez Ford and Angelo Dawkins)",
-     "ids": [],
+     "ids": [
+      "profits"
+     ],
      "start": "2026-06-22",
      "end": "2026-07-06",
      "days": 14,
@@ -2645,6 +2778,7 @@
     {
      "holder": "The Vision (Bron Breakker and Austin Theory)",
      "ids": [
+      "theory",
       "bron"
      ],
      "start": "2026-07-06",
@@ -2654,10 +2788,13 @@
     },
     {
      "holder": "Penta and Je'Von Evans",
-     "ids": [],
+     "ids": [
+      "jevon",
+      "penta"
+     ],
      "start": "2026-11-07",
      "end": null,
-     "days": 30,
+     "days": 36,
      "event": "Crown Jewel"
     }
    ]
@@ -2665,13 +2802,19 @@
   {
    "slug": "wwe-tag",
    "promo": "WWE",
+   "group": "WWE",
+   "tier": "tag",
    "name": "WWE Tag Team Championship",
    "page": "List of WWE Tag Team Champions",
+   "source": "https://en.wikipedia.org/wiki/List_of_WWE_Tag_Team_Champions",
    "was": "the SmackDown Tag Team Championship until 2024",
    "reigns": [
     {
      "holder": "Heath Slater and Rhyno",
-     "ids": [],
+     "ids": [
+      "slater",
+      "rhyno"
+     ],
      "start": "2016-09-11",
      "end": "2016-12-04",
      "days": 84,
@@ -2691,7 +2834,9 @@
     },
     {
      "holder": "American Alpha (Chad Gable and Jason Jordan)",
-     "ids": [],
+     "ids": [
+      "gable"
+     ],
      "start": "2016-12-27",
      "end": "2017-03-21",
      "days": 84,
@@ -2811,7 +2956,9 @@
     },
     {
      "holder": "The Hardy Boyz (Jeff Hardy and Matt Hardy)",
-     "ids": [],
+     "ids": [
+      "hardy"
+     ],
      "start": "2019-04-09",
      "end": "2019-04-30",
      "days": 21,
@@ -2907,7 +3054,9 @@
     },
     {
      "holder": "The Street Profits (Angelo Dawkins and Montez Ford)",
-     "ids": [],
+     "ids": [
+      "profits"
+     ],
      "start": "2020-10-12",
      "end": "2021-01-08",
      "days": 88,
@@ -2916,7 +3065,8 @@
     {
      "holder": "Dolph Ziggler and Robert Roode",
      "ids": [
-      "ziggler"
+      "ziggler",
+      "roode"
      ],
      "start": "2021-01-08",
      "end": "2021-05-16",
@@ -2991,7 +3141,10 @@
     },
     {
      "holder": "A-Town Down Under (Austin Theory and Grayson Waller)",
-     "ids": [],
+     "ids": [
+      "theory",
+      "waller"
+     ],
      "start": "2024-04-06",
      "end": "2024-07-05",
      "days": 90,
@@ -2999,7 +3152,10 @@
     },
     {
      "holder": "#DIY (Johnny Gargano and Tommaso Ciampa)",
-     "ids": [],
+     "ids": [
+      "gargano",
+      "ciampa"
+     ],
      "start": "2024-07-05",
      "end": "2024-08-02",
      "days": 28,
@@ -3018,7 +3174,9 @@
     },
     {
      "holder": "Motor City Machine Guns (Alex Shelley and Chris Sabin)",
-     "ids": [],
+     "ids": [
+      "mcmg"
+     ],
      "start": "2024-10-25",
      "end": "2024-12-06",
      "days": 42,
@@ -3026,7 +3184,10 @@
     },
     {
      "holder": "#DIY (Johnny Gargano and Tommaso Ciampa)",
-     "ids": [],
+     "ids": [
+      "gargano",
+      "ciampa"
+     ],
      "start": "2024-12-06",
      "end": "2025-03-14",
      "days": 98,
@@ -3034,7 +3195,9 @@
     },
     {
      "holder": "The Street Profits (Angelo Dawkins and Montez Ford)",
-     "ids": [],
+     "ids": [
+      "profits"
+     ],
      "start": "2025-03-14",
      "end": "2025-07-11",
      "days": 119,
@@ -3042,7 +3205,10 @@
     },
     {
      "holder": "The Wyatt Sicks (Dexter Lumis and Joe Gacy)",
-     "ids": [],
+     "ids": [
+      "lumis",
+      "gacy"
+     ],
      "start": "2025-07-11",
      "end": "2026-01-23",
      "days": 196,
@@ -3062,7 +3228,8 @@
     {
      "holder": "Damian Priest and R-Truth",
      "ids": [
-      "priest"
+      "priest",
+      "truth"
      ],
      "start": "2026-03-20",
      "end": "2026-08-14",
@@ -3076,7 +3243,7 @@
      ],
      "start": "2026-08-14",
      "end": null,
-     "days": 115,
+     "days": 121,
      "event": "SmackDown"
     }
    ]
@@ -3084,8 +3251,11 @@
   {
    "slug": "wwe-womens-tag",
    "promo": "WWE",
+   "group": "WWE",
+   "tier": "tag",
    "name": "WWE Women's Tag Team Championship",
    "page": "List of WWE Women's Tag Team Champions",
+   "source": "https://en.wikipedia.org/wiki/List_of_WWE_Women's_Tag_Team_Champions",
    "was": "",
    "reigns": [
     {
@@ -3101,7 +3271,9 @@
     },
     {
      "holder": "The IIconics (Billie Kay and Peyton Royce)",
-     "ids": [],
+     "ids": [
+      "iiconics"
+     ],
      "start": "2019-04-07",
      "end": "2019-08-05",
      "days": 120,
@@ -3110,7 +3282,8 @@
     {
      "holder": "Alexa Bliss and Nikki Cross",
      "ids": [
-      "alexa"
+      "alexa",
+      "nikki"
      ],
      "start": "2019-08-05",
      "end": "2019-10-06",
@@ -3120,7 +3293,8 @@
     {
      "holder": "The Kabuki Warriors (Asuka and Kairi Sane)",
      "ids": [
-      "asuka"
+      "asuka",
+      "kairi"
      ],
      "start": "2019-10-06",
      "end": "2020-05-26",
@@ -3140,7 +3314,10 @@
     },
     {
      "holder": "Nia Jax and Shayna Baszler",
-     "ids": [],
+     "ids": [
+      "nia",
+      "shayna"
+     ],
      "start": "2020-08-30",
      "end": "2020-12-20",
      "days": 112,
@@ -3159,7 +3336,10 @@
     },
     {
      "holder": "Nia Jax and Shayna Baszler",
-     "ids": [],
+     "ids": [
+      "nia",
+      "shayna"
+     ],
      "start": "2021-01-31",
      "end": "2021-05-14",
      "days": 103,
@@ -3167,7 +3347,9 @@
     },
     {
      "holder": "Natalya and Tamina",
-     "ids": [],
+     "ids": [
+      "natalya"
+     ],
      "start": "2021-05-14",
      "end": "2021-09-20",
      "days": 129,
@@ -3176,7 +3358,8 @@
     {
      "holder": "Nikki A.S.H. and Rhea Ripley",
      "ids": [
-      "rhea"
+      "rhea",
+      "nikki"
      ],
      "start": "2021-09-20",
      "end": "2021-11-22",
@@ -3185,7 +3368,9 @@
     },
     {
      "holder": "Carmella and Queen Zelina",
-     "ids": [],
+     "ids": [
+      "carmella"
+     ],
      "start": "2021-11-22",
      "end": "2022-04-03",
      "days": 132,
@@ -3194,7 +3379,8 @@
     {
      "holder": "Naomi and Sasha Banks",
      "ids": [
-      "mercedes"
+      "mercedes",
+      "naomi"
      ],
      "start": "2022-04-03",
      "end": "2022-05-20",
@@ -3203,7 +3389,9 @@
     },
     {
      "holder": "Aliyah and Raquel Rodriguez",
-     "ids": [],
+     "ids": [
+      "raquel"
+     ],
      "start": "2022-08-29",
      "end": "2022-09-12",
      "days": 14,
@@ -3253,7 +3441,8 @@
     {
      "holder": "Liv Morgan and Raquel Rodriguez",
      "ids": [
-      "liv"
+      "liv",
+      "raquel"
      ],
      "start": "2023-04-10",
      "end": "2023-05-19",
@@ -3263,7 +3452,8 @@
     {
      "holder": "Ronda Rousey and Shayna Baszler",
      "ids": [
-      "ronda"
+      "ronda",
+      "shayna"
      ],
      "start": "2023-05-29",
      "end": "2023-07-01",
@@ -3273,7 +3463,8 @@
     {
      "holder": "Liv Morgan and Raquel Rodriguez",
      "ids": [
-      "liv"
+      "liv",
+      "raquel"
      ],
      "start": "2023-07-01",
      "end": "2023-07-17",
@@ -3282,7 +3473,9 @@
     },
     {
      "holder": "Chelsea Green and Sonya Deville/Piper Niven",
-     "ids": [],
+     "ids": [
+      "chelsea"
+     ],
      "start": "2023-07-17",
      "end": "2023-12-18",
      "days": 154,
@@ -3290,7 +3483,9 @@
     },
     {
      "holder": "Katana Chance and Kayden Carter",
-     "ids": [],
+     "ids": [
+      "kckc"
+     ],
      "start": "2023-12-18",
      "end": "2024-01-26",
      "days": 39,
@@ -3299,7 +3494,8 @@
     {
      "holder": "The Kabuki Warriors (Asuka and Kairi Sane)",
      "ids": [
-      "asuka"
+      "asuka",
+      "kairi"
      ],
      "start": "2024-01-26",
      "end": "2024-05-04",
@@ -3319,7 +3515,10 @@
     },
     {
      "holder": "The Unholy Union (Alba Fyre and Isla Dawn)",
-     "ids": [],
+     "ids": [
+      "alba",
+      "isla"
+     ],
      "start": "2024-06-15",
      "end": "2024-08-31",
      "days": 77,
@@ -3329,7 +3528,8 @@
      "holder": "Bianca Belair and Jade Cargill/Naomi",
      "ids": [
       "bianca",
-      "jade"
+      "jade",
+      "naomi"
      ],
      "start": "2024-08-31",
      "end": "2025-02-24",
@@ -3339,7 +3539,8 @@
     {
      "holder": "Liv Morgan and Raquel Rodriguez",
      "ids": [
-      "liv"
+      "liv",
+      "raquel"
      ],
      "start": "2025-02-24",
      "end": "2025-04-20",
@@ -3349,7 +3550,8 @@
     {
      "holder": "Becky Lynch and Lyra Valkyria",
      "ids": [
-      "becky"
+      "becky",
+      "lyra"
      ],
      "start": "2025-04-20",
      "end": "2025-04-21",
@@ -3359,7 +3561,8 @@
     {
      "holder": "Liv Morgan and Raquel Rodriguez",
      "ids": [
-      "liv"
+      "liv",
+      "raquel"
      ],
      "start": "2025-04-21",
      "end": "2025-06-30",
@@ -3368,7 +3571,10 @@
     },
     {
      "holder": "The Judgment Day (Raquel Rodriguez and Roxanne Perez)",
-     "ids": [],
+     "ids": [
+      "raquel",
+      "roxanne"
+     ],
      "start": "2025-06-30",
      "end": "2025-08-02",
      "days": 33,
@@ -3388,7 +3594,8 @@
     {
      "holder": "The Kabuki Warriors (Asuka and Kairi Sane)",
      "ids": [
-      "asuka"
+      "asuka",
+      "kairi"
      ],
      "start": "2025-11-10",
      "end": "2026-01-05",
@@ -3408,7 +3615,9 @@
     },
     {
      "holder": "The Irresistible Forces (Nia Jax and Lash Legend)",
-     "ids": [],
+     "ids": [
+      "nia"
+     ],
      "start": "2026-02-27",
      "end": "2026-04-18",
      "days": 50,
@@ -3426,7 +3635,10 @@
     },
     {
      "holder": "Fatal Influence (Fallon Henley and Lainey Reid)",
-     "ids": [],
+     "ids": [
+      "henley",
+      "lainey"
+     ],
      "start": "2026-07-18",
      "end": "2026-10-09",
      "days": 83,
@@ -3435,7 +3647,8 @@
     {
      "holder": "Alexa Bliss and Tatum Paxley",
      "ids": [
-      "alexa"
+      "alexa",
+      "paxley"
      ],
      "start": "2026-10-09",
      "end": "2026-10-23",
@@ -3444,7 +3657,10 @@
     },
     {
      "holder": "Michin and B-Fab",
-     "ids": [],
+     "ids": [
+      "michin",
+      "bfab"
+     ],
      "start": "2026-10-23",
      "end": "2026-11-23",
      "days": 31,
@@ -3453,20 +3669,1429 @@
     {
      "holder": "Alexa Bliss and Tatum Paxley",
      "ids": [
-      "alexa"
+      "alexa",
+      "paxley"
      ],
      "start": "2026-11-23",
      "end": null,
-     "days": 14,
+     "days": 20,
      "event": "SmackDown"
+    }
+   ]
+  },
+  {
+   "slug": "nxt-championship",
+   "promo": "WWE",
+   "group": "NXT",
+   "tier": "world",
+   "name": "NXT Championship",
+   "page": "List of NXT Champions",
+   "source": "https://en.wikipedia.org/wiki/List_of_NXT_Champions",
+   "was": "",
+   "reigns": [
+    {
+     "holder": "Finn Bálor",
+     "ids": [
+      "balor"
+     ],
+     "start": "2015-07-04",
+     "end": "2016-04-21",
+     "days": 292,
+     "event": "The Beast in the East"
+    },
+    {
+     "holder": "Samoa Joe",
+     "ids": [
+      "joe"
+     ],
+     "start": "2016-04-21",
+     "end": "2016-08-20",
+     "days": 121,
+     "event": "NXT Live"
+    },
+    {
+     "holder": "Shinsuke Nakamura",
+     "ids": [
+      "nakamura"
+     ],
+     "start": "2016-08-20",
+     "end": "2016-11-19",
+     "days": 91,
+     "event": "TakeOver: Brooklyn II"
+    },
+    {
+     "holder": "Samoa Joe",
+     "ids": [
+      "joe"
+     ],
+     "start": "2016-11-19",
+     "end": "2016-12-03",
+     "days": 14,
+     "event": "TakeOver: Toronto"
+    },
+    {
+     "holder": "Shinsuke Nakamura",
+     "ids": [
+      "nakamura"
+     ],
+     "start": "2016-12-03",
+     "end": "2017-01-28",
+     "days": 56,
+     "event": "NXT"
+    },
+    {
+     "holder": "Bobby Roode",
+     "ids": [
+      "roode"
+     ],
+     "start": "2017-01-28",
+     "end": "2017-08-19",
+     "days": 203,
+     "event": "TakeOver: San Antonio"
+    },
+    {
+     "holder": "Drew McIntyre",
+     "ids": [
+      "drew"
+     ],
+     "start": "2017-08-19",
+     "end": "2017-11-18",
+     "days": 91,
+     "event": "TakeOver: Brooklyn III"
+    },
+    {
+     "holder": "Andrade \"Cien\" Almas",
+     "ids": [
+      "andrade"
+     ],
+     "start": "2017-11-18",
+     "end": "2018-04-07",
+     "days": 140,
+     "event": "TakeOver: WarGames"
+    },
+    {
+     "holder": "Aleister Black",
+     "ids": [
+      "black"
+     ],
+     "start": "2018-04-07",
+     "end": "2018-07-18",
+     "days": 102,
+     "event": "TakeOver: New Orleans"
+    },
+    {
+     "holder": "Tommaso Ciampa",
+     "ids": [
+      "ciampa"
+     ],
+     "start": "2018-07-18",
+     "end": "2019-03-13",
+     "days": 238,
+     "event": "NXT"
+    },
+    {
+     "holder": "Johnny Gargano",
+     "ids": [
+      "gargano"
+     ],
+     "start": "2019-04-05",
+     "end": "2019-06-01",
+     "days": 57,
+     "event": "TakeOver: New York"
+    },
+    {
+     "holder": "Adam Cole",
+     "ids": [
+      "cole"
+     ],
+     "start": "2019-06-01",
+     "end": "2020-07-01",
+     "days": 396,
+     "event": "TakeOver: XXV"
+    },
+    {
+     "holder": "Keith Lee",
+     "ids": [
+      "lee"
+     ],
+     "start": "2020-07-01",
+     "end": "2020-08-22",
+     "days": 52,
+     "event": "NXT: The Great American Bash Night 2"
+    },
+    {
+     "holder": "Karrion Kross",
+     "ids": [
+      "kross"
+     ],
+     "start": "2020-08-22",
+     "end": "2020-08-26",
+     "days": 4,
+     "event": "TakeOver XXX"
+    },
+    {
+     "holder": "Finn Bálor",
+     "ids": [
+      "balor"
+     ],
+     "start": "2020-09-08",
+     "end": "2021-04-08",
+     "days": 212,
+     "event": "NXT: Super Tuesday II"
+    },
+    {
+     "holder": "Karrion Kross",
+     "ids": [
+      "kross"
+     ],
+     "start": "2021-04-08",
+     "end": "2021-08-22",
+     "days": 136,
+     "event": "TakeOver: Stand & Deliver Night 2"
+    },
+    {
+     "holder": "Samoa Joe",
+     "ids": [
+      "joe"
+     ],
+     "start": "2021-08-22",
+     "end": "2021-09-12",
+     "days": 21,
+     "event": "TakeOver 36"
+    },
+    {
+     "holder": "Tommaso Ciampa",
+     "ids": [
+      "ciampa"
+     ],
+     "start": "2021-09-14",
+     "end": "2022-01-04",
+     "days": 112,
+     "event": "NXT 2.0"
+    },
+    {
+     "holder": "Bron Breakker",
+     "ids": [
+      "bron"
+     ],
+     "start": "2022-01-04",
+     "end": "2022-03-08",
+     "days": 63,
+     "event": "NXT 2.0: New Year's Evil"
+    },
+    {
+     "holder": "Dolph Ziggler",
+     "ids": [
+      "ziggler"
+     ],
+     "start": "2022-03-08",
+     "end": "2022-04-04",
+     "days": 27,
+     "event": "NXT 2.0: Roadblock"
+    },
+    {
+     "holder": "Bron Breakker",
+     "ids": [
+      "bron"
+     ],
+     "start": "2022-04-04",
+     "end": "2023-04-01",
+     "days": 362,
+     "event": "Raw"
+    },
+    {
+     "holder": "Carmelo Hayes",
+     "ids": [
+      "hayes"
+     ],
+     "start": "2023-04-01",
+     "end": "2023-09-30",
+     "days": 182,
+     "event": "Stand & Deliver"
+    },
+    {
+     "holder": "Ilja Dragunov",
+     "ids": [
+      "dragunov"
+     ],
+     "start": "2023-09-30",
+     "end": "2024-04-23",
+     "days": 206,
+     "event": "No Mercy"
+    },
+    {
+     "holder": "Trick Williams",
+     "ids": [
+      "trick"
+     ],
+     "start": "2024-04-23",
+     "end": "2024-07-07",
+     "days": 75,
+     "event": "NXT: Spring Breakin' Night 1"
+    },
+    {
+     "holder": "Ethan Page",
+     "ids": [
+      "ethanpage"
+     ],
+     "start": "2024-07-07",
+     "end": "2024-10-01",
+     "days": 86,
+     "event": "Heatwave"
+    },
+    {
+     "holder": "Trick Williams",
+     "ids": [
+      "trick"
+     ],
+     "start": "2024-10-01",
+     "end": "2025-01-07",
+     "days": 98,
+     "event": "NXT's debut on The CW"
+    },
+    {
+     "holder": "Oba Femi",
+     "ids": [
+      "oba"
+     ],
+     "start": "2025-01-07",
+     "end": "2025-09-27",
+     "days": 263,
+     "event": "NXT: New Year's Evil"
+    },
+    {
+     "holder": "Ricky Saints",
+     "ids": [
+      "starks"
+     ],
+     "start": "2025-09-27",
+     "end": "2025-12-06",
+     "days": 70,
+     "event": "No Mercy"
+    },
+    {
+     "holder": "Oba Femi",
+     "ids": [
+      "oba"
+     ],
+     "start": "2025-12-06",
+     "end": "2026-01-06",
+     "days": 31,
+     "event": "Deadline"
+    },
+    {
+     "holder": "Joe Hendry",
+     "ids": [
+      "hendry"
+     ],
+     "start": "2026-02-03",
+     "end": "2026-04-04",
+     "days": 60,
+     "event": "NXT"
+    },
+    {
+     "holder": "Tony D'Angelo",
+     "ids": [
+      "dangelo"
+     ],
+     "start": "2026-04-04",
+     "end": "2026-08-30",
+     "days": 148,
+     "event": "Stand & Deliver"
+    },
+    {
+     "holder": "Grayson Waller",
+     "ids": [
+      "waller"
+     ],
+     "start": "2026-08-30",
+     "end": null,
+     "days": 105,
+     "event": "Heatwave"
+    }
+   ]
+  },
+  {
+   "slug": "nxt-womens",
+   "promo": "WWE",
+   "group": "NXT",
+   "tier": "world",
+   "name": "NXT Women's Championship",
+   "page": "List of NXT Women's Champions",
+   "source": "https://en.wikipedia.org/wiki/List_of_NXT_Women's_Champions",
+   "was": "",
+   "reigns": [
+    {
+     "holder": "Bayley",
+     "ids": [
+      "bayley"
+     ],
+     "start": "2015-08-22",
+     "end": "2016-04-01",
+     "days": 223,
+     "event": "TakeOver: Brooklyn"
+    },
+    {
+     "holder": "Asuka",
+     "ids": [
+      "asuka"
+     ],
+     "start": "2016-04-01",
+     "end": "2017-08-24",
+     "days": 510,
+     "event": "TakeOver: Dallas"
+    },
+    {
+     "holder": "Ember Moon",
+     "ids": [
+      "embermoon"
+     ],
+     "start": "2017-11-18",
+     "end": "2018-04-07",
+     "days": 140,
+     "event": "TakeOver: WarGames"
+    },
+    {
+     "holder": "Shayna Baszler",
+     "ids": [
+      "shayna"
+     ],
+     "start": "2018-04-07",
+     "end": "2018-08-18",
+     "days": 133,
+     "event": "TakeOver: New Orleans"
+    },
+    {
+     "holder": "Kairi Sane",
+     "ids": [
+      "kairi"
+     ],
+     "start": "2018-08-18",
+     "end": "2018-10-28",
+     "days": 71,
+     "event": "TakeOver: Brooklyn 4"
+    },
+    {
+     "holder": "Shayna Baszler",
+     "ids": [
+      "shayna"
+     ],
+     "start": "2018-10-28",
+     "end": "2019-12-18",
+     "days": 416,
+     "event": "Evolution"
+    },
+    {
+     "holder": "Rhea Ripley",
+     "ids": [
+      "rhea"
+     ],
+     "start": "2019-12-18",
+     "end": "2020-06-07",
+     "days": 172,
+     "event": "NXT"
+    },
+    {
+     "holder": "Io Shirai",
+     "ids": [
+      "iyo"
+     ],
+     "start": "2020-06-07",
+     "end": "2021-04-07",
+     "days": 304,
+     "event": "TakeOver: In Your House"
+    },
+    {
+     "holder": "Raquel González",
+     "ids": [
+      "raquel"
+     ],
+     "start": "2021-04-07",
+     "end": "2021-10-26",
+     "days": 202,
+     "event": "TakeOver: Stand & Deliver Night 1"
+    },
+    {
+     "holder": "Mandy Rose",
+     "ids": [
+      "mandy"
+     ],
+     "start": "2021-10-26",
+     "end": "2022-12-13",
+     "days": 413,
+     "event": "NXT 2.0: Halloween Havoc"
+    },
+    {
+     "holder": "Roxanne Perez",
+     "ids": [
+      "roxanne"
+     ],
+     "start": "2022-12-13",
+     "end": "2023-04-01",
+     "days": 109,
+     "event": "NXT"
+    },
+    {
+     "holder": "Indi Hartwell",
+     "ids": [
+      "indi"
+     ],
+     "start": "2023-04-01",
+     "end": "2023-05-02",
+     "days": 31,
+     "event": "Stand & Deliver"
+    },
+    {
+     "holder": "Tiffany Stratton",
+     "ids": [
+      "tiffany"
+     ],
+     "start": "2023-05-28",
+     "end": "2023-09-12",
+     "days": 107,
+     "event": "Battleground"
+    },
+    {
+     "holder": "Becky Lynch",
+     "ids": [
+      "becky"
+     ],
+     "start": "2023-09-12",
+     "end": "2023-10-24",
+     "days": 42,
+     "event": "NXT"
+    },
+    {
+     "holder": "Lyra Valkyria",
+     "ids": [
+      "lyra"
+     ],
+     "start": "2023-10-24",
+     "end": "2024-04-06",
+     "days": 165,
+     "event": "NXT: Halloween Havoc Night 1"
+    },
+    {
+     "holder": "Roxanne Perez",
+     "ids": [
+      "roxanne"
+     ],
+     "start": "2024-04-06",
+     "end": "2025-01-07",
+     "days": 276,
+     "event": "Stand & Deliver"
+    },
+    {
+     "holder": "Giulia",
+     "ids": [
+      "giulia"
+     ],
+     "start": "2025-01-07",
+     "end": "2025-03-11",
+     "days": 63,
+     "event": "NXT: New Year's Evil"
+    },
+    {
+     "holder": "Stephanie Vaquer",
+     "ids": [
+      "vaquer"
+     ],
+     "start": "2025-03-11",
+     "end": "2025-05-27",
+     "days": 77,
+     "event": "NXT: Roadblock"
+    },
+    {
+     "holder": "Jacy Jayne",
+     "ids": [
+      "jacy"
+     ],
+     "start": "2025-05-27",
+     "end": "2025-10-25",
+     "days": 151,
+     "event": "NXT"
+    },
+    {
+     "holder": "Tatum Paxley",
+     "ids": [
+      "paxley"
+     ],
+     "start": "2025-10-25",
+     "end": "2025-11-18",
+     "days": 24,
+     "event": "Halloween Havoc"
+    },
+    {
+     "holder": "Jacy Jayne",
+     "ids": [
+      "jacy"
+     ],
+     "start": "2025-11-18",
+     "end": "2026-04-04",
+     "days": 137,
+     "event": "NXT: Gold Rush Night 1"
+    },
+    {
+     "holder": "Lola Vice",
+     "ids": [
+      "lola"
+     ],
+     "start": "2026-04-04",
+     "end": "2026-06-28",
+     "days": 85,
+     "event": "Stand & Deliver"
+    },
+    {
+     "holder": "Kendal Grey",
+     "ids": [
+      "kendal"
+     ],
+     "start": "2026-06-28",
+     "end": "2026-08-30",
+     "days": 63,
+     "event": "The Great American Bash"
+    },
+    {
+     "holder": "Kelani Jordan",
+     "ids": [
+      "kelani"
+     ],
+     "start": "2026-08-30",
+     "end": null,
+     "days": 105,
+     "event": "Heatwave"
+    }
+   ]
+  },
+  {
+   "slug": "nxt-north-american",
+   "promo": "WWE",
+   "group": "NXT",
+   "tier": "secondary",
+   "name": "NXT North American Championship",
+   "page": "List of NXT North American Champions",
+   "source": "https://en.wikipedia.org/wiki/List_of_NXT_North_American_Champions",
+   "was": "",
+   "reigns": [
+    {
+     "holder": "Adam Cole",
+     "ids": [
+      "cole"
+     ],
+     "start": "2018-04-07",
+     "end": "2018-08-18",
+     "days": 133,
+     "event": "TakeOver: New Orleans"
+    },
+    {
+     "holder": "Ricochet",
+     "ids": [
+      "ricochet"
+     ],
+     "start": "2018-08-18",
+     "end": "2019-01-26",
+     "days": 161,
+     "event": "TakeOver: Brooklyn 4"
+    },
+    {
+     "holder": "Johnny Gargano",
+     "ids": [
+      "gargano"
+     ],
+     "start": "2019-01-26",
+     "end": "2019-01-30",
+     "days": 4,
+     "event": "TakeOver: Phoenix"
+    },
+    {
+     "holder": "Velveteen Dream",
+     "ids": [
+      "dream"
+     ],
+     "start": "2019-01-30",
+     "end": "2019-09-18",
+     "days": 231,
+     "event": "NXT"
+    },
+    {
+     "holder": "Roderick Strong",
+     "ids": [
+      "strong"
+     ],
+     "start": "2019-09-18",
+     "end": "2020-01-22",
+     "days": 126,
+     "event": "NXT"
+    },
+    {
+     "holder": "Keith Lee",
+     "ids": [
+      "lee"
+     ],
+     "start": "2020-01-22",
+     "end": "2020-07-15",
+     "days": 175,
+     "event": "NXT"
+    },
+    {
+     "holder": "Damian Priest",
+     "ids": [
+      "priest"
+     ],
+     "start": "2020-08-22",
+     "end": "2020-10-28",
+     "days": 67,
+     "event": "TakeOver XXX"
+    },
+    {
+     "holder": "Johnny Gargano",
+     "ids": [
+      "gargano"
+     ],
+     "start": "2020-10-28",
+     "end": "2020-11-11",
+     "days": 14,
+     "event": "NXT: Halloween Havoc"
+    },
+    {
+     "holder": "Leon Ruff",
+     "ids": [
+      "ruff"
+     ],
+     "start": "2020-11-11",
+     "end": "2020-12-06",
+     "days": 25,
+     "event": "NXT"
+    },
+    {
+     "holder": "Johnny Gargano",
+     "ids": [
+      "gargano"
+     ],
+     "start": "2020-12-06",
+     "end": "2021-05-18",
+     "days": 163,
+     "event": "TakeOver: WarGames"
+    },
+    {
+     "holder": "Bronson Reed",
+     "ids": [
+      "reed"
+     ],
+     "start": "2021-05-18",
+     "end": "2021-06-29",
+     "days": 42,
+     "event": "NXT"
+    },
+    {
+     "holder": "Isaiah \"Swerve\" Scott",
+     "ids": [
+      "swerve"
+     ],
+     "start": "2021-06-29",
+     "end": "2021-10-12",
+     "days": 105,
+     "event": "NXT"
+    },
+    {
+     "holder": "Carmelo Hayes",
+     "ids": [
+      "hayes"
+     ],
+     "start": "2021-10-12",
+     "end": "2022-04-02",
+     "days": 172,
+     "event": "NXT"
+    },
+    {
+     "holder": "Cameron Grimes",
+     "ids": [
+      "grimes"
+     ],
+     "start": "2022-04-02",
+     "end": "2022-06-04",
+     "days": 63,
+     "event": "Stand & Deliver"
+    },
+    {
+     "holder": "Carmelo Hayes",
+     "ids": [
+      "hayes"
+     ],
+     "start": "2022-06-04",
+     "end": "2022-09-13",
+     "days": 101,
+     "event": "In Your House"
+    },
+    {
+     "holder": "Solo Sikoa",
+     "ids": [
+      "solo"
+     ],
+     "start": "2022-09-13",
+     "end": "2022-09-20",
+     "days": 7,
+     "event": "NXT 2.0: One Year Anniversary Show"
+    },
+    {
+     "holder": "Wes Lee",
+     "ids": [
+      "wes"
+     ],
+     "start": "2022-10-22",
+     "end": "2023-07-18",
+     "days": 269,
+     "event": "Halloween Havoc"
+    },
+    {
+     "holder": "Dominik Mysterio",
+     "ids": [
+      "dominik"
+     ],
+     "start": "2023-07-18",
+     "end": "2023-09-30",
+     "days": 74,
+     "event": "NXT"
+    },
+    {
+     "holder": "Trick Williams",
+     "ids": [
+      "trick"
+     ],
+     "start": "2023-09-30",
+     "end": "2023-10-03",
+     "days": 3,
+     "event": "No Mercy"
+    },
+    {
+     "holder": "Dominik Mysterio",
+     "ids": [
+      "dominik"
+     ],
+     "start": "2023-10-03",
+     "end": "2023-12-09",
+     "days": 67,
+     "event": "NXT"
+    },
+    {
+     "holder": "Dragon Lee",
+     "ids": [
+      "dragonlee"
+     ],
+     "start": "2023-12-09",
+     "end": "2024-01-09",
+     "days": 31,
+     "event": "Deadline"
+    },
+    {
+     "holder": "Oba Femi",
+     "ids": [
+      "oba"
+     ],
+     "start": "2024-01-09",
+     "end": "2024-10-08",
+     "days": 273,
+     "event": "NXT"
+    },
+    {
+     "holder": "Tony D'Angelo",
+     "ids": [
+      "dangelo"
+     ],
+     "start": "2024-10-08",
+     "end": "2025-03-04",
+     "days": 147,
+     "event": "NXT"
+    },
+    {
+     "holder": "Shawn Spears",
+     "ids": [
+      "spears"
+     ],
+     "start": "2025-03-04",
+     "end": "2025-04-01",
+     "days": 28,
+     "event": "NXT"
+    },
+    {
+     "holder": "Ricky Saints",
+     "ids": [
+      "starks"
+     ],
+     "start": "2025-04-01",
+     "end": "2025-05-27",
+     "days": 56,
+     "event": "NXT"
+    },
+    {
+     "holder": "Ethan Page",
+     "ids": [
+      "ethanpage"
+     ],
+     "start": "2025-05-27",
+     "end": "2026-02-24",
+     "days": 273,
+     "event": "NXT"
+    },
+    {
+     "holder": "Myles Borne",
+     "ids": [
+      "borne"
+     ],
+     "start": "2026-02-24",
+     "end": "2026-08-30",
+     "days": 187,
+     "event": "NXT"
+    },
+    {
+     "holder": "Jackson Drake",
+     "ids": [
+      "jacksondrake"
+     ],
+     "start": "2026-08-30",
+     "end": null,
+     "days": 105,
+     "event": "Heatwave"
+    }
+   ]
+  },
+  {
+   "slug": "nxt-womens-north-american",
+   "promo": "WWE",
+   "group": "NXT",
+   "tier": "secondary",
+   "name": "NXT Women's North American Championship",
+   "page": "NXT Women's North American Championship",
+   "source": "https://en.wikipedia.org/wiki/NXT_Women's_North_American_Championship",
+   "was": "",
+   "reigns": [
+    {
+     "holder": "Kelani Jordan",
+     "ids": [
+      "kelani"
+     ],
+     "start": "2024-06-09",
+     "end": "2024-10-27",
+     "days": 140,
+     "event": "Battleground"
+    },
+    {
+     "holder": "Fallon Henley",
+     "ids": [
+      "henley"
+     ],
+     "start": "2024-10-27",
+     "end": "2025-02-15",
+     "days": 111,
+     "event": "Halloween Havoc"
+    },
+    {
+     "holder": "Stephanie Vaquer",
+     "ids": [
+      "vaquer"
+     ],
+     "start": "2025-02-15",
+     "end": "2025-04-01",
+     "days": 45,
+     "event": "Vengeance Day"
+    },
+    {
+     "holder": "Sol Ruca",
+     "ids": [
+      "ruca"
+     ],
+     "start": "2025-04-19",
+     "end": "2025-10-25",
+     "days": 189,
+     "event": "Stand & Deliver"
+    },
+    {
+     "holder": "Blake Monroe",
+     "ids": [
+      "mariah"
+     ],
+     "start": "2025-10-25",
+     "end": "2025-12-16",
+     "days": 52,
+     "event": "Halloween Havoc"
+    },
+    {
+     "holder": "Thea Hail",
+     "ids": [
+      "thea"
+     ],
+     "start": "2025-12-16",
+     "end": "2026-01-06",
+     "days": 21,
+     "event": "NXT"
+    },
+    {
+     "holder": "Izzi Dame",
+     "ids": [
+      "izzi"
+     ],
+     "start": "2026-01-06",
+     "end": "2026-03-07",
+     "days": 60,
+     "event": "NXT: New Year's Evil"
+    },
+    {
+     "holder": "Tatum Paxley",
+     "ids": [
+      "paxley"
+     ],
+     "start": "2026-03-07",
+     "end": "2026-06-09",
+     "days": 94,
+     "event": "Vengeance Day"
+    },
+    {
+     "holder": "Zaria",
+     "ids": [
+      "zaria"
+     ],
+     "start": "2026-06-09",
+     "end": "2026-11-24",
+     "days": 168,
+     "event": "NXT"
+    },
+    {
+     "holder": "Izzi Dame",
+     "ids": [
+      "izzi"
+     ],
+     "start": "2026-11-24",
+     "end": null,
+     "days": 19,
+     "event": "NXT"
+    }
+   ]
+  },
+  {
+   "slug": "nxt-tag",
+   "promo": "WWE",
+   "group": "NXT",
+   "tier": "tag",
+   "name": "NXT Tag Team Championship",
+   "page": "List of NXT Tag Team Champions",
+   "source": "https://en.wikipedia.org/wiki/List_of_NXT_Tag_Team_Champions",
+   "was": "",
+   "reigns": [
+    {
+     "holder": "Dash and Dawson/The Revival (Dash Wilder and Scott Dawson)",
+     "ids": [
+      "ftr"
+     ],
+     "start": "2015-10-22",
+     "end": "2016-04-01",
+     "days": 162,
+     "event": "NXT"
+    },
+    {
+     "holder": "American Alpha (Chad Gable and Jason Jordan)",
+     "ids": [
+      "gable"
+     ],
+     "start": "2016-04-01",
+     "end": "2016-06-08",
+     "days": 68,
+     "event": "TakeOver: Dallas"
+    },
+    {
+     "holder": "The Revival (Dash Wilder and Scott Dawson)",
+     "ids": [
+      "ftr"
+     ],
+     "start": "2016-06-08",
+     "end": "2016-11-19",
+     "days": 164,
+     "event": "TakeOver: The End"
+    },
+    {
+     "holder": "#DIY (Johnny Gargano and Tommaso Ciampa)",
+     "ids": [
+      "gargano",
+      "ciampa"
+     ],
+     "start": "2016-11-19",
+     "end": "2017-01-28",
+     "days": 70,
+     "event": "TakeOver: Toronto"
+    },
+    {
+     "holder": "Authors of Pain (Akam and Rezar)",
+     "ids": [
+      "aop"
+     ],
+     "start": "2017-01-28",
+     "end": "2017-08-19",
+     "days": 203,
+     "event": "TakeOver: San Antonio"
+    },
+    {
+     "holder": "Sanity (Eric Young and Alexander Wolfe)",
+     "ids": [
+      "ericyoung",
+      "wolfe"
+     ],
+     "start": "2017-08-19",
+     "end": "2017-11-29",
+     "days": 102,
+     "event": "TakeOver: Brooklyn III"
+    },
+    {
+     "holder": "The Undisputed Era (Kyle O'Reilly and Bobby Fish/Adam Cole/Roderick Strong)",
+     "ids": [
+      "strong",
+      "fish",
+      "cole",
+      "oreilly"
+     ],
+     "start": "2017-11-29",
+     "end": "2018-06-19",
+     "days": 202,
+     "event": "NXT"
+    },
+    {
+     "holder": "Moustache Mountain (Tyler Bate and Trent Seven)",
+     "ids": [
+      "bate",
+      "seven"
+     ],
+     "start": "2018-06-19",
+     "end": "2018-06-21",
+     "days": 2,
+     "event": "United Kingdom Championship Tournament"
+    },
+    {
+     "holder": "The Undisputed Era (Kyle O'Reilly and Roderick Strong)",
+     "ids": [
+      "strong",
+      "oreilly"
+     ],
+     "start": "2018-06-21",
+     "end": "2019-01-26",
+     "days": 219,
+     "event": "NXT"
+    },
+    {
+     "holder": "War Raiders/The Viking Experience/The Viking Raiders (Hanson/Ivar and Rowe/Erik)",
+     "ids": [
+      "raiders"
+     ],
+     "start": "2019-01-26",
+     "end": "2019-05-01",
+     "days": 95,
+     "event": "TakeOver: Phoenix"
+    },
+    {
+     "holder": "The Street Profits (Montez Ford and Angelo Dawkins)",
+     "ids": [
+      "profits"
+     ],
+     "start": "2019-06-01",
+     "end": "2019-08-15",
+     "days": 75,
+     "event": "TakeOver: XXV"
+    },
+    {
+     "holder": "The Undisputed Era (Bobby Fish and Kyle O'Reilly)",
+     "ids": [
+      "fish",
+      "oreilly"
+     ],
+     "start": "2019-08-15",
+     "end": "2020-02-16",
+     "days": 185,
+     "event": "NXT"
+    },
+    {
+     "holder": "The BroserWeights (Matt Riddle and Pete Dunne)",
+     "ids": [
+      "riddle"
+     ],
+     "start": "2020-02-16",
+     "end": "2020-05-13",
+     "days": 87,
+     "event": "TakeOver: Portland"
+    },
+    {
+     "holder": "Imperium (Fabian Aichner and Marcel Barthel)",
+     "ids": [
+      "vinci",
+      "kaiser"
+     ],
+     "start": "2020-05-13",
+     "end": "2020-08-26",
+     "days": 105,
+     "event": "NXT"
+    },
+    {
+     "holder": "Breezango (Tyler Breeze and Fandango)",
+     "ids": [
+      "breezango"
+     ],
+     "start": "2020-08-26",
+     "end": "2020-10-21",
+     "days": 56,
+     "event": "NXT"
+    },
+    {
+     "holder": "Oney Lorcan and Danny Burch",
+     "ids": [
+      "lorcan",
+      "burch"
+     ],
+     "start": "2020-10-21",
+     "end": "2021-03-23",
+     "days": 153,
+     "event": "NXT"
+    },
+    {
+     "holder": "MSK (Wes Lee and Nash Carter)",
+     "ids": [
+      "wes",
+      "nashcarter"
+     ],
+     "start": "2021-04-07",
+     "end": "2021-10-26",
+     "days": 202,
+     "event": "TakeOver: Stand & Deliver Night 1"
+    },
+    {
+     "holder": "Imperium (Fabian Aichner and Marcel Barthel)",
+     "ids": [
+      "vinci",
+      "kaiser"
+     ],
+     "start": "2021-10-26",
+     "end": "2022-04-02",
+     "days": 158,
+     "event": "NXT 2.0: Halloween Havoc"
+    },
+    {
+     "holder": "MSK (Wes Lee and Nash Carter)",
+     "ids": [
+      "wes",
+      "nashcarter"
+     ],
+     "start": "2022-04-02",
+     "end": "2022-04-08",
+     "days": 6,
+     "event": "Stand & Deliver"
+    },
+    {
+     "holder": "Pretty Deadly (Elton Prince and Kit Wilson)",
+     "ids": [
+      "prettydeadly"
+     ],
+     "start": "2022-04-12",
+     "end": "2022-06-04",
+     "days": 53,
+     "event": "NXT 2.0"
+    },
+    {
+     "holder": "Creed Brothers (Brutus Creed and Julius Creed)",
+     "ids": [
+      "creeds"
+     ],
+     "start": "2022-06-04",
+     "end": "2022-09-04",
+     "days": 92,
+     "event": "In Your House"
+    },
+    {
+     "holder": "Pretty Deadly (Elton Prince and Kit Wilson)",
+     "ids": [
+      "prettydeadly"
+     ],
+     "start": "2022-09-04",
+     "end": "2022-12-10",
+     "days": 97,
+     "event": "Worlds Collide"
+    },
+    {
+     "holder": "The New Day (Kofi Kingston and Xavier Woods)",
+     "ids": [
+      "kofi",
+      "woods"
+     ],
+     "start": "2022-12-10",
+     "end": "2023-02-04",
+     "days": 56,
+     "event": "Deadline"
+    },
+    {
+     "holder": "Gallus (Mark Coffey and Wolfgang)",
+     "ids": [
+      "gallus"
+     ],
+     "start": "2023-02-04",
+     "end": "2023-07-30",
+     "days": 176,
+     "event": "Vengeance Day"
+    },
+    {
+     "holder": "Tony D'Angelo and Channing \"Stacks\" Lorenzo",
+     "ids": [
+      "dangelo",
+      "stacks"
+     ],
+     "start": "2023-07-30",
+     "end": "2023-10-24",
+     "days": 86,
+     "event": "The Great American Bash"
+    },
+    {
+     "holder": "Chase University (Andre Chase and Duke Hudson)",
+     "ids": [
+      "chase",
+      "hudson"
+     ],
+     "start": "2023-10-24",
+     "end": "2023-11-14",
+     "days": 21,
+     "event": "NXT: Halloween Havoc Week 1"
+    },
+    {
+     "holder": "Tony D'Angelo and Channing \"Stacks\" Lorenzo",
+     "ids": [
+      "dangelo",
+      "stacks"
+     ],
+     "start": "2023-11-14",
+     "end": "2024-02-13",
+     "days": 91,
+     "event": "NXT"
+    },
+    {
+     "holder": "Bron Breakker and Baron Corbin",
+     "ids": [
+      "corbin",
+      "bron"
+     ],
+     "start": "2024-02-13",
+     "end": "2024-04-09",
+     "days": 56,
+     "event": "NXT"
+    },
+    {
+     "holder": "Nathan Frazer and Axiom",
+     "ids": [
+      "frazer",
+      "axiom"
+     ],
+     "start": "2024-04-09",
+     "end": "2024-08-13",
+     "days": 126,
+     "event": "NXT"
+    },
+    {
+     "holder": "Chase University (Andre Chase and Ridge Holland)",
+     "ids": [
+      "chase",
+      "holland"
+     ],
+     "start": "2024-08-13",
+     "end": "2024-09-01",
+     "days": 19,
+     "event": "NXT"
+    },
+    {
+     "holder": "Nathan Frazer and Axiom",
+     "ids": [
+      "frazer",
+      "axiom"
+     ],
+     "start": "2024-09-01",
+     "end": "2025-04-19",
+     "days": 230,
+     "event": "No Mercy"
+    },
+    {
+     "holder": "Hank and Tank (Hank Walker and Tank Ledger)",
+     "ids": [
+      "hanktank"
+     ],
+     "start": "2025-04-19",
+     "end": "2025-08-24",
+     "days": 127,
+     "event": "Stand & Deliver"
+    },
+    {
+     "holder": "DarkState (Dion Lennox and Osiris Griffin)",
+     "ids": [
+      "lennox",
+      "osiris"
+     ],
+     "start": "2025-08-24",
+     "end": "2025-10-07",
+     "days": 44,
+     "event": "Heatwave"
+    },
+    {
+     "holder": "The Hardy Boyz (Matt Hardy and Jeff Hardy)",
+     "ids": [
+      "hardy"
+     ],
+     "start": "2025-10-07",
+     "end": "2025-10-25",
+     "days": 18,
+     "event": "NXT vs. TNA Showdown"
+    },
+    {
+     "holder": "DarkState (Osiris Griffin and Dion Lennox/Saquon Shugars)",
+     "ids": [
+      "lennox",
+      "osiris",
+      "shugars"
+     ],
+     "start": "2025-10-25",
+     "end": "2026-02-24",
+     "days": 122,
+     "event": "Halloween Havoc"
+    },
+    {
+     "holder": "The Vanity Project (Brad Baylor and Ricky Smokes)",
+     "ids": [
+      "vanity"
+     ],
+     "start": "2026-02-24",
+     "end": "2026-08-04",
+     "days": 161,
+     "event": "NXT"
+    },
+    {
+     "holder": "Myles Borne and Tavion Heights",
+     "ids": [
+      "borne",
+      "heights"
+     ],
+     "start": "2026-08-04",
+     "end": "2026-08-30",
+     "days": 26,
+     "event": "NXT"
+    },
+    {
+     "holder": "The Vanity Project (Brad Baylor and Ricky Smokes)",
+     "ids": [
+      "vanity"
+     ],
+     "start": "2026-08-30",
+     "end": null,
+     "days": 105,
+     "event": "Heatwave"
     }
    ]
   },
   {
    "slug": "aew-world",
    "promo": "AEW",
+   "group": "AEW",
+   "tier": "world",
    "name": "AEW World Championship",
    "page": "List of AEW World Champions",
+   "source": "https://en.wikipedia.org/wiki/List_of_AEW_World_Champions",
    "was": "",
    "reigns": [
     {
@@ -3684,13 +5309,18 @@
   {
    "slug": "aew-womens-world",
    "promo": "AEW",
+   "group": "AEW",
+   "tier": "world",
    "name": "AEW Women's World Championship",
    "page": "List of AEW Women's World Champions",
+   "source": "https://en.wikipedia.org/wiki/List_of_AEW_Women's_World_Champions",
    "was": "",
    "reigns": [
     {
      "holder": "Riho",
-     "ids": [],
+     "ids": [
+      "riho"
+     ],
      "start": "2019-10-02",
      "end": "2020-02-12",
      "days": 133,
@@ -3698,7 +5328,9 @@
     },
     {
      "holder": "Nyla Rose",
-     "ids": [],
+     "ids": [
+      "nyla"
+     ],
      "start": "2020-02-12",
      "end": "2020-05-23",
      "days": 101,
@@ -3706,7 +5338,9 @@
     },
     {
      "holder": "Hikaru Shida",
-     "ids": [],
+     "ids": [
+      "shida"
+     ],
      "start": "2020-05-23",
      "end": "2021-05-30",
      "days": 372,
@@ -3744,7 +5378,9 @@
     },
     {
      "holder": "Jamie Hayter",
-     "ids": [],
+     "ids": [
+      "hayter"
+     ],
      "start": "2022-11-19",
      "end": "2023-05-28",
      "days": 190,
@@ -3762,7 +5398,9 @@
     },
     {
      "holder": "Hikaru Shida",
-     "ids": [],
+     "ids": [
+      "shida"
+     ],
      "start": "2023-08-02",
      "end": "2023-08-27",
      "days": 25,
@@ -3780,7 +5418,9 @@
     },
     {
      "holder": "Hikaru Shida",
-     "ids": [],
+     "ids": [
+      "shida"
+     ],
      "start": "2023-10-10",
      "end": "2023-11-18",
      "days": 39,
@@ -3828,7 +5468,9 @@
     },
     {
      "holder": "Thekla",
-     "ids": [],
+     "ids": [
+      "thekla"
+     ],
      "start": "2026-02-11",
      "end": "2026-07-26",
      "days": 165,
@@ -3851,7 +5493,7 @@
      ],
      "start": "2026-08-30",
      "end": null,
-     "days": 99,
+     "days": 105,
      "event": "All In"
     }
    ]
@@ -3859,8 +5501,11 @@
   {
    "slug": "aew-tnt",
    "promo": "AEW",
+   "group": "AEW",
+   "tier": "secondary",
    "name": "TNT Championship",
    "page": "List of AEW TNT Champions",
+   "source": "https://en.wikipedia.org/wiki/List_of_AEW_TNT_Champions",
    "was": "",
    "reigns": [
     {
@@ -3955,7 +5600,9 @@
     },
     {
      "holder": "Scorpio Sky",
-     "ids": [],
+     "ids": [
+      "scorpio"
+     ],
      "start": "2022-03-09",
      "end": "2022-04-15",
      "days": 37,
@@ -3973,7 +5620,9 @@
     },
     {
      "holder": "Scorpio Sky",
-     "ids": [],
+     "ids": [
+      "scorpio"
+     ],
      "start": "2022-04-27",
      "end": "2022-07-06",
      "days": 70,
@@ -4031,7 +5680,9 @@
     },
     {
      "holder": "Powerhouse Hobbs",
-     "ids": [],
+     "ids": [
+      "hobbs"
+     ],
      "start": "2023-03-08",
      "end": "2023-04-19",
      "days": 42,
@@ -4109,7 +5760,9 @@
     },
     {
      "holder": "Daniel Garcia",
-     "ids": [],
+     "ids": [
+      "garcia"
+     ],
      "start": "2024-11-23",
      "end": "2025-04-06",
      "days": 134,
@@ -4127,7 +5780,9 @@
     },
     {
      "holder": "Dustin Rhodes",
-     "ids": [],
+     "ids": [
+      "dustin"
+     ],
      "start": "2025-07-12",
      "end": "2025-07-31",
      "days": 19,
@@ -4145,7 +5800,9 @@
     },
     {
      "holder": "Mark Briscoe",
-     "ids": [],
+     "ids": [
+      "briscoe"
+     ],
      "start": "2025-11-22",
      "end": "2026-01-31",
      "days": 70,
@@ -4153,7 +5810,9 @@
     },
     {
      "holder": "Tommaso Ciampa",
-     "ids": [],
+     "ids": [
+      "ciampa"
+     ],
      "start": "2026-01-31",
      "end": "2026-02-11",
      "days": 11,
@@ -4171,7 +5830,9 @@
     },
     {
      "holder": "Kevin Knight",
-     "ids": [],
+     "ids": [
+      "kevinknight"
+     ],
      "start": "2026-04-12",
      "end": "2026-08-30",
      "days": 140,
@@ -4184,7 +5845,7 @@
      ],
      "start": "2026-08-30",
      "end": null,
-     "days": 99,
+     "days": 105,
      "event": "All In"
     }
    ]
@@ -4192,8 +5853,11 @@
   {
    "slug": "aew-tbs",
    "promo": "AEW",
+   "group": "AEW",
+   "tier": "secondary",
    "name": "TBS Championship",
    "page": "AEW TBS Championship",
+   "source": "https://en.wikipedia.org/wiki/AEW_TBS_Championship",
    "was": "",
    "reigns": [
     {
@@ -4218,7 +5882,9 @@
     },
     {
      "holder": "Julia Hart",
-     "ids": [],
+     "ids": [
+      "hart"
+     ],
      "start": "2023-11-18",
      "end": "2024-04-21",
      "days": 155,
@@ -4256,7 +5922,9 @@
     },
     {
      "holder": "Hikaru Shida",
-     "ids": [],
+     "ids": [
+      "shida"
+     ],
      "start": "2026-07-01",
      "end": "2026-07-26",
      "days": 25,
@@ -4264,7 +5932,9 @@
     },
     {
      "holder": "Maya World",
-     "ids": [],
+     "ids": [
+      "maya"
+     ],
      "start": "2026-07-26",
      "end": "2026-08-30",
      "days": 35,
@@ -4272,7 +5942,9 @@
     },
     {
      "holder": "Persephone",
-     "ids": [],
+     "ids": [
+      "persephone"
+     ],
      "start": "2026-08-30",
      "end": "2026-10-28",
      "days": 59,
@@ -4280,10 +5952,12 @@
     },
     {
      "holder": "Queen Aminata",
-     "ids": [],
+     "ids": [
+      "aminata"
+     ],
      "start": "2026-10-28",
      "end": null,
-     "days": 40,
+     "days": 46,
      "event": "Fright Night Dynamite"
     }
    ]
@@ -4291,8 +5965,11 @@
   {
    "slug": "aew-international",
    "promo": "AEW",
+   "group": "AEW",
+   "tier": "secondary",
    "name": "AEW International Championship",
    "page": "List of AEW International Champions",
+   "source": "https://en.wikipedia.org/wiki/List_of_AEW_International_Champions",
    "was": "the All-Atlantic Championship until 2023",
    "reigns": [
     {
@@ -4327,7 +6004,9 @@
     },
     {
      "holder": "Rey Fénix",
-     "ids": [],
+     "ids": [
+      "fenix"
+     ],
      "start": "2023-09-20",
      "end": "2023-10-10",
      "days": 20,
@@ -4345,7 +6024,9 @@
     },
     {
      "holder": "Roderick Strong",
-     "ids": [],
+     "ids": [
+      "strong"
+     ],
      "start": "2024-03-03",
      "end": "2024-05-26",
      "days": 84,
@@ -4438,7 +6119,7 @@
      ],
      "start": "2026-08-30",
      "end": null,
-     "days": 99,
+     "days": 105,
      "event": "All In"
     }
    ]
@@ -4446,8 +6127,11 @@
   {
    "slug": "aew-continental",
    "promo": "AEW",
+   "group": "AEW",
+   "tier": "secondary",
    "name": "AEW Continental Championship",
    "page": "AEW Continental Championship",
+   "source": "https://en.wikipedia.org/wiki/AEW_Continental_Championship",
    "was": "",
    "reigns": [
     {
@@ -4477,7 +6161,7 @@
      ],
      "start": "2025-12-27",
      "end": null,
-     "days": 345,
+     "days": 351,
      "event": "Worlds End"
     }
    ]
@@ -4485,13 +6169,19 @@
   {
    "slug": "aew-tag",
    "promo": "AEW",
+   "group": "AEW",
+   "tier": "tag",
    "name": "AEW World Tag Team Championship",
    "page": "List of AEW World Tag Team Champions",
+   "source": "https://en.wikipedia.org/wiki/List_of_AEW_World_Tag_Team_Champions",
    "was": "",
    "reigns": [
     {
      "holder": "SoCal Uncensored (Frankie Kazarian and Scorpio Sky)",
-     "ids": [],
+     "ids": [
+      "scorpio",
+      "kazarian"
+     ],
      "start": "2019-10-30",
      "end": "2020-01-21",
      "days": 83,
@@ -4530,7 +6220,10 @@
     },
     {
      "holder": "The Lucha Brothers (Penta El Zero Miedo and Rey Fénix)",
-     "ids": [],
+     "ids": [
+      "fenix",
+      "penta"
+     ],
      "start": "2021-09-05",
      "end": "2022-01-05",
      "days": 122,
@@ -4570,7 +6263,9 @@
     },
     {
      "holder": "The Acclaimed (Anthony Bowens and Max Caster)",
-     "ids": [],
+     "ids": [
+      "acclaimed"
+     ],
      "start": "2022-09-21",
      "end": "2023-02-08",
      "days": 140,
@@ -4578,7 +6273,9 @@
     },
     {
      "holder": "The Gunns (Austin Gunn and Colten Gunn)",
-     "ids": [],
+     "ids": [
+      "gunns"
+     ],
      "start": "2023-02-08",
      "end": "2023-04-05",
      "days": 56,
@@ -4596,7 +6293,10 @@
     },
     {
      "holder": "Big Bill and Ricky Starks",
-     "ids": [],
+     "ids": [
+      "starks",
+      "bigbill"
+     ],
      "start": "2023-10-07",
      "end": "2024-02-07",
      "days": 123,
@@ -4625,7 +6325,9 @@
     },
     {
      "holder": "Private Party (Isiah Kassidy and Marq Quen)",
-     "ids": [],
+     "ids": [
+      "privateparty"
+     ],
      "start": "2024-10-30",
      "end": "2025-01-22",
      "days": 84,
@@ -4644,7 +6346,10 @@
     },
     {
      "holder": "Brodido (Brody King and Bandido)",
-     "ids": [],
+     "ids": [
+      "brody",
+      "bandido"
+     ],
      "start": "2025-08-24",
      "end": "2025-11-22",
      "days": 90,
@@ -4678,7 +6383,7 @@
      ],
      "start": "2026-09-26",
      "end": null,
-     "days": 72,
+     "days": 78,
      "event": "All Out"
     }
    ]
@@ -4686,8 +6391,11 @@
   {
    "slug": "aew-trios",
    "promo": "AEW",
+   "group": "AEW",
+   "tier": "tag",
    "name": "AEW World Trios Championship",
    "page": "List of AEW World Trios Champions",
+   "source": "https://en.wikipedia.org/wiki/List_of_AEW_World_Trios_Champions",
    "was": "",
    "reigns": [
     {
@@ -4704,7 +6412,9 @@
     {
      "holder": "Death Triangle (Pac, Penta El Zero M, and Rey Fénix)",
      "ids": [
-      "pac"
+      "pac",
+      "fenix",
+      "penta"
      ],
      "start": "2022-09-07",
      "end": "2023-01-11",
@@ -4725,8 +6435,9 @@
     {
      "holder": "House of Black (Malakai Black, Brody King, and Buddy Matthews)",
      "ids": [
+      "black",
       "murphy",
-      "black"
+      "brody"
      ],
      "start": "2023-03-05",
      "end": "2023-08-27",
@@ -4735,7 +6446,10 @@
     },
     {
      "holder": "The Acclaimed (Anthony Bowens, Max Caster, and Billy Gunn)",
-     "ids": [],
+     "ids": [
+      "billygunn",
+      "acclaimed"
+     ],
      "start": "2023-08-27",
      "end": "2024-04-21",
      "days": 238,
@@ -4743,7 +6457,10 @@
     },
     {
      "holder": "Bullet Club Gold/Bang Bang Gang (Jay White, Austin Gunn, and Colten Gunn)",
-     "ids": [],
+     "ids": [
+      "jaywhite",
+      "gunns"
+     ],
      "start": "2024-04-21",
      "end": "2024-07-10",
      "days": 80,
@@ -4775,7 +6492,8 @@
     {
      "holder": "The Opps (Samoa Joe, Powerhouse Hobbs, and Katsuyori Shibata)",
      "ids": [
-      "joe"
+      "joe",
+      "hobbs"
      ],
      "start": "2025-04-16",
      "end": "2026-01-14",
@@ -4785,7 +6503,9 @@
     {
      "holder": "Jet Set Rodeo (\"Hangman\" Adam Page, Kevin Knight, and Mike Bailey)",
      "ids": [
-      "hangman"
+      "hangman",
+      "kevinknight",
+      "bailey"
      ],
      "start": "2026-01-14",
      "end": "2026-03-04",
@@ -4805,7 +6525,10 @@
     },
     {
      "holder": "Místico and JetSpeed (Kevin Knight and Mike Bailey)",
-     "ids": [],
+     "ids": [
+      "kevinknight",
+      "bailey"
+     ],
      "start": "2026-03-15",
      "end": "2026-04-08",
      "days": 24,
@@ -4813,7 +6536,11 @@
     },
     {
      "holder": "The Dogs (Clark Connors, David Finlay, and Gabe Kidd)",
-     "ids": [],
+     "ids": [
+      "finlay",
+      "kidd",
+      "connors"
+     ],
      "start": "2026-04-08",
      "end": "2026-04-12",
      "days": 4,
@@ -4822,7 +6549,9 @@
     {
      "holder": "The Conglomeration (Kyle O'Reilly, Orange Cassidy, and Roderick Strong)",
      "ids": [
-      "cassidy"
+      "strong",
+      "cassidy",
+      "oreilly"
      ],
      "start": "2026-04-12",
      "end": "2026-07-29",
@@ -4831,7 +6560,9 @@
     },
     {
      "holder": "The Demand (Ricochet, Bishop Kaun, and Toa Liona)",
-     "ids": [],
+     "ids": [
+      "ricochet"
+     ],
      "start": "2026-07-29",
      "end": "2026-08-05",
      "days": 7,
@@ -4840,7 +6571,9 @@
     {
      "holder": "\"Hangman\" Adam Page and Brodido (Brody King and Bandido)",
      "ids": [
-      "hangman"
+      "hangman",
+      "brody",
+      "bandido"
      ],
      "start": "2026-08-05",
      "end": "2026-08-30",
@@ -4860,7 +6593,9 @@
     {
      "holder": "\"Hangman\" Adam Page and Brodido (Brody King and Bandido)",
      "ids": [
-      "hangman"
+      "hangman",
+      "brody",
+      "bandido"
      ],
      "start": "2026-10-17",
      "end": "2026-11-14",
@@ -4874,7 +6609,7 @@
      ],
      "start": "2026-11-14",
      "end": null,
-     "days": 23,
+     "days": 29,
      "event": "Full Gear"
     }
    ]

@@ -8,51 +8,72 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../site-chrome.css">
 </head>
 <body>
+<header class="site-mast"><div class="site-wrap">
+  <a class="site-brand" href="../index.html">Chanyeol Paul Kim</a>
+  <nav><a href="../profile.html">Profile</a><a href="../resume.html">Resume</a><a class="here" href="../works.html">Works</a><a href="../interests.html">Interests</a></nav>
+</div></header>
+
 <header class="top">
   <div class="brand">
     <h1>Taste atlas</h1>
-    <p class="sub">Wine, coffee, cocktails, and perfume on one set of twelve descriptors.</p>
+    <p class="sub" id="sub">Every item drawn as the shape of its taste.</p>
   </div>
   <div class="controls">
-    <div class="seg" id="views" role="group" aria-label="Screen">
-      <button data-v="space">Space</button>
-      <button data-v="tree">Cocktail tree</button>
-    </div>
-    <label class="search"><span class="vh">Start from</span>
-      <input id="search" list="names" placeholder="Start from…" autocomplete="off">
-      <datalist id="names"></datalist>
-    </label>
+    <nav class="views" aria-label="View"><a href="index.html" class="on" aria-current="page">Glyphs</a><a href="fingerprints.html">Fingerprints</a><a href="terrain.html">Terrain</a></nav>
+  <label class="search"><span class="vh">Find an item by name</span>
+    <input id="search" list="names" placeholder="Find by name" autocomplete="off">
+    <datalist id="names"></datalist>
+  </label>
   </div>
 </header>
 
 <main class="layout">
   <section class="stage">
-    <div id="view-space">
-      <div class="bar">
-        <div class="cats" id="cats" role="group" aria-label="Categories"></div>
-        <label>Across <select id="x-axis"></select></label>
-        <label>Up <select id="y-axis"></select></label>
-        <button class="plain" id="reset" hidden>Reset zoom</button>
+    <p class="how" id="how"></p>
+    <div class="bar">
+      <div class="cats" id="cats" role="group" aria-label="Categories shown"></div>
+    </div>
+    <div class="mapwrap" id="mapwrap">
+      <svg id="map" role="group" aria-label="Map of every item, each drawn as a twelve-petal glyph"></svg>
+      <div class="zoomer" role="group" aria-label="Zoom">
+        <button id="zin" aria-label="Zoom in">+</button>
+        <button id="zout" aria-label="Zoom out">&minus;</button>
+        <button id="zreset" aria-label="Reset zoom" hidden>Reset</button>
       </div>
-      <svg id="plot" viewBox="0 0 900 620" role="img" aria-label="Scatter of every item on the two chosen axes"></svg>
-      <p class="note" id="plot-note"></p>
     </div>
-    <div id="view-tree" hidden>
-      <p class="note lead">Six families, each defined by a template. Click a drink to open its card.</p>
-      <svg id="tree" viewBox="0 0 900 760" role="img" aria-label="Cocktail families and the drinks in each"></svg>
-    </div>
+    <p class="note" id="note"></p>
   </section>
   <aside class="card" id="card" aria-live="polite"></aside>
 </main>
 
 <footer class="foot">
-  <p>Claude scored every item from general knowledge on 2026-12-07. No score, recipe, or note list has been checked against a source or a tasting. Edit <code>content/items.txt</code> and run <code>python3 scripts/build_data.py</code> to correct one. Nearness is the root-mean-square difference over the descriptors two items share. A perfume has no sweet, bitter, or acid score, so it is compared on the other nine.</p>
+  <p>Nobody tasted or smelled anything for these scores. Claude read published pages (Wine Folly, the International Bartenders Association, importers, reviewers, perfume houses, and note listings) and applied a fixed rubric for each category on 2026-12-12. Each card links its pages and carries a label: sourced, partial, or unverified. Five cocktails have no International Bartenders Association page, so their recipes come from PUNCH and Difford's Guide. A 0 means that the pages never mention the trait, and a 5 means that it dominates the description, the recipe, or the note list. The four rubrics measure that in different ways, so a match across categories is a match of descriptions. Sweet is the loosest scale: it tracks sugar in a wine or a cocktail, and flavor words in a coffee. Nearness is the root-mean-square difference over the descriptors two items share. A perfume has no sweet, bitter, or acid score, so it is compared on the other nine.</p>
+  <p id="method"></p>
 </footer>
 
 <div id="tip" class="tip" hidden></div>
 <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
 <script src="app.js"></script>
+<script>
+// Carry the selected item to the other views.
+document.querySelectorAll(".views a").forEach(a => a.addEventListener("click", () => {
+  const i = new URLSearchParams(location.hash.slice(1)).get("i");
+  a.hash = i ? "i=" + i : "";
+}));
+</script>
+<footer class="site-foot"><div class="site-wrap">
+    <span>© 2026 Chanyeol Paul Kim</span>
+    <a href="mailto:cpkim0821@gmail.com">cpkim0821@gmail.com</a>
+    <span>
+    <a href="https://github.com/paul821" target="_blank" rel="noopener">GitHub</a> ·
+    <a href="https://www.linkedin.com/in/paul821/" target="_blank" rel="noopener">LinkedIn</a> ·
+    <a href="https://www.instagram.com/paulkcpaul/" target="_blank" rel="noopener">Instagram</a> ·
+    <a href="https://cpkim0821.substack.com" target="_blank" rel="noopener">Substack</a> ·
+    <a href="https://soundcloud.com/flower_from_mud" target="_blank" rel="noopener">SoundCloud</a>
+    </span>
+</div></footer>
 </body>
 </html>

@@ -8,8 +8,14 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../site-chrome.css">
 </head>
 <body>
+<header class="site-mast"><div class="site-wrap">
+  <a class="site-brand" href="../index.html">Chanyeol Paul Kim</a>
+  <nav><a href="../profile.html">Profile</a><a href="../resume.html">Resume</a><a class="here" href="../works.html">Works</a><a href="../interests.html">Interests</a></nav>
+</div></header>
+
 <header class="top">
   <div class="brand">
     <h1>Thinkers</h1>
@@ -19,6 +25,7 @@
     <div class="seg" role="group" aria-label="Screen">
       <button type="button" data-view="network" class="on">Network</button>
       <button type="button" data-view="tree">Decision tree</button>
+      <button type="button" data-view="sources">Sources</button>
     </div>
     <label class="search">
       <span class="vh">Find a thinker</span>
@@ -30,11 +37,22 @@
 
 <main class="layout">
   <section class="stage" id="network">
+    <div class="filters">
+      <div class="chips" id="trad-chips" role="group" aria-label="Show traditions"></div>
+      <div class="chips" id="rel-chips" role="group" aria-label="Show kinds of link"></div>
+      <div class="zoom" role="group" aria-label="Zoom">
+        <button type="button" class="plain" id="zoom-out" aria-label="Zoom out">&minus;</button>
+        <button type="button" class="plain" id="zoom-in" aria-label="Zoom in">+</button>
+        <button type="button" class="plain" id="zoom-reset">Whole network</button>
+      </div>
+    </div>
     <p class="note" id="mark-note" hidden></p>
-    <svg id="net" role="img" aria-label="Thinkers by birth year and school, joined by lines for teaching, influence, and argument"></svg>
+    <svg id="net" role="img" aria-label="Thinkers by birth year, in one band per tradition, joined by lines for teaching, influence, and argument"></svg>
     <div class="legend" id="legend"></div>
-    <p class="note">Birth year runs left to right, and the scale is compressed before 1560. Click a thinker to see their
-    positions and links. The card gives the basis for each line.</p>
+    <p class="note" id="scale-note"></p>
+    <p class="note">Drag to pan. Pinch, or hold Ctrl or Cmd and scroll, to zoom, and more names appear as the
+    thinkers spread out. Click a thinker to dim everything except their links and to open their card. The card
+    gives the basis and the source for each line.</p>
   </section>
 
   <section class="stage tree" id="tree" hidden>
@@ -46,16 +64,36 @@
     <div class="ask" id="ask"></div>
   </section>
 
+  <section class="stage sources" id="sources" hidden>
+    <h2>Sources</h2>
+    <p class="why" id="sources-summary"></p>
+    <label class="search">
+      <span class="vh">Filter the sources</span>
+      <input id="source-filter" placeholder="Filter by site, address, or thinker" autocomplete="off">
+    </label>
+    <div id="sources-list"></div>
+  </section>
+
   <aside class="card" id="card" aria-live="polite"></aside>
 </main>
 
 <footer class="foot">
-  <p>Each position is one reading of the thinker and names the work it rests on. The table was written from memory of
-  those works and has not yet been checked against them page by page, so treat a surprising cell as a prompt to open
-  the source. A thinker with no recorded position on a question stays in every branch of it.</p>
+  <p id="foot-note">Each position is one reading of the thinker and names the work it rests on. A thinker with no
+  recorded position on a question stays in every branch of it.</p>
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
 <script src="app.js"></script>
+<footer class="site-foot"><div class="site-wrap">
+    <span>© 2026 Chanyeol Paul Kim</span>
+    <a href="mailto:cpkim0821@gmail.com">cpkim0821@gmail.com</a>
+    <span>
+    <a href="https://github.com/paul821" target="_blank" rel="noopener">GitHub</a> ·
+    <a href="https://www.linkedin.com/in/paul821/" target="_blank" rel="noopener">LinkedIn</a> ·
+    <a href="https://www.instagram.com/paulkcpaul/" target="_blank" rel="noopener">Instagram</a> ·
+    <a href="https://cpkim0821.substack.com" target="_blank" rel="noopener">Substack</a> ·
+    <a href="https://soundcloud.com/flower_from_mud" target="_blank" rel="noopener">SoundCloud</a>
+    </span>
+</div></footer>
 </body>
 </html>

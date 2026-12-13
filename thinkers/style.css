@@ -152,6 +152,54 @@ a:hover { text-decoration-color: var(--ink); }
 .works .start { font-size: 12.5px; color: var(--accent); margin-left: 6px; }
 .close { float: right; font: inherit; background: none; border: 0; color: var(--ink-2); cursor: pointer; padding: 2px 4px; }
 
+/* Filters and zoom */
+.filters { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 22px; margin-bottom: 12px; }
+.chips { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; }
+.chiplabel { font-size: 13px; color: var(--ink-2); margin-right: 5px; }
+.chips button {
+  font: inherit; font-size: 13px; padding: 3px 10px; background: transparent; color: var(--ink-2);
+  border: 1px solid var(--rule); border-radius: 3px; cursor: pointer;
+}
+.chips button:hover { border-color: var(--ink); }
+.chips button.on { color: var(--ink); border-color: var(--ink); background: var(--panel); }
+.zoom { display: flex; gap: 6px; }
+.zoom .plain { font-size: 13px; padding: 3px 10px; }
+
+/* Tradition bands */
+.bandfill { fill: transparent; }
+.band.alt .bandfill { fill: var(--panel); }
+.band.out { opacity: 0.35; }
+.band .rowlabel { font-weight: 500; }
+.rowcount { font-size: 10px; fill: var(--ink-3); }
+.node.minor text { display: none; }
+.node.minor:hover text, .node.minor:focus-visible text, .node.sel text { display: inline; }
+#net { cursor: grab; touch-action: pan-y; }
+
+/* Sources, labels, and quotations on the card */
+.src { font-size: 12.5px; color: var(--ink-2); overflow-wrap: anywhere; }
+.unv { font-size: 12px; color: #A63A0A; white-space: nowrap; }
+.dispute { font-size: 13px; color: var(--ink-2); margin: 4px 0 0; }
+.dispute span { font-weight: 600; color: var(--ink); }
+.quote { margin: 8px 0 4px; padding: 0; font-size: 14px; }
+.quote p { margin: 0 0 2px; }
+.terms { margin: 0; }
+.terms dt { font-weight: 600; }
+.terms dd { margin: 0 0 8px; }
+.rel .basis { margin: 0; }
+.result .partly { color: var(--ink-3); }
+
+/* Sources screen */
+.stage.sources { padding-top: 24px; }
+.sources h2 { font-weight: 800; font-size: 28px; letter-spacing: -0.01em; }
+.sources .why { color: var(--ink-2); margin: 6px 0 14px; max-width: 72ch; }
+.sources .search input { width: min(340px, 100%); }
+.sources h3 { font-weight: 700; font-size: 16px; margin: 26px 0 6px; }
+.count { font-family: "Jost", sans-serif; font-weight: 400; font-size: 13px; color: var(--ink-3); }
+.pages { list-style: none; margin: 0; padding: 0; }
+.pages li { padding: 7px 0; border-top: 1px solid var(--rule); }
+.page { font-weight: 500; overflow-wrap: anywhere; }
+.cited { margin: 1px 0 0; font-size: 13.5px; color: var(--ink-2); }
+
 .foot { padding: 14px 28px 26px; border-top: 1px solid var(--rule); color: var(--ink-2); font-size: 13px; }
 .foot p { margin: 0; max-width: 110ch; }
 

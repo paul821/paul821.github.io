@@ -139,3 +139,73 @@ td a { color: inherit; }
   .card { position: static; border-left: 0; border-top: 1px solid var(--rule); min-height: 0; max-height: none; }
   .stage { padding-right: 28px; }
 }
+
+/* ---------- screens ---------- */
+[hidden] { display: none !important; }
+.stage h2 { font-weight: 800; font-size: 22px; letter-spacing: -0.01em; }
+
+/* ---------- network ---------- */
+.netwrap { position: relative; }
+#net { display: block; width: 100%; height: auto; }
+.nlink { stroke: var(--ink); fill: none; pointer-events: none; }
+.nlink.t0 { stroke-width: 1.3; stroke-opacity: 0.55; }
+.nlink.t1 { stroke-width: 0.8; stroke-opacity: 0.45; }
+.nlink.t2 { stroke-width: 0.8; stroke-opacity: 0.4; stroke-dasharray: 4 3; }
+.nlink.t3 { stroke-width: 0.8; stroke-opacity: 0.4; stroke-dasharray: 1 3; }
+.nlink.hubl { stroke-width: 1.6; stroke-opacity: 0.6; }
+.nlink.hubl.t1, .nlink.hubl.t2, .nlink.hubl.t3 { stroke-width: 1.2; }
+.nlink.dim { stroke-opacity: 0.07; }
+.nlink.sel { stroke: var(--accent); stroke-opacity: 1; stroke-width: 1.6; }
+.nnode { stroke: var(--paper); stroke-width: 0.8; cursor: pointer; }
+.nnode:hover { stroke: var(--ink); stroke-width: 1.4; }
+.nnode.dim { opacity: 0.15; }
+.nnode.sel { stroke: var(--accent); stroke-width: 2.4; }
+.hub circle { fill: var(--ink); stroke: var(--paper); stroke-width: 1; }
+.hub.can { cursor: pointer; }
+.hub.sel circle { stroke: var(--accent); stroke-width: 3; }
+.hub .code { fill: var(--paper); font-family: "Archivo", sans-serif; font-weight: 700; font-size: 9.5px; text-anchor: middle; pointer-events: none; letter-spacing: 0.02em; }
+.hub .hlabel, .alabel, .nname { font-family: "Jost", sans-serif; font-size: 12px; font-weight: 500; fill: var(--ink); }
+.hub .hlabel { paint-order: stroke; stroke: var(--paper); stroke-width: 3px; stroke-linejoin: round; }
+.hub .hlabel .n, .alabel .n { fill: var(--ink-3); font-weight: 400; }
+.alabel { font-size: 11.5px; }
+.nname { font-weight: 600; paint-order: stroke; stroke: var(--paper); stroke-width: 3.5px; stroke-linejoin: round; pointer-events: none; }
+
+.netkey { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 6px 22px; margin-top: 10px;
+  padding-top: 10px; border-top: 1px solid var(--rule); font-size: 13px; color: var(--ink-2); }
+.netkey div { display: flex; gap: 9px; align-items: flex-start; }
+.netkey svg { width: 34px; height: 14px; flex: none; margin-top: 3px; overflow: visible; }
+.netkey b { font-weight: 600; color: var(--ink); }
+
+/* ---------- scenario table ---------- */
+.scen { margin-top: 18px; }
+.scen .lede { max-width: 86ch; margin: 8px 0 14px; }
+.scen-controls { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; font-size: 14px; font-weight: 500; }
+.scen-controls select, .scen-controls input {
+  font: inherit; font-weight: 400; padding: 4px 8px; margin-left: 4px; background: var(--panel); border: 1px solid var(--rule); border-radius: 3px; color: var(--ink);
+}
+.scen-controls input { width: 64px; margin-left: 0; }
+.scen-sum { margin: 14px 0 10px; max-width: 96ch; }
+.scen-sum p { margin: 0 0 5px; }
+.scen-sum .fine { font-size: 13px; color: var(--ink-2); margin-top: 8px; }
+.tablewrap.tall { max-height: 72vh; margin-top: 8px; }
+.scen-t caption { caption-side: top; text-align: left; padding: 6px 10px; font-size: 12.5px; color: var(--ink-3); border-bottom: 1px solid var(--rule); }
+.scen-t th { padding: 0; vertical-align: bottom; z-index: 2; box-shadow: 0 1px 0 var(--rule); }
+.scen-t th button { font: inherit; font-weight: 600; width: 100%; text-align: left; padding: 6px 10px; background: none; border: 0; color: var(--ink); cursor: pointer; line-height: 1.25; }
+.scen-t th.num button, .scen-t td.num { text-align: right; }
+.scen-t th button:hover { background: var(--paper); }
+.scen-t .sub { display: block; font-size: 12px; font-weight: 400; color: var(--ink-3); }
+.scen-t .arrow { font-size: 9px; margin-left: 4px; color: var(--ink-2); }
+.scen-t td { vertical-align: top; }
+.scen-t td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.scen-t td .sw { display: inline-block; width: 10px; height: 10px; margin-right: 6px; }
+.scen-t td:nth-child(1) { font-weight: 500; white-space: nowrap; }
+.scen-t td:nth-child(2) { min-width: 180px; }
+.scen-t td:nth-child(4) { min-width: 170px; }
+.scen-t .c-ref, .scen-t .c-other, .scen-t .c-nodata, .scen-t .na { color: var(--ink-3); }
+.scen-t tr.sel td { background: var(--paper); }
+.scen-t tr.sel td:first-child { box-shadow: inset 3px 0 0 var(--accent); }
+.rules { margin-top: 14px; font-size: 13.5px; }
+.rules summary { cursor: pointer; font-weight: 600; }
+.rules table { margin-top: 8px; background: var(--panel); border: 1px solid var(--rule); }
+.rules th { position: static; }
+.rules p { color: var(--ink-2); max-width: 96ch; }

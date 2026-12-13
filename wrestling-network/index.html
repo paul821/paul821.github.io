@@ -8,8 +8,14 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../site-chrome.css">
 </head>
 <body>
+<header class="site-mast"><div class="site-wrap">
+  <a class="site-brand" href="../index.html">Chanyeol Paul Kim</a>
+  <nav><a href="../profile.html">Profile</a><a href="../resume.html">Resume</a><a class="here" href="../works.html">Works</a><a href="../interests.html">Interests</a></nav>
+</div></header>
+
 <header class="top">
   <div class="brand">
     <h1>Wrestling network</h1>
@@ -36,7 +42,27 @@
 
 <main class="layout">
   <section class="stage" id="network">
-    <svg id="net" role="img" aria-label="Wrestlers joined by alliances and feuds in the selected quarter"></svg>
+    <div class="netbar">
+      <div class="seg small" id="divisions" role="group" aria-label="Division"></div>
+      <div class="zoomer" role="group" aria-label="Zoom">
+        <button type="button" class="plain" id="zoom-out" aria-label="Zoom out">&minus;</button>
+        <button type="button" class="plain" id="zoom-in" aria-label="Zoom in">+</button>
+        <button type="button" class="plain" id="zoom-reset">Reset</button>
+      </div>
+    </div>
+    <svg id="net" role="img" aria-label="Wrestlers placed by division and standing, joined by alliances and feuds in the selected quarter"></svg>
+    <dl class="axes">
+      <dt>Across</dt>
+      <dd>One column for each division. A wrestler sits in the column of the division they work in during the quarter,
+      so they change column when they move between WWE and AEW or leave NXT for Raw or SmackDown.</dd>
+      <dt>Up</dt>
+      <dd>Standing, from 0 to 5. A quarter scores 3 for a world title, 2 for a secondary singles title, and 1 for a tag
+      or trios title, plus 1 for a feud or 2 for a feud with a world champion in it. Standing is the average of the
+      quarter and the three before it, so a wrestler climbs and falls over a year.</dd>
+      <dt>Inside a column</dt>
+      <dd>Left and right carry no score. Allies sit side by side, and Raw sits left of SmackDown where the brand is
+      entered. Dots that share a standing spread sideways.</dd>
+    </dl>
     <div class="legend" id="legend"></div>
     <div class="timebar">
       <button type="button" id="play" class="plain">Play</button>
@@ -44,6 +70,7 @@
       <output id="quarter-out" for="quarter"></output>
     </div>
     <p class="note" id="net-note"></p>
+    <p class="note">Use the buttons to zoom, or pinch, or hold Ctrl and scroll. Drag to pan. The search box flies to a wrestler.</p>
   </section>
 
   <section class="stage" id="betrayals" hidden>
@@ -63,12 +90,24 @@
 
 <footer class="foot">
   <p>Title reigns come from Wikipedia's championship lists (Creative Commons Attribution-ShareAlike) and run to the day
-  the data was built. The roster, alliances, feuds, and turns are a draft that was entered from memory, with dates to
-  the month, and they stop at September 2025. They are waiting for correction in the text files under
-  <code>content/</code>.</p>
+  the data was built. The roster, brands, alliances, feuds, and turns are kept in the text files under
+  <code>content/</code>, with dates to the month, and no alliance or feud line is drawn after September 2025. Each dated line
+  carries a link to its source or the label unverified. <span id="tally"></span></p>
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+<script src="layout.js"></script>
 <script src="app.js"></script>
+<footer class="site-foot"><div class="site-wrap">
+    <span>© 2026 Chanyeol Paul Kim</span>
+    <a href="mailto:cpkim0821@gmail.com">cpkim0821@gmail.com</a>
+    <span>
+    <a href="https://github.com/paul821" target="_blank" rel="noopener">GitHub</a> ·
+    <a href="https://www.linkedin.com/in/paul821/" target="_blank" rel="noopener">LinkedIn</a> ·
+    <a href="https://www.instagram.com/paulkcpaul/" target="_blank" rel="noopener">Instagram</a> ·
+    <a href="https://cpkim0821.substack.com" target="_blank" rel="noopener">Substack</a> ·
+    <a href="https://soundcloud.com/flower_from_mud" target="_blank" rel="noopener">SoundCloud</a>
+    </span>
+</div></footer>
 </body>
 </html>
