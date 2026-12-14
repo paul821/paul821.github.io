@@ -29,45 +29,61 @@
   nav.top a{font-size:13px;letter-spacing:.03em;color:var(--mut);text-decoration:none;margin-left:26px;}
   nav.top a:hover{color:var(--ink);}
   @media(max-width:720px){nav.top a{margin-left:15px;font-size:12px;}nav.top a:first-child{margin-left:0;}.masthead{flex-direction:column;gap:14px;}}
+  @media(max-width:430px){nav.top{white-space:nowrap;}nav.top a{margin-left:9px;letter-spacing:0;}nav.top a:first-child{margin-left:0;}}
 
   .band{display:grid;grid-template-columns:0.82fr 1.18fr;gap:44px;padding:46px 0 36px;align-items:start;border-top:0;}
   .portrait img{width:100%;display:block;border:1px solid var(--ink);background:#dcd8cd;}
-  .identity .who{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(40px,6.4vw,88px);line-height:.92;letter-spacing:-.025em;text-transform:uppercase;}
+  .identity .who{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(40px,6.4vw,88px);line-height:.92;letter-spacing:-.025em;text-transform:uppercase;transition:color .25s;}
+  .identity .who:hover{color:var(--accent2);}
   .identity .geo{font-family:'Archivo',sans-serif;font-weight:700;font-size:clamp(15px,1.6vw,21px);letter-spacing:.14em;margin-top:clamp(16px,2vw,26px);display:flex;flex-wrap:wrap;gap:0 .9em;}
-  .identity .geo i{font-style:normal;font-weight:400;color:var(--mut);}
-  /* Business card, 3.5 by 2 inches; type scales with the card */
-  .card{container-type:inline-size;width:100%;max-width:500px;aspect-ratio:3.5/2;margin-top:clamp(24px,3vw,38px);background:#fff;box-shadow:0 0 0 1px rgba(20,18,14,.07),0 1px 2px rgba(20,18,14,.16),0 16px 28px -14px rgba(20,18,14,.34);}
-  .card-in{height:100%;padding:7cqw;display:grid;grid-template-columns:1fr auto;grid-template-rows:1fr auto;align-items:end;}
-  .card-id{grid-column:1/-1;align-self:start;}
-  .card-name{font-family:'Archivo',sans-serif;font-weight:800;font-size:6.4cqw;line-height:1;letter-spacing:-.02em;}
-  .card-role{font-size:max(12px,3cqw);line-height:1.4;margin-top:2cqw;}
-  .card-links{font-size:max(12px,2.8cqw);line-height:1.5;}
-  .card-links a{display:block;width:fit-content;text-decoration:none;}
-  .card-links a:hover{color:var(--accent);}
-  .signature svg{width:43cqw;height:auto;display:block;margin:0 -2cqw -2.5cqw 0;}
-  .signature path{fill:var(--accent);stroke:var(--accent);stroke-width:4;}
+  .geo i{font-style:normal;font-weight:400;color:var(--mut);}
+  .geo button{font:inherit;letter-spacing:inherit;color:inherit;background:none;border:0;padding:4px 0;cursor:pointer;transition:color .2s,opacity .2s;}
+  .geo button span{display:inline-block;width:1.02em;text-align:center;}
+  .geo.on button{opacity:.35;}
+  .geo.on button.on{opacity:1;color:var(--accent2);}
+  .geo-note{font-size:15px;line-height:1.5;min-height:1.5em;color:var(--mut);}
+  /* Business card, after paul-kim-business-card.vercel.app: click to flip. Type scales with the card. */
+  .card{container-type:inline-size;position:relative;width:100%;max-width:500px;aspect-ratio:380/240;margin-top:clamp(10px,1.4vw,18px);perspective:1200px;cursor:pointer;color:#fff;}
+  .card-in{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.175,.885,.32,1.275);}
+  .card.flipped .card-in{transform:rotateY(180deg);}
+  .face{position:absolute;inset:0;border-radius:16px;padding:7.5cqw;display:flex;flex-direction:column;justify-content:center;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 18px 34px -12px rgba(20,18,14,.45);}
+  .front{background:linear-gradient(135deg,var(--accent) 0%,var(--accent2) 100%);}
+  .back{background:linear-gradient(135deg,#2d3561 0%,#8f3aa8 100%);transform:rotateY(180deg);align-items:center;text-align:center;}
+  .card-name{font-size:7.4cqw;font-weight:500;line-height:1.1;letter-spacing:-.015em;margin-bottom:1.6cqw;}
+  .card-role{font-size:max(13px,4.1cqw);line-height:1.35;}
+  .card-org{font-size:max(12px,3.6cqw);line-height:1.4;opacity:.88;}
+  .card-links{margin-top:4.6cqw;display:grid;gap:2.2cqw;font-size:max(12px,3.6cqw);line-height:1.3;}
+  .card-links>*{display:flex;align-items:center;gap:2.8cqw;width:fit-content;text-decoration:none;}
+  .card-links svg{width:4.8cqw;height:4.8cqw;fill:currentColor;opacity:.85;flex:none;}
+  .card a:hover{text-decoration:underline;text-underline-offset:3px;}
+  .card-quote{font-style:italic;font-size:max(13px,3.7cqw);line-height:1.4;margin:4cqw 0 7cqw;max-width:32ch;}
+  .pills{display:flex;gap:4cqw;}
+  .pills a{font-size:max(12px,3.4cqw);line-height:1.2;padding:2.1cqw 4.2cqw;border-radius:20px;background:rgba(255,255,255,.16);text-decoration:none;}
+  .pills a:hover{background:rgba(255,255,255,.3);text-decoration:none;}
+  .flip-hint{position:absolute;right:5cqw;bottom:3.4cqw;font:inherit;font-size:max(12px,3cqw);color:inherit;background:none;border:0;padding:4px;cursor:pointer;opacity:.85;}
+  .card :focus-visible{outline:2px solid #fff;outline-offset:3px;}
+  .signature{position:absolute;right:5cqw;bottom:13cqw;}
+  .signature svg{width:36cqw;height:auto;display:block;}
+  .signature path{fill:#fff;stroke:#fff;stroke-width:5;}
   .signature.draw svg{animation:sign 1.8s ease forwards;}
+  @media(prefers-reduced-motion:reduce){.card-in{transition:none;}}
   @keyframes sign{from{clip-path:inset(0 100% 0 0);}to{clip-path:inset(0 0 0 0);}}
 
   .lower{display:grid;grid-template-columns:1.5fr 1fr;gap:48px;padding:34px 0 14px;border-top:1px solid var(--line);}
   .sec{font-size:13px;color:var(--mut);padding-bottom:8px;}
   .mini .row{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:baseline;padding:15px 0;border-top:1px solid var(--line);text-decoration:none;color:inherit;}
   .mini .row:first-of-type{border-top:0;}
-  .mini .row:hover .mt{color:var(--accent);}
-  .mt{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(19px,2vw,26px);line-height:1.05;}
-  .mmeta{font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin-top:4px;}
-  .soon{font-size:9px;border:1px solid var(--accent2);color:var(--accent2);padding:1px 5px;margin-left:8px;letter-spacing:.08em;text-transform:uppercase;vertical-align:2px;}
+  .mini .row:hover .mt{color:var(--accent2);}
+  .mt{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(18px,1.7vw,22px);line-height:1.1;text-wrap:balance;display:block;}
+  .mmeta{display:block;font-size:14px;color:var(--mut);margin-top:5px;}
   .arr{font-family:'Archivo',sans-serif;font-style:italic;font-size:16px;color:var(--mut);}
-  .seeall{display:inline-block;margin-top:16px;font-size:13px;text-decoration:none;border-bottom:2px solid var(--accent);padding-bottom:4px;}
+  .seeall{display:inline-block;margin-top:16px;font-size:13px;text-decoration:none;border-bottom:2px solid var(--accent2);padding-bottom:4px;}
 
   .currently .blk{padding:14px 0;border-top:1px solid var(--line);}
   .currently .blk:first-of-type{border-top:0;}
   .currently .k{font-size:12px;color:var(--mut);}
   .currently .v{font-family:'Archivo',sans-serif;font-size:21px;margin-top:4px;}
   .currently .v small{font-family:'Jost',sans-serif;font-size:13px;color:var(--mut);}
-  .globe{margin-top:12px;display:flex;align-items:center;gap:14px;padding:15px;border:1px solid var(--ink);text-decoration:none;color:inherit;}
-  .globe .big{font-family:'Archivo',sans-serif;font-weight:800;font-size:34px;line-height:.9;}
-  .globe .gs{display:block;font-size:12px;color:var(--mut);}
 
   .colophon{border-top:1px solid var(--line);margin-top:40px;}
   .colophon .inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;padding:24px 40px 48px;font-size:13px;color:var(--mut);}
@@ -85,7 +101,7 @@
     <a href="profile.html">Profile</a>
     <a href="resume.html">Resume</a>
     <a href="research.html">Research</a>
-    <a href="works.html">Works</a>
+    <a href="works.html">Playground</a>
     <a href="interests.html">Interests</a>
   </nav>
 </header>
@@ -97,20 +113,25 @@
     </div>
     <div class="identity">
       <h1 class="who">A creative at heart.</h1>
-      <p class="geo" aria-label="Seoul Incheon, Cebu, Chicago O'Hare, Miami"><span>ICN</span><i>|</i><span>CEB</span><i>|</i><span>ORD</span><i>|</i><span>MIA</span></p>
-      <div class="card">
+      <div class="geo" id="geo">
+        <button type="button" data-city="Seoul" data-zone="Asia/Seoul" aria-label="ICN, Seoul">ICN</button><i>|</i>
+        <button type="button" data-city="Cebu" data-zone="Asia/Manila" aria-label="CEB, Cebu">CEB</button><i>|</i>
+        <button type="button" data-city="Chicago" data-zone="America/Chicago" aria-label="ORD, Chicago">ORD</button><i>|</i>
+        <button type="button" data-city="Miami" data-zone="America/New_York" aria-label="MIA, Miami">MIA</button>
+      </div>
+      <p class="geo-note" id="geo-note" aria-live="polite"></p>
+      <div class="card" id="card">
         <div class="card-in">
-          <div class="card-id">
+          <div class="face front">
             <p class="card-name">Chanyeol Paul Kim</p>
-            <p class="card-role">Associate Consultant, DHL Consulting Americas</p>
-            <p class="card-role">Industrial Engineering and Economics<br>Northwestern University ’26</p>
-          </div>
-          <div class="card-links">
-            <a href="mailto:cpkim0821@gmail.com">cpkim0821@gmail.com</a>
-            <a href="https://paul821.github.io">paul821.github.io</a>
-          </div>
-      <div class="signature" aria-hidden="true">
-        <svg class="sig-svg" viewBox="0 0 1844.19 695.32" role="img" aria-label="Chanyeol Paul Kim signature" xmlns="http://www.w3.org/2000/svg">
+            <p class="card-role">Associate Consultant</p>
+            <p class="card-org">DHL Consulting Americas</p>
+            <div class="card-links">
+              <a href="mailto:cpkim0821@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>cpkim0821@gmail.com</a>
+              <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>Miami, FL</span>
+            </div>
+            <div class="signature" aria-hidden="true">
+              <svg class="sig-svg" viewBox="0 0 1844.19 695.32" role="img" aria-label="Chanyeol Paul Kim signature" xmlns="http://www.w3.org/2000/svg">
           <path d="M776.45,236.04c-18.21,10.77-39.48,10.93-59.93,8.71c-21.45-2.33-42.66-7.11-64.33-7.09
             c-24.52,0.01-48.89,4.28-73.35,5.62c-24.89,1.36-49.82,1.31-74.74,1.22c-22.12-0.09-47.33,0.15-65.29-14.84
             c-0.79-0.66-2.09-1.07-3.03-0.39c-25.83,18.65-51.66,37.3-77.49,55.95c1.22,0.94,2.45,1.88,3.67,2.82
@@ -176,7 +197,20 @@
             c10.54-8.44,22.42-16.72,36.57-15.35c-0.83-0.83-1.67-1.67-2.5-2.5c2.13,16.75-6.12,33.14-21.01,41.19
             c1.25,0.72,2.51,1.44,3.76,2.16c-0.03-14.28-0.06-28.55-0.08-42.83C1023.39,11.9,1018.39,11.89,1018.39,15.12L1018.39,15.12z"/>
         </svg>
-      </div>
+            </div>
+            <button type="button" class="flip-hint">Click to flip →</button>
+          </div>
+          <div class="face back" inert>
+            <p class="card-role">IE / Econ / Kellogg CPU</p>
+            <p class="card-org">Northwestern University ’26</p>
+            <p class="card-quote">“Blending data and strategy to solve real-world problems.”</p>
+            <div class="pills">
+              <a href="https://www.linkedin.com/in/paul821/" target="_blank" rel="noopener">LinkedIn</a>
+              <a href="PK_PhD_CV.pdf" target="_blank" rel="noopener">CV</a>
+              <a href="https://github.com/paul821" target="_blank" rel="noopener">GitHub</a>
+            </div>
+            <button type="button" class="flip-hint">Click to flip ←</button>
+          </div>
         </div>
       </div>
     </div>
@@ -185,17 +219,21 @@
   <section class="lower">
     <div class="mini m-reveal">
       <div class="sec">Selected work</div>
-      <a class="row" href="https://doi.org/10.21985/n2-5tq4-gv92" target="_blank" rel="noopener">
-        <span><span class="mt">Honors Thesis</span></span>
-        <span class="arr">↗</span>
+      <a class="row" href="research.html#debt">
+        <span><span class="mt">Does Debt Weaken a Currency Faster at High Levels?</span><span class="mmeta">Working paper, Nov 2026</span></span>
+        <span class="arr">→</span>
       </a>
-      <a class="row" href="https://github.com/paul821/clt-calibration-pipeline" target="_blank" rel="noopener">
-        <span><span class="mt">CLT Calibration Pipeline</span></span>
-        <span class="arr">↗</span>
+      <a class="row" href="research.html#naloxone">
+        <span><span class="mt">Predicting Community Uptake of Naloxone Outreach Using Machine Learning</span><span class="mmeta">Conditionally accepted, Journal of Urban Health</span></span>
+        <span class="arr">→</span>
       </a>
-      <a class="row" href="https://github.com/paul821/paul821.github.io/blob/master/workfiles/enet.py" target="_blank" rel="noopener">
-        <span><span class="mt">BxB - Buehler Center</span></span>
-        <span class="arr">↗</span>
+      <a class="row" href="research.html#benchmark">
+        <span><span class="mt">Batters Underswing at Hitter’s Counts in Baseball’s Terminal State</span><span class="mmeta">In preparation</span></span>
+        <span class="arr">→</span>
+      </a>
+      <a class="row" href="research.html#thesis">
+        <span><span class="mt">Fiscal Debasement, Global Risk, and the Modern-Day Depreciation of Floating-Rate Currencies</span><span class="mmeta">Honors thesis, 2026</span></span>
+        <span class="arr">→</span>
       </a>
       <a class="seeall" href="research.html">See all work →</a>
     </div>
@@ -210,10 +248,6 @@
         <div class="k">Building</div>
         <div class="v">A pile of papers</div>
       </div>
-      <a class="globe" href="profile.html">
-        <span class="big">4</span>
-        <span><span class="gs">Homes, one map</span><span class="gs">See the globe →</span></span>
-      </a>
     </aside>
   </section>
 </main>
@@ -242,6 +276,39 @@
         else if(d&&d.topGenre){l.innerHTML=d.topGenre+' <small>- lately, via Spotify</small>';}
       }).catch(function(){});
     }
+  })();
+</script>
+<script>
+  (function(){
+    /* Airport codes: the letters roll like a departures board, then the note gives the local time there. */
+    var geo=document.getElementById('geo'),note=document.getElementById('geo-note'),timer,
+        still=matchMedia('(prefers-reduced-motion:reduce)').matches,AZ='ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+    var codes=Array.prototype.slice.call(geo.querySelectorAll('button'));
+    function set(b,t){b.innerHTML=t.split('').map(function(c){return '<span>'+c+'</span>';}).join('');}
+    function off(){clearInterval(timer);codes.forEach(function(b){set(b,b.dataset.code);b.classList.remove('on');});geo.classList.remove('on');note.textContent='';}
+    function on(b){
+      if(b.classList.contains('on'))return;
+      off();geo.classList.add('on');b.classList.add('on');
+      note.textContent=b.dataset.city+', '+new Date().toLocaleString('en-US',{timeZone:b.dataset.zone,weekday:'long',hour:'numeric',minute:'2-digit'});
+      if(still)return;
+      var n=0;timer=setInterval(function(){
+        n++;set(b,b.dataset.code.split('').map(function(c,i){return n>5+i*4?c:AZ[Math.floor(Math.random()*26)];}).join(''));
+        if(n>14)clearInterval(timer);
+      },45);
+    }
+    codes.forEach(function(b){
+      b.dataset.code=b.textContent;set(b,b.textContent);
+      b.addEventListener('pointerenter',function(){on(b);});b.addEventListener('focus',function(){on(b);});b.addEventListener('click',function(){on(b);});b.addEventListener('blur',off);
+    });
+    geo.addEventListener('pointerleave',function(e){if(e.pointerType!=='touch')off();});
+
+    /* Business card */
+    var card=document.getElementById('card'),front=card.querySelector('.front'),back=card.querySelector('.back');
+    card.addEventListener('click',function(e){
+      if(e.target.closest('a'))return;
+      var f=card.classList.toggle('flipped');front.inert=f;back.inert=!f;
+      if(e.target.closest('button'))(f?back:front).querySelector('button').focus({preventScroll:true});
+    });
   })();
 </script>
 <script src="motion.js"></script>

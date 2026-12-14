@@ -21,8 +21,10 @@
   .masthead::after{content:'';position:absolute;left:40px;right:40px;bottom:0;height:1px;background:var(--line);}
   .brand{font-family:'Archivo',sans-serif;font-weight:700;font-size:21px;text-decoration:none;}
   nav.top a{font-size:13px;letter-spacing:.03em;color:var(--mut);text-decoration:none;margin-left:26px;}
-  nav.top a:hover,nav.top a.here{color:var(--ink);}
+  nav.top a:hover{color:var(--ink);}
+  nav.top a.here{color:#4E2A84;font-weight:500;}
   @media(max-width:720px){nav.top a{margin-left:15px;font-size:12px;}nav.top a:first-child{margin-left:0;}.masthead{flex-direction:column;gap:14px;}}
+  @media(max-width:430px){nav.top{white-space:nowrap;}nav.top a{margin-left:9px;letter-spacing:0;}nav.top a:first-child{margin-left:0;}}
 
   .head{padding:60px 0 8px;}
   .head .eyebrow{font-size:13px;letter-spacing:.04em;color:var(--mut);}
@@ -53,7 +55,7 @@
     <a href="profile.html">Profile</a>
     <a href="resume.html">Resume</a>
     <a href="research.html">Research</a>
-    <a href="works.html">Works</a>
+    <a href="works.html">Playground</a>
     <a class="here" href="interests.html">Interests</a>
   </nav>
 </header>
@@ -71,7 +73,7 @@
   </div>
 
   <p class="caption m-reveal">
-    <span class="credit">Spotify layout after Sheelah Brennan, rebuilt and filled by hand.</span>
+    <span class="credit">Spotify layout after Sheelah Brennan.</span>
   </p>
 </main>
 

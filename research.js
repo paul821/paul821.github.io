@@ -5,25 +5,25 @@
 
     {id:'thesis',kind:'line',from:['statement'],w:'Honors Thesis',q:'What weakens a floating currency?',stat:'Preprint',tech:['Honors thesis','Northwestern Economics'],
       full:'Fiscal Debasement, Global Risk, and the Modern-Day Depreciation of Floating-Rate Currencies: 2001-2025',
-      d:'Tests three channels of depreciation, global risk, fiscal debasement, and sovereign risk, on a panel of 16 floating currencies. <a href="workfiles/Kim_Thesis_OnlineAppendix.pdf" target="_blank" rel="noopener">Online appendix</a> · <a href="https://doi.org/10.21985/n2-5tq4-gv92" target="_blank" rel="noopener">Northwestern archive</a> · <a href="https://ssrn.com/abstract=7754500" target="_blank" rel="noopener">SSRN</a>.'},
-    {id:'debt',kind:'line',from:['thesis'],w:'Does Debt Weaken a Currency Faster at High Levels?',q:'Does debt weaken a currency faster at high levels?',stat:'Preprint',
+      d:'<a href="workfiles/Kim_Thesis_OnlineAppendix.pdf" target="_blank" rel="noopener">Online appendix</a> · <a href="https://doi.org/10.21985/n2-5tq4-gv92" target="_blank" rel="noopener">Northwestern archive</a> · <a href="https://ssrn.com/abstract=7754500" target="_blank" rel="noopener">SSRN</a>'},
+    {id:'debt',kind:'line',from:['thesis'],w:'Does Debt Weaken a Currency Faster at High Levels?',q:'Does debt weaken a currency faster at high levels?',stat:'Preprint',d:'',
       why:'The thesis tested three channels together. This paper takes the fiscal channel alone and tests its shape.'},
-    {id:'benchmark',kind:'line',from:['debt'],w:'Baseball',q:'Do batters swing as often as they should?',stat:'In preparation',y:'2026',link:'Essay on Substack',tech:['Zero-sum stochastic game','Backward induction','Statcast'],
-      why:'A currency has no agreed rational benchmark to measure against. An at-bat does, because the game can be solved.',
-      d:'Models the at-bat with the bases loaded and two outs in the bottom of the ninth as a two-player zero-sum stochastic game, solves it, and compares the equilibrium swing rate with what batters do.'},
-    {id:'bias',kind:'line',from:['debt'],after:'benchmark',q:'Which bias explains the gap?',t:'Baseball: the behavioral paper',stat:'In preparation',y:'2026',tech:['Loss aversion','Probability weighting','Level-k reasoning'],
-      why:'The companion paper measures the departure from the benchmark. This one asks what produces it.',
-      d:'Gives the batter loss aversion, distorted probabilities, and bounded reasoning, and lets held-out prediction of the swing decision choose among them.'},
-    {id:'next',kind:'line next',from:['benchmark','bias'],q:'What if investors learn by watching each other?',t:'Next: exchange rates with agents who learn',stat:'Planned',y:'',
-      why:'This brings the baseball design back to currencies: set the rational benchmark, then measure the departure.',
+    {id:'next',kind:'line next',from:['debt'],q:'What if investors learn by watching each other?',t:'Next: exchange rates with agents who learn',stat:'Planned',y:'',
+      why:'The first two papers explain a currency with country-level data. This step models the people who trade it.',
       d:'Treats the exchange rate as the outcome of investors, firms, governments, and central banks, each choosing among a few actions and learning from what the others do.'},
 
-    {id:'naloxone',kind:'model',from:['statement'],w:'Buehler Center - Health Policy Pipeline',q:'Which neighborhoods will open the door to naloxone outreach?',t:'Naloxone outreach',stat:'Conditionally accepted, Journal of Urban Health',y:'2026',link:'Code',
+    {id:'benchmark',kind:'line ball',from:['statement'],w:'Baseball',q:'Do batters swing as often as they should?',stat:'In preparation',y:'2026',link:'Essay on Substack',tech:['Zero-sum stochastic game','Backward induction','Statcast'],
+      d:'In the bottom of the ninth with two outs and the bases loaded, one at-bat decides nearly the whole baseball game. The usual complaint about batters under this pressure is overaggression, but the complaint names no correct swing rate. We compute that rate and ask (1) whether batters follow it, (2) in which direction they deviate, and (3) whether the deviation holds across seasons, fastball velocities, and careers. We solve the at-bat as a two-player zero-sum stochastic game over 48 states, defined by deficit, strikes, and balls, for each season from 2015 through 2025 and against three types of pitcher. We then compare the equilibrium swing rate with 2,894 observed pitches, state by state.',
+      full:'Batters underswing at hitter’s counts in baseball’s terminal state'},
+    {id:'bias',kind:'line ball',from:['benchmark'],q:'Which bias explains the gap?',t:'Baseball: the behavioral paper',stat:'In preparation',y:'2026',tech:['Loss aversion','Probability weighting','Level-k reasoning'],
+      d:'A companion paper compares batters’ swing rates with the neoclassical equilibrium in baseball’s terminal state, the bottom of the ninth with two outs and the bases loaded. This paper asks which behavioral mechanism explains the difference. First, we solve every terminal at-bat of 2015–2025 on its own stage game, built from the batter’s own swing record against the archetype he faces, and carry a trailing walk into the next batter’s behavioral at-bat. Second, we score each candidate by its leave-one-count-out held-out error, with parameters fit jointly. Third, we let the parameters vary by deficit or with the at-bat’s leverage.',
+      full:'What explains the terminal-state underswing?'},
+
+    {id:'naloxone',kind:'model',from:['statement'],w:'Buehler Center - Health Policy Pipeline',q:'Which neighborhoods will open the door to naloxone outreach?',t:'Naloxone outreach',stat:'Conditionally accepted, Journal of Urban Health',y:'2026',link:'Code',d:'',
       full:'Predicting Community Uptake of Naloxone Outreach using Machine Learning: Evidence from the Block-by-Block Program in Illinois',
-      why:'Parker, S., Kim, C. P., Huang, X., Beidas, R. S., and Mason, M.',
-      d:'An elastic-net pipeline with bootstrap stability selection that screens more than 1,600 community-level predictors for the ones that predict uptake.'},
-    {id:'clt',kind:'model',from:['statement'],after:'naloxone',q:'Fitting an epidemic model to hospital data',t:'CLT epidemic calibration',stat:'Ongoing, with David Morton',y:'since 2025',
-      d:'Calibrates an influenza transmission model to hospital admissions in Austin, Texas, with Professor David Morton at Northwestern IEMS. The project has three parts: the calibration pipeline, a dashboard for the model outputs, and a hospital-admissions simulator.'},
+      why:'Parker, S., Kim, C. P., Huang, X., Beidas, R. S., and Mason, M.'},
+    {id:'clt',kind:'model',from:['statement'],after:'naloxone',q:'Fitting an epidemic model to hospital data',t:'CLT epidemic calibration',stat:'With David Morton',y:'2025-26',
+      d:'Calibrated an influenza transmission model to three seasons of hospital admissions in Austin, Texas, with Professor David Morton at Northwestern IEMS. The project has three parts: the calibration pipeline, a dashboard for the model outputs, and a hospital-admissions simulator.'},
     {id:'clt-pipeline',kind:'leaf',from:['clt'],w:'CLT Calibration Pipeline',q:'Calibration pipeline'},
     {id:'clt-visualizer',kind:'leaf',from:['clt'],w:'CLT Visualizer',q:'Visualizer'},
     {id:'clt-simulator',kind:'leaf',from:['clt'],w:'Hospital Admissions Simulator',q:'Hospital admissions simulator'}
@@ -36,7 +36,7 @@
     ['tesla-vol','Tesla Volatility Project','Tesla volatility',0,2],
     ['macro','RA Macroeconomic Data Analysis','Macro-financial data',0,1],
     ['options','IEMS 373 - Financial Engineering','FedEx options strategy',0,0],
-    ['portfolio','Portfolio Optimizer (KELLG Investments)','Portfolio optimizer',0,0],
+    ['portfolio','KELLG_FE 312 - Investments','Portfolio optimizer',0,0],
     ['lvmh','LVMH: Investment Thesis and Outlook','LVMH thesis',0,2],
     ['cvs','CVS Health: 45-Day Outlook','CVS outlook',0,2],
     ['tesla-ford','Tesla v Ford: EV Truck Competitive Analysis','Tesla v Ford trucks',0,2],
@@ -46,10 +46,10 @@
     ['econ349','ECON 349 - Industrial Economics Report','Industrial economics',1,0],
     ['church','How the Catholic Church Diagnosed Economic Disruption from the Steam Engine to GPT','The Church and technology',1,2],
     ['holt','Holt-Winters Forecasting Model','Holt-Winters forecasting',2,3],
-    ['dtc','DTC Project','Quarantine housing design',2,0],
+    ['dtc','DSGN 106 - Design Thinking and Communication','Quarantine housing design',2,0],
     ['cpc','IEMS 394 - Client Project Challenge','Homebuilder client project',2,0],
     ['datafest','DataFest City Fit Score Predictor','DataFest city fit score',2,1],
-    ['forecaster','Time Series Forecaster (IEMS 382)','Time series forecaster',2,0],
+    ['forecaster','IEMS 382 - Operations Engineering and Management','Time series forecaster',2,0],
     ['p2p','Panel to the People - Website','Panel to the People',3,1],
     ['iems340','IEMS 340 - Field Project Methods','Photography and identity',3,0],
     ['iems342','IEMS 342 - Organizational Behavior','Organizational behavior',3,0],
@@ -75,19 +75,19 @@
 
   /* ---------- Layout, in map units ---------- */
   function layoutWide(){
-    var L={w:2450,h:900,pos:{},labels:[],edges:[]},p=L.pos;
-    p.statement=[0,60,460,400];
-    p.thesis=[600,130,400,260];p.debt=[1080,130,400,260];p.benchmark=[1560,45,400,200];p.bias=[1560,275,400,200];p.next=[2040,130,410,260];
-    p.naloxone=[600,610,620,190];p.clt=[1300,610,480,190];
-    ['clt-pipeline','clt-visualizer','clt-simulator'].forEach(function(k,i){p[k]=[1900,612+i*66,550,54];});
-    L.labels.push([600,40,'Behavior against the rational benchmark',1],[600,562,'Models for decisions',3]);
+    var L={w:2450,h:1040,pos:{},labels:[],edges:[]},p=L.pos;
+    p.statement=[0,90,460,540];
+    p.thesis=[600,90,520,210];p.debt=[1200,90,600,210];p.next=[1880,90,570,210];
+    p.benchmark=[600,420,520,210];p.bias=[1200,420,600,210];
+    p.naloxone=[600,750,620,190];p.clt=[1300,750,480,190];
+    ['clt-pipeline','clt-visualizer','clt-simulator'].forEach(function(k,i){p[k]=[1900,752+i*66,550,54];});
+    L.labels.push([600,36,'Exchange rates',1],[600,366,'Baseball',2],[600,696,'Public health',3]);
     function e(to,d,o,c){L.edges.push({to:to,d:d,o:o,c:c||''});}
-    e('thesis','M460 260H600',1,'line');e('debt','M1000 260H1080',2,'line');
-    e('benchmark','M1480 260H1520V145H1560',3,'line');e('bias','M1480 260H1520V375H1560',3,'line');
-    e('next','M1960 145H2000V260H2040',4,'line');e('next','M1960 375H2000V260H2040',4,'line');
-    e('naloxone','M230 460V525H570V705H600',2);e('clt','M230 460V525H1260V705H1300',2);
-    [0,1,2].forEach(function(i){e(['clt-pipeline','clt-visualizer','clt-simulator'][i],'M1780 705H1840V'+(613+i*66)+'H1900',4);});
-    p.more=[600,846,620,54];e('more','M230 460V873H588',3);
+    e('thesis','M460 195H600',1,'line');e('debt','M1120 195H1200',2,'line');e('next','M1800 195H1880',3,'line');
+    e('benchmark','M460 525H600',2,'line ball');e('bias','M1120 525H1200',3,'line ball');
+    e('naloxone','M230 630V664H570V845H600',3);e('clt','M230 630V664H1260V845H1300',3);
+    [0,1,2].forEach(function(i){e(['clt-pipeline','clt-visualizer','clt-simulator'][i],'M1780 845H1840V'+(779+i*66)+'H1886',4);});
+    p.more=[600,986,620,54];e('more','M230 630V1013H588',4);
     return L;
   }
   function layoutTall(){
@@ -95,9 +95,11 @@
     function put(id,x,h,o,c){p[id]=[x,y,720-x,h];if(id!=='statement')L.edges.push({to:id,d:'M'+(x-34)+' '+from+'V'+(y+h/2)+'H'+x,o:o,c:c||''});from=y+h/2;y+=h;}
     function label(t,o){L.labels.push([0,y,t,o]);y+=60;from=y-10;}
     put('statement',0,230,0);y+=70;
-    label('Behavior against the benchmark',1);
-    ['thesis','debt','benchmark','bias','next'].forEach(function(k,i){put(k,50,190,i+1,'line');y+=28;});
-    y+=50;label('Models for decisions',2);
+    label('Exchange rates',1);
+    ['thesis','debt','next'].forEach(function(k,i){put(k,50,190,i+1,'line');y+=28;});
+    y+=50;label('Baseball',2);
+    ['benchmark','bias'].forEach(function(k,i){put(k,50,190,i+2,'line ball');y+=28;});
+    y+=50;label('Public health',3);
     put('naloxone',50,230,3);y+=28;put('clt',50,180,3);y+=20;from=y-20;
     ['clt-pipeline','clt-visualizer','clt-simulator'].forEach(function(k){put(k,110,88,4);});
     y+=50;put('more',0,88,5);L.edges.pop();
@@ -146,13 +148,13 @@
   function html(n){
     var h='',short=n.kind==='leaf'||n.kind==='dot';
     if(n.kind==='root'){
-      h='<h2>'+n.q+'</h2><p>I aspire to construct data-driven models of complex systems, like exchange rate dynamics, that help people make better decisions by investigating where the standard approach of people inside the system behaving rationally breaks down. Most models of a dynamic system assume its agents optimize and read information the same way, leading to unexplained parts often being dismissed as noise. I want to bring back the residual into discussion, systematically analyzing how real behavior departs from the rational benchmark, and modeling this departure to elucidate how much of the seemingly irrational can be recovered.</p><button class="go" data-go="map">Open the map</button>';
+      h='<h2>'+n.q+'</h2><p>I aspire to construct data-driven models of complex systems that help people make better decisions by investigating where the standard approach of people inside the system behaving rationally breaks down. More concretely, I aim to create a generalized framework where a population of agents selects among a small set of actions and constantly learns both from its own actions’ outcomes and the outcomes of others’ actions. Applied to exchange rates, I would treat their dynamics as the outcome of investors’, firms’, governments’, and central banks’ actions. Each “agent” would choose among its own set of actions and form beliefs by watching one another. While some of this cascading may be rational, as another investor’s sale can reveal information an observer lacks, some of it may reflect bias, such as loss aversion. I aim to separate the two and measure how much of a repricing each can explain.</p><button class="go" data-go="map">Open the map</button>';
     }else{
       var stat=[n.stat||(n.kind==='dot'?SETTINGS[n.setting]:'CLT project'),n.y].filter(Boolean).join(' · ');
       var links=(n.u?'<a href="'+n.u+'" target="_blank" rel="noopener">'+(n.link||(/\.pdf$/.test(n.u)?'Read the PDF':/github\.com/.test(n.u)?'See it on GitHub':/substack/.test(n.u)?'Read on Substack':'Open it'))+' ↗</a>':'')
         +(n.s?'<a href="'+n.s+'" target="_blank" rel="noopener">Substack ↗</a>':'');
       h='<button class="shut" data-go="map">'+(n.kind==='dot'?'Close':'Back to map')+'</button><div class="stat">'+stat+'</div><h2>'+(short?n.t:n.q)+'</h2>'
-        +(n.full?'<div class="full">'+n.full+'</div>':'')+(n.why?'<p>'+n.why+'</p>':'')+(n.d?'<p>'+n.d+'</p>':'')
+        +(n.full?'<div class="full">'+n.full+'</div>':'')+(n.why?'<p>'+n.why+'</p>':'')+(ABSTRACTS[n.id]?'<h3>Abstract</h3><p>'+ABSTRACTS[n.id]+'</p>':'')+(n.d&&(n.kind!=='dot'||!ABSTRACTS[n.id])?'<p>'+n.d+'</p>':'')
         +(n.tech&&n.tech.length?'<p class="tech">'+n.tech.join(', ')+'</p>':'')+(links?'<div class="acts">'+links+'</div>':'')
         +'<div class="kin'+(n.kind==='dot'?' many':'')+'">'+(n.kind==='dot'?kin('More in '+DOMAINS[n.domain].toLowerCase(),DOTS.filter(function(m){return m!==n&&m.domain===n.domain;}))
           :kin('Comes from',n.from.map(function(i){return byId[i];}))+kin(n.id==='clt'?'Parts':'Leads to',kids(n)))+'</div>';
@@ -250,7 +252,7 @@
   plot.addEventListener('pointerleave',function(){tip.hidden=true;});plot.addEventListener('focusout',function(){tip.hidden=true;});
 
   /* ---------- List ---------- */
-  var groups=[['Papers',MAP.filter(function(n){return /line/.test(n.kind);})],['Models for decisions',MAP.filter(function(n){return n.kind==='model'||n.id.indexOf('clt-')===0;})]]
+  var groups=[['Exchange rates',MAP.filter(function(n){return /line/.test(n.kind)&&!/ball/.test(n.kind);})],['Baseball',MAP.filter(function(n){return /ball/.test(n.kind);})],['Public health',MAP.filter(function(n){return n.kind==='model'||n.id.indexOf('clt-')===0;})]]
     .concat(DOMAINS.map(function(d,i){return [d,DOTS.filter(function(n){return n.domain===i;})];}));
   document.getElementById('list').innerHTML=groups.map(function(g){return '<section><h2>'+g[0]+'</h2><ul>'+g[1].map(function(n){return '<li><button data-id="'+n.id+'"><span>'+(n.kind==='leaf'||n.kind==='dot'?n.t:n.q)+'</span><span>'+(n.stat?n.stat.split(',')[0]:n.y)+'</span></button></li>';}).join('')+'</ul></section>';}).join('');
   document.getElementById('list').addEventListener('click',function(ev){var b=ev.target.closest('[data-id]');if(b){if(!tall&&byId[b.dataset.id].kind!=='dot')window.scrollTo({top:stage.offsetTop});go(b.dataset.id);}});

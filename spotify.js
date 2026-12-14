@@ -36,7 +36,28 @@ artist['wrestling']='Imagine Dragons';
 artist['lang']='88rising, Rich Brian, NIKI, Warren Hue';
 artist['movie']='BewhY 비와이';
 
+/* These cards have no mp3: the song plays from the YouTube frame, and the buttons below talk to it. */
+vid['fashion']='https://www.youtube.com/embed/7wRHBLwpASw?controls=1&autoplay=1&enablejsapi=1';
+title['fashion']="Sharp Dressed Man";
+artist['fashion']="ZZ Top";
+vid['training']='https://www.youtube.com/embed/Obim8BYGnOE?controls=1&autoplay=1&enablejsapi=1';
+title['training']="Till I Collapse";
+artist['training']="Eminem ft. Nate Dogg";
+vid['waves']='https://www.youtube.com/embed/0a5WyAjL1MM?controls=1&autoplay=1&enablejsapi=1';
+title['waves']="Waves";
+artist['waves']="Mr. Probz";
+vid['cooking']='https://www.youtube.com/embed/G3lSONLLx70?controls=1&autoplay=1&enablejsapi=1';
+title['cooking']="Le Festin";
+artist['cooking']="Camille";
+vid['trains']='https://www.youtube.com/embed/66Ne5dVDfLM?controls=1&autoplay=1&enablejsapi=1';
+title['trains']="Last Train Home";
+artist['trains']="John Mayer";
+
 var track=document.getElementById("bgm"); 
+var frameOnly=false, framePaused=false;
+function frame(func,args){
+    document.getElementById("albumimg").contentWindow.postMessage(JSON.stringify({event:'command',func:func,args:args||[]}),'https://www.youtube.com');
+}
 
 function Play(x)
 {
@@ -47,8 +68,16 @@ function Play(x)
     
     document.getElementById("albumimg").src=videolink;
     
-    track.src=audiolink;
-    track.autoplay=true;
+    frameOnly=!audiolink;
+    framePaused=false;
+    playButton.style.color="";
+    if (frameOnly) {
+      track.pause();
+      track.removeAttribute('src');
+    } else {
+      track.src=audiolink;
+      track.autoplay=true;
+    }
     
     document.getElementById("songtitle").innerText=songtitle;
     document.getElementById("songartist").innerText=songartist;
@@ -58,6 +87,12 @@ function Play(x)
 var playButton = document.getElementById("fa-play");    
 
 playButton.addEventListener('click', function() {
+  if (frameOnly) {
+    frame(framePaused ? 'playVideo' : 'pauseVideo');
+    framePaused=!framePaused;
+    playButton.style.color=framePaused ? "#fff" : "#b9b5b5";
+    return;
+  }
   if (track.paused) {
     track.play();
     playButton.style.color="#b9b5b5";
@@ -91,12 +126,14 @@ repeatButton.addEventListener('click',function() {
 
 var leftButton = document.getElementById("fa-left");
 leftButton.addEventListener('click',function() {
+  if (frameOnly) { frame('seekTo',[0,true]); return; }
   track.currentTime=0;
   track.play();
 });
 
 var rightButton = document.getElementById("fa-right");
 rightButton.addEventListener('click',function() {
+  if (frameOnly) return;
   var time = track.duration;
   track.currentTime=time*0.9;
   track.play();
@@ -107,6 +144,7 @@ rightButton.addEventListener('click',function() {
 let volume = document.querySelector("#volume-control");
 volume.addEventListener("change", function(e) {
     track.volume = e.currentTarget.value / 100;
+    if (frameOnly) frame('setVolume',[+e.currentTarget.value]);
     
     var value=e.currentTarget.value;
     volume.style.background = 'linear-gradient(to right, #1DB954 0%, #1DB954 ' + value + '%, #808080 ' + value + '%, #808080 100%)';
