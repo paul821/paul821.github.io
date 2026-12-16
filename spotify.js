@@ -37,21 +37,21 @@ artist['lang']='88rising, Rich Brian, NIKI, Warren Hue';
 artist['movie']='BewhY 비와이';
 
 /* These cards have no mp3: the song plays from the YouTube frame, and the buttons below talk to it. */
-vid['fashion']='https://www.youtube.com/embed/7wRHBLwpASw?controls=1&autoplay=1&enablejsapi=1';
-title['fashion']="Sharp Dressed Man";
-artist['fashion']="ZZ Top";
+vid['fashion']='https://www.youtube.com/embed/RSNmgE6L8AU?controls=1&autoplay=1&enablejsapi=1';
+title['fashion']="Everybody's Changing";
+artist['fashion']="Keane";
 vid['training']='https://www.youtube.com/embed/Obim8BYGnOE?controls=1&autoplay=1&enablejsapi=1';
 title['training']="Till I Collapse";
 artist['training']="Eminem ft. Nate Dogg";
-vid['waves']='https://www.youtube.com/embed/0a5WyAjL1MM?controls=1&autoplay=1&enablejsapi=1';
-title['waves']="Waves";
-artist['waves']="Mr. Probz";
+vid['waves']='https://www.youtube.com/embed/IuY54A3bOmg?controls=1&autoplay=1&enablejsapi=1';
+title['waves']="Did you know that there's a tunnel under Ocean Blvd";
+artist['waves']="Lana Del Rey";
 vid['cooking']='https://www.youtube.com/embed/G3lSONLLx70?controls=1&autoplay=1&enablejsapi=1';
 title['cooking']="Le Festin";
 artist['cooking']="Camille";
-vid['trains']='https://www.youtube.com/embed/66Ne5dVDfLM?controls=1&autoplay=1&enablejsapi=1';
-title['trains']="Last Train Home";
-artist['trains']="John Mayer";
+vid['trains']='https://www.youtube.com/embed/iGWKNrtbF9I?controls=1&autoplay=1&enablejsapi=1';
+title['trains']="Always Awake";
+artist['trains']="Beenzino";
 
 var track=document.getElementById("bgm"); 
 var frameOnly=false, framePaused=false;
