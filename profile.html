@@ -53,7 +53,6 @@
   .sky-sec .wrap{padding-top:48px;padding-bottom:44px;}
   .sky-sec .eyebrow{color:var(--mut);}
   #sky{width:100%;height:auto;display:block;margin-top:6px;cursor:crosshair;}
-  .chartname{font-family:'Archivo',sans-serif;font-style:italic;font-size:15px;fill:var(--mut);}
   .readout{min-height:150px;margin-top:12px;}
   .readout .rl{font-size:13px;color:var(--mut);}
   .readout .rw{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(40px,6vw,80px);line-height:.98;letter-spacing:-.01em;margin:4px 0 10px;color:var(--paper);min-height:.9em;}
@@ -100,6 +99,7 @@
   .colophon .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;padding:24px 40px 48px;font-size:13px;color:var(--mut);}
   .colophon a{color:var(--mut);text-decoration:none;}
   .colophon a:hover{color:var(--ink);}
+  @media(max-width:720px){.wrap,.colophon .wrap{padding-left:20px;padding-right:20px;}.masthead::after{left:20px;right:20px;}}
 </style>
 </head>
 <body>
@@ -149,7 +149,7 @@
 
 <section class="sky-sec m-reveal">
   <div class="wrap">
-    <p class="eyebrow">In five words, what is your biggest -</p>
+    <p class="eyebrow">In five words, what is your biggest…</p>
     <svg id="sky" viewBox="0 0 1180 560" role="img" aria-label="The constellation Leo, charting twelve personal questions"></svg>
     <div class="readout">
       <div class="rl" id="rl">Tap a star</div>
@@ -164,7 +164,7 @@
     <svg id="globe" viewBox="0 0 560 560" role="img" aria-label="A globe marking Seoul, Cebu, Chicago and Miami and the countries Paul has visited"></svg>
     <div class="legend">
       <div class="seclabel">From Korea to the Philippines to Chicago to Miami</div>
-      <div class="row"><span class="sw home-sw"></span><span><strong style="font-weight:500">Homes</strong> - Seoul · Cebu · Chicago · Miami</span></div>
+      <div class="row"><span class="sw home-sw"></span><span><strong style="font-weight:500">Homes:</strong> Seoul · Cebu · Chicago · Miami</span></div>
       <div class="row"><span class="sw visited-sw"></span><span><strong style="font-weight:500">Visited</strong></span></div>
       <div class="list">China · Japan · Indonesia · Cambodia · Croatia · Hungary · Czechia · Germany · Austria</div>
     </div>
@@ -199,19 +199,20 @@ document.querySelectorAll('.acc>button').forEach(function(b){
 /* Constellation - Leo */
 (function(){
   var NS='http://www.w3.org/2000/svg', sky=document.getElementById('sky');
+  /* l places each label (dx, dy, anchor) on the side of its star that no line crosses */
   var stars=[
-    {k:"reg",label:"Happiness",a:"Family, nice people, beautiful sights.",x:830,y:405,m:5.4},
-    {k:"eta",label:"Challenge",a:"Paving paths none else took.",x:852,y:345,m:3.2},
-    {k:"alg",label:"Strength",a:"Flexibility, adaptability, versatility, good listener.",x:878,y:296,m:4.3},
-    {k:"adh",label:"Weakness",a:"May overthink simplicities at times.",x:858,y:236,m:3.3},
-    {k:"ras",label:"Motto",a:"Complex problems have simple solutions.",x:822,y:203,m:3.0},
-    {k:"eps",label:"Inspiration",a:"Music. Art. Sights. Words. Moments.",x:790,y:248,m:3.6},
-    {k:"zos",label:"Accomplishment",a:"Maintaining a happy healthy family.",x:560,y:266,m:4.0},
-    {k:"che",label:"Fear",a:"Death. Being abandoned. Being forgotten.",x:575,y:370,m:3.4},
-    {k:"den",label:"Dream",a:"Having my four story house.",x:380,y:316,m:4.4},
-    {k:"rho",label:"Bible quote",a:"1 Corinthians 13:13.",x:884,y:455,m:3.0},
-    {k:"iot",label:"Regret",a:"Missing out on real analysis.",x:642,y:450,m:2.9},
-    {k:"sig",label:"Failure",a:"Not living with the best habits.",x:505,y:398,m:2.9}
+    {k:"reg",label:"Happiness",a:"Family, nice people, beautiful sights.",x:830,y:405,m:5.4,l:[-12,22,"end"]},
+    {k:"eta",label:"Challenge",a:"Paving paths none else took.",x:852,y:345,m:3.2,l:[14,4,"start"]},
+    {k:"alg",label:"Strength",a:"Flexibility, adaptability, versatility, good listener.",x:878,y:296,m:4.3,l:[14,4,"start"]},
+    {k:"adh",label:"Weakness",a:"May overthink simplicities at times.",x:858,y:236,m:3.3,l:[14,4,"start"]},
+    {k:"ras",label:"Motto",a:"Complex problems have simple solutions.",x:822,y:203,m:3.0,l:[0,-15,"middle"]},
+    {k:"eps",label:"Inspiration",a:"Music. Art. Sights. Words. Moments.",x:790,y:248,m:3.6,l:[-14,4,"end"]},
+    {k:"zos",label:"Accomplishment",a:"Maintaining a happy healthy family.",x:560,y:266,m:4.0,l:[0,-15,"middle"]},
+    {k:"che",label:"Fear",a:"Death. Being abandoned. Being forgotten.",x:575,y:370,m:3.4,l:[-13,4,"end"]},
+    {k:"den",label:"Dream",a:"Having my four story house.",x:380,y:316,m:4.4,l:[-14,4,"end"]},
+    {k:"rho",label:"Bible quote",a:"1 Corinthians 13:13.",x:884,y:455,m:3.0,l:[0,22,"middle"]},
+    {k:"iot",label:"Regret",a:"Missing out on real analysis.",x:642,y:450,m:2.9,l:[0,22,"middle"]},
+    {k:"sig",label:"Failure",a:"Not living with the best habits.",x:505,y:398,m:2.9,l:[-5,22,"end"]}
   ];
   var byK={};stars.forEach(function(s){byK[s.k]=s;});
   var lines=[["reg","eta"],["eta","alg"],["alg","adh"],["adh","ras"],["ras","eps"],
@@ -234,7 +235,6 @@ document.querySelectorAll('.acc>button').forEach(function(b){
     l.style.transition='stroke-dashoffset 1s ease '+(idx*0.08).toFixed(2)+'s';
     gL.appendChild(l);requestAnimationFrame(function(){l.style.strokeDashoffset='0';});
   });
-  var name=document.createElementNS(NS,'text');name.setAttribute('class','chartname');name.setAttribute('x','1150');name.setAttribute('y','535');name.setAttribute('text-anchor','end');name.textContent='Leo';sky.appendChild(name);
   var gS=document.createElementNS(NS,'g');sky.appendChild(gS);
   function select(s){
     Array.prototype.forEach.call(gS.children,function(g){g.classList.toggle('on',g.__k===s.k);});
@@ -248,7 +248,7 @@ document.querySelectorAll('.acc>button').forEach(function(b){
     var halo=document.createElementNS(NS,'circle');halo.setAttribute('class','halo');halo.setAttribute('cx',s.x);halo.setAttribute('cy',s.y);halo.setAttribute('r',(s.m+8).toFixed(1));
     var core=document.createElementNS(NS,'circle');core.setAttribute('class','core twinkle');core.setAttribute('cx',s.x);core.setAttribute('cy',s.y);core.setAttribute('r',s.m.toFixed(1));
     core.style.animationDelay=(Math.random()*5).toFixed(2)+'s';
-    var below=s.y>300,t=document.createElementNS(NS,'text');t.setAttribute('class','lbl');t.setAttribute('x',s.x);t.setAttribute('y',(s.y+(below?22:-15)).toFixed(1));t.setAttribute('text-anchor','middle');t.textContent=s.label;
+    var t=document.createElementNS(NS,'text');t.setAttribute('class','lbl');t.setAttribute('x',s.x+s.l[0]);t.setAttribute('y',s.y+s.l[1]);t.setAttribute('text-anchor',s.l[2]);t.textContent=s.label;
     g.appendChild(hit);g.appendChild(halo);g.appendChild(core);g.appendChild(t);g.addEventListener('click',function(){select(s);});gS.appendChild(g);
   });
   /* shooting stars */

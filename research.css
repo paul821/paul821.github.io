@@ -84,7 +84,9 @@ html:not(.tall) .focus .node.here{opacity:0;transition:opacity .2s ease .75s;}
 .shut{position:absolute;right:30px;top:26px;font-size:14px;padding:6px 8px;text-decoration:underline;text-underline-offset:3px;}
 .shut:hover{color:var(--accent);}
 
-.list{padding-top:56px;padding-bottom:40px;border-top:1px solid var(--line);}
+.list,.over{position:relative;}
+.list::before,.over::before{content:'';position:absolute;left:40px;right:40px;top:0;height:1px;background:var(--line);}
+.list{padding-top:56px;padding-bottom:40px;}
 .list>h2,.over>h2{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(28px,4vw,46px);letter-spacing:-.02em;line-height:1;}
 .grid{columns:3 280px;column-gap:40px;margin-top:30px;}
 .grid section{break-inside:avoid;margin-bottom:30px;}
@@ -99,7 +101,7 @@ html:not(.tall) .focus .node.here{opacity:0;transition:opacity .2s ease .75s;}
 .colophon a:hover{color:var(--ink);}
 
 /* Scatterplot */
-.over{padding-top:52px;padding-bottom:56px;border-top:1px solid var(--line);}
+.over{padding-top:52px;padding-bottom:56px;}
 .key{display:flex;flex-wrap:wrap;gap:4px 24px;margin:20px 0 22px;}
 .key button{display:flex;align-items:center;gap:8px;font-size:14px;padding:6px 0;border-bottom:2px solid transparent;}
 .key button:hover,.key button[aria-pressed=true]{border-bottom-color:var(--ink);}
@@ -127,7 +129,8 @@ html:not(.tall) .focus .node.here{opacity:0;transition:opacity .2s ease .75s;}
 
 /* Narrow screens: the tree runs down the page and the panel is a sheet. */
 .tall .stage{min-height:0;max-height:none;}
-.tall .stage:not(.open){height:calc(100svh - 110px);}
+.tall .stage:not(.open){height:auto;}
+.tall .stage:not(.open) .panel.root{position:relative;left:auto;top:auto;width:auto;max-height:none;margin:20px;transform:none;}
 .tall .panel:not(.root){position:fixed;left:0;right:0;top:auto;bottom:0;width:auto;max-height:86svh;transform:translateY(20px);padding:28px 22px 24px;z-index:10;}
 .tall .panel.on:not(.root){transform:none;}
 .tall .panel.root{width:calc(100% - 40px);padding:30px 24px;}
@@ -138,7 +141,7 @@ html:not(.tall) .focus .node.here{opacity:0;transition:opacity .2s ease .75s;}
 .tall .shade.on{display:block;position:fixed;inset:0;background:rgba(20,18,14,.45);z-index:9;}
 @media(max-width:720px){
   .wrap{padding-left:20px;padding-right:20px;}
-  .masthead{flex-direction:column;gap:14px;}.masthead::after{left:20px;right:20px;}
+  .masthead{flex-direction:column;gap:14px;}.masthead::after,.list::before,.over::before{left:20px;right:20px;}
   nav.top a{margin-left:15px;font-size:12px;}nav.top a:first-child{margin-left:0;}
   .list li button{min-height:44px;align-items:center;}
 }

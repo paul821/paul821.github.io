@@ -390,4 +390,14 @@ iframe{
 	 font-size: 12px;
 	 text-align:center;
 }
- 
+
+/* One column: the interest cards come before the sidebar. The last block clears the fixed player. */
+@media (max-width: 799.98px) {
+	 .sidebar {
+		 order: 1;
+		 padding-bottom: 7rem;
+	}
+	 main {
+		 padding-bottom: 2rem;
+	}
+}

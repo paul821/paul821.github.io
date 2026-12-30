@@ -91,6 +91,7 @@
   .colophon a:hover{color:var(--ink);}
 
   @media(max-width:760px){.band{grid-template-columns:1fr;gap:24px;}.lower{grid-template-columns:1fr;gap:30px;}}
+  @media(max-width:720px){.wrap,.colophon .inner{padding-left:20px;padding-right:20px;}.masthead::after{left:20px;right:20px;}}
 </style>
 </head>
 <body>
@@ -242,7 +243,7 @@
       <div class="sec">Currently</div>
       <div class="blk">
         <div class="k">Listening</div>
-        <div class="v" id="listening">Korean R&amp;B <small>- via Spotify</small></div>
+        <div class="v" id="listening">Korean R&amp;B <small>via Spotify</small></div>
       </div>
       <div class="blk">
         <div class="k">Building</div>
@@ -272,8 +273,8 @@
     if(SPOTIFY_ENDPOINT){
       fetch(SPOTIFY_ENDPOINT).then(function(r){return r.json();}).then(function(d){
         var l=document.getElementById('listening');if(!l)return;
-        if(d&&d.nowPlaying&&d.track){l.innerHTML=d.track+(d.artist?' <small>- '+d.artist+'</small>':'');}
-        else if(d&&d.topGenre){l.innerHTML=d.topGenre+' <small>- lately, via Spotify</small>';}
+        if(d&&d.nowPlaying&&d.track){l.innerHTML=d.track+(d.artist?' <small>'+d.artist+'</small>':'');}
+        else if(d&&d.topGenre){l.innerHTML=d.topGenre+' <small>lately, via Spotify</small>';}
       }).catch(function(){});
     }
   })();
